@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="28" height="18" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="21">
+ <properties>
+  <property name="sceneId" type="string" value="campus_dorm" />
+  <property name="sceneName" type="string" value="四人宿舍" />
+  <property name="grid" type="string" value="16" />
+ </properties>
+ <tileset firstgid="1" source="../tilesets/floors.tsx" />
+ <tileset firstgid="10" source="../tilesets/walls.tsx" />
+ <tileset firstgid="18" source="../tilesets/walls_vertical.tsx" />
+ <tileset firstgid="26" source="../tilesets/room_builder_16.tsx" />
+ <tileset firstgid="417" source="../tilesets/interiors_objects.tsx" />
+ <layer id="1" name="Floor" width="28" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,480,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="Walls" width="28" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+13,0,0,0,13,0,0,0,13,0,0,0,13,0,0,0,13,0,0,0,13,0,0,0,13,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,0
+</data>
+ </layer>
+ <layer id="3" name="GroundDecoration" width="28" height="18">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,424,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,456,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="Furniture" color="#a0a0ff">
+  <object id="1" name="三扇校园窗" x="69" y="34" type="Interactable" width="49" height="32" gid="463">
+   <properties>
+    <property name="objectId" type="string" value="window_1" />
+    <property name="displayName" type="string" value="三扇校园窗" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="2" name="三扇校园窗" x="152" y="34" type="Interactable" width="49" height="32" gid="463">
+   <properties>
+    <property name="objectId" type="string" value="window_2" />
+    <property name="displayName" type="string" value="三扇校园窗" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="3" name="三扇校园窗" x="247" y="34" type="Interactable" width="49" height="32" gid="463">
+   <properties>
+    <property name="objectId" type="string" value="window_3" />
+    <property name="displayName" type="string" value="三扇校园窗" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="4" name="三扇校园窗" x="330" y="34" type="Interactable" width="49" height="32" gid="463">
+   <properties>
+    <property name="objectId" type="string" value="window_4" />
+    <property name="displayName" type="string" value="三扇校园窗" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="5" name="宿舍挂钟" x="213" y="26" type="Interactable" width="23" height="23" gid="459">
+   <properties>
+    <property name="objectId" type="string" value="clock" />
+    <property name="displayName" type="string" value="宿舍挂钟" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_clock" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="6" name="1 号床铺" x="69" y="122" type="Interactable" width="48" height="74" gid="473">
+   <properties>
+    <property name="objectId" type="string" value="bed_1" />
+    <property name="displayName" type="string" value="1 号床铺" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_bed_1" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="7" name="2 号床铺" x="145" y="122" type="Interactable" width="48" height="74" gid="477">
+   <properties>
+    <property name="objectId" type="string" value="bed_2" />
+    <property name="displayName" type="string" value="2 号床铺" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_bed_2" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="8" name="3 号床铺" x="255" y="122" type="Interactable" width="48" height="74" gid="473">
+   <properties>
+    <property name="objectId" type="string" value="bed_3" />
+    <property name="displayName" type="string" value="3 号床铺" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_bed_3" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="9" name="4 号床铺" x="331" y="122" type="Interactable" width="48" height="74" gid="477">
+   <properties>
+    <property name="objectId" type="string" value="bed_4" />
+    <property name="displayName" type="string" value="4 号床铺" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_bed_4" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="10" name="宿舍储物柜" x="42" y="187" type="Interactable" width="46" height="58" gid="466">
+   <properties>
+    <property name="objectId" type="string" value="lockers_1" />
+    <property name="displayName" type="string" value="宿舍储物柜" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_lockers_1" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="11" name="宿舍储物柜" x="360" y="187" type="Interactable" width="46" height="58" gid="466">
+   <properties>
+    <property name="objectId" type="string" value="lockers_2" />
+    <property name="displayName" type="string" value="宿舍储物柜" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_lockers_2" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="12" name="1 号书桌" x="57" y="238" type="Interactable" width="61" height="48" gid="471">
+   <properties>
+    <property name="objectId" type="string" value="desk_1" />
+    <property name="displayName" type="string" value="1 号书桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_desk_1" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="13" name="2 号书桌" x="138" y="238" type="Interactable" width="61" height="48" gid="472">
+   <properties>
+    <property name="objectId" type="string" value="desk_2" />
+    <property name="displayName" type="string" value="2 号书桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_desk_2" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="14" name="3 号书桌" x="249" y="238" type="Interactable" width="61" height="48" gid="471">
+   <properties>
+    <property name="objectId" type="string" value="desk_3" />
+    <property name="displayName" type="string" value="3 号书桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_desk_3" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="15" name="4 号书桌" x="330" y="238" type="Interactable" width="61" height="48" gid="472">
+   <properties>
+    <property name="objectId" type="string" value="desk_4" />
+    <property name="displayName" type="string" value="4 号书桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_desk_4" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="17" name="盆栽" x="40" y="282" type="Interactable" width="32" height="48" gid="421">
+   <properties>
+    <property name="objectId" type="string" value="plant_left" />
+    <property name="displayName" type="string" value="盆栽" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="18" name="盆栽" x="376" y="282" type="Interactable" width="32" height="48" gid="421">
+   <properties>
+    <property name="objectId" type="string" value="plant_right" />
+    <property name="displayName" type="string" value="盆栽" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="Items" color="#ffff80">
+  <object id="16" name="借阅书" x="169" y="215" type="Interactable" width="11" height="10" gid="481">
+   <properties>
+    <property name="objectId" type="string" value="desk_book" />
+    <property name="displayName" type="string" value="借阅书" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="pickup" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_desk_book" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="false" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="19" name="走廊出口" x="199" y="288" type="Interactable" width="51" height="12" gid="457">
+   <properties>
+    <property name="objectId" type="string" value="exit" />
+    <property name="displayName" type="string" value="走廊出口" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="transition" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_dorm_exit" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="Foreground" color="#80ffb0" />
+ <objectgroup id="7" name="Hotspots" color="#ff8080" />
+</map>

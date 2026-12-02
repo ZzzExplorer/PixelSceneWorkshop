@@ -1,0 +1,57 @@
+{
+  "grid": 16,
+  "snapToGrid": true,
+  "maskNeighbours": true,
+  "padding": 0,
+  "minArea": 24,
+  "minSide": 4,
+  "skipTruncated": true,
+  "connectivity": 8,
+  "excludeRegions": [
+    { "x": 0, "y": 0, "width": 256, "height": 12, "reason": "Interiors sheet header band" }
+  ],
+  "sheets": [
+    {
+      "id": "interiors16",
+      "path": "Interiors_free/16x16/Interiors_free_16x16.png",
+      "kind": "objects",
+      "note": "native 16px furniture / door / window / decoration sheet"
+    },
+    {
+      "id": "roombuilder16",
+      "path": "Interiors_free/16x16/Room_Builder_free_16x16.png",
+      "kind": "tiles",
+      "note": "handled by build_tilesets.py, not by extract_sprites.py"
+    },
+    {
+      "id": "char_idle_anim",
+      "path": "Characters_free/Adam_idle_anim_16x16.png",
+      "kind": "animation",
+      "frameWidth": 16,
+      "frameHeight": 32,
+      "frames": 24,
+      "fps": 8,
+      "anchorCharacter": "Adam"
+    },
+    {
+      "id": "char_run_anim",
+      "path": "Characters_free/Adam_run_16x16.png",
+      "kind": "animation",
+      "frameWidth": 16,
+      "frameHeight": 32,
+      "frames": 24,
+      "fps": 12,
+      "anchorCharacter": "Adam"
+    },
+    {
+      "id": "char_amelia_idle_anim",
+      "path": "Characters_free/Amelia_idle_anim_16x16.png",
+      "kind": "animation",
+      "frameWidth": 16,
+      "frameHeight": 32,
+      "frames": 24,
+      "fps": 8,
+      "anchorCharacter": "Amelia"
+    }
+  ]
+}

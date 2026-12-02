@@ -1,0 +1,16 @@
+# 本地缓存 / Tiled 会话文件
+tiled/project.tiled-session
+__pycache__/
+*.pyc
+
+# 临时/中间文件
+reports/_*.txt
+reports/_*.png
+
+# Godot 4 运行缓存（preview/dorm_godot_prototype 自带 .gitignore，这里再兜一层）
+.godot/
+*.translation
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini

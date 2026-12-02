@@ -1,0 +1,284 @@
+{
+  "sheets": [
+    {
+      "id": "interiors16",
+      "components": 265,
+      "exported": 256
+    },
+    {
+      "id": "char_idle_anim",
+      "components": 24,
+      "exported": 1,
+      "kind": "animation"
+    },
+    {
+      "id": "char_run_anim",
+      "components": 24,
+      "exported": 1,
+      "kind": "animation"
+    },
+    {
+      "id": "char_amelia_idle_anim",
+      "components": 24,
+      "exported": 1,
+      "kind": "animation"
+    }
+  ],
+  "skipped": [],
+  "truncated": [
+    {
+      "sheet": "interiors16",
+      "rect": "246,529,10,21",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "252,630,4,35",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "241,953,15,31",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "160,1094,96,34",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "16,1142,240,74",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "192,1264,64,24",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "192,1296,64,40",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "224,1344,32,24",
+      "reason": "touches sheet border (free-version crop)"
+    },
+    {
+      "sheet": "interiors16",
+      "rect": "224,1376,32,40",
+      "reason": "touches sheet border (free-version crop)"
+    }
+  ],
+  "renamed": [
+    {
+      "rect": "224,160,16,16",
+      "assetId": "item_book_blue_01",
+      "name": "蓝色封面的书"
+    },
+    {
+      "rect": "193,177,15,13",
+      "assetId": "item_crate_01",
+      "name": "木箱"
+    },
+    {
+      "rect": "180,197,9,8",
+      "assetId": "item_burger_01",
+      "name": "汉堡"
+    },
+    {
+      "rect": "97,209,14,14",
+      "assetId": "item_bread_01",
+      "name": "面包"
+    },
+    {
+      "rect": "196,213,9,8",
+      "assetId": "item_tomato_01",
+      "name": "番茄"
+    },
+    {
+      "rect": "117,216,38,21",
+      "assetId": "fur_sofa_brown_01",
+      "name": "棕色沙发"
+    },
+    {
+      "rect": "52,217,25,15",
+      "assetId": "window_blue_01",
+      "name": "蓝天窗户"
+    },
+    {
+      "rect": "114,244,60,40",
+      "assetId": "deco_rug_red_01",
+      "name": "红纹地毯"
+    },
+    {
+      "rect": "16,253,63,28",
+      "assetId": "fur_table_dining_01",
+      "name": "六人餐桌"
+    },
+    {
+      "rect": "32,296,64,32",
+      "assetId": "fur_bookshelf_color_01",
+      "name": "彩色书架"
+    },
+    {
+      "rect": "165,346,21,13",
+      "assetId": "deco_painting_green_01",
+      "name": "绿色风景画"
+    },
+    {
+      "rect": "176,387,32,28",
+      "assetId": "door_wood_01",
+      "name": "木门"
+    },
+    {
+      "rect": "115,391,25,20",
+      "assetId": "window_red_frame_01",
+      "name": "红框窗户"
+    },
+    {
+      "rect": "13,423,38,25",
+      "assetId": "door_sliding_glass_01",
+      "name": "玻璃推拉门"
+    },
+    {
+      "rect": "163,451,26,28",
+      "assetId": "deco_rug_green_small_01",
+      "name": "小方毯"
+    },
+    {
+      "rect": "146,497,13,21",
+      "assetId": "fur_chair_brown_01",
+      "name": "棕色木椅"
+    },
+    {
+      "rect": "193,529,13,21",
+      "assetId": "fur_chair_red_01",
+      "name": "红背木椅"
+    },
+    {
+      "rect": "144,572,13,19",
+      "assetId": "item_letter_01",
+      "name": "信件"
+    },
+    {
+      "rect": "16,577,64,23",
+      "assetId": "fur_counter_kitchen_01",
+      "name": "厨房操作台"
+    },
+    {
+      "rect": "82,583,28,25",
+      "assetId": "fur_desk_green_01",
+      "name": "深绿书桌"
+    },
+    {
+      "rect": "3,674,43,28",
+      "assetId": "deco_rug_green_01",
+      "name": "绿色地毯"
+    },
+    {
+      "rect": "64,704,32,26",
+      "assetId": "fur_nightstand_purple_01",
+      "name": "紫色梳妆台"
+    },
+    {
+      "rect": "167,713,18,31",
+      "assetId": "deco_plant_pot_01",
+      "name": "盆栽"
+    },
+    {
+      "rect": "117,730,38,37",
+      "assetId": "fur_bed_purple_01",
+      "name": "紫色双人床"
+    },
+    {
+      "rect": "37,749,22,18",
+      "assetId": "fur_bench_purple_01",
+      "name": "紫色长凳"
+    },
+    {
+      "rect": "114,772,27,39",
+      "assetId": "fur_wardrobe_wood_01",
+      "name": "木制双门衣柜"
+    },
+    {
+      "rect": "34,779,28,30",
+      "assetId": "fur_bed_wood_02",
+      "name": "木制单人床"
+    },
+    {
+      "rect": "66,779,28,30",
+      "assetId": "fur_bed_wood_01",
+      "name": "木制顶篷床"
+    },
+    {
+      "rect": "114,820,27,39",
+      "assetId": "fur_pantry_wood_01",
+      "name": "木制餐具柜"
+    },
+    {
+      "rect": "33,827,30,18",
+      "assetId": "fur_bench_lattice_01",
+      "name": "格纹长凳"
+    },
+    {
+      "rect": "176,856,15,24",
+      "assetId": "deco_lamp_red_01",
+      "name": "红色台灯"
+    },
+    {
+      "rect": "80,860,96,20",
+      "assetId": "fur_table_low_01",
+      "name": "矮木桌"
+    },
+    {
+      "rect": "144,884,16,12",
+      "assetId": "item_cup_01",
+      "name": "水杯"
+    },
+    {
+      "rect": "113,945,15,12",
+      "assetId": "item_ledger_01",
+      "name": "旧账簿"
+    },
+    {
+      "rect": "2,980,54,66",
+      "assetId": "fur_dresser_wood_01",
+      "name": "木制五斗柜"
+    },
+    {
+      "rect": "193,1057,13,21",
+      "assetId": "deco_globe_01",
+      "name": "地球仪"
+    },
+    {
+      "rect": "160,1065,32,19",
+      "assetId": "deco_poster_map_01",
+      "name": "世界地图挂画"
+    },
+    {
+      "rect": "144,1376,32,40",
+      "assetId": "fur_stove_wood_01",
+      "name": "柴火炉灶"
+    }
+  ],
+  "removedStale": [
+    "it_730_117"
+  ],
+  "stats": {
+    "total": 277,
+    "byCategory": {
+      "Animation": 3,
+      "Decoration": 13,
+      "Door & Window": 4,
+      "Floor": 9,
+      "Furniture": 73,
+      "Item": 167,
+      "Wall": 8
+    },
+    "needsReview": 221,
+    "curated": 56
+  }
+}

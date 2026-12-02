@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="28" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="31">
+ <properties>
+  <property name="sceneId" type="string" value="campus_cafeteria" />
+  <property name="sceneName" type="string" value="学校食堂" />
+  <property name="grid" type="string" value="16" />
+ </properties>
+ <tileset firstgid="1" source="../tilesets/floors.tsx" />
+ <tileset firstgid="10" source="../tilesets/walls.tsx" />
+ <tileset firstgid="18" source="../tilesets/walls_vertical.tsx" />
+ <tileset firstgid="26" source="../tilesets/room_builder_16.tsx" />
+ <tileset firstgid="417" source="../tilesets/interiors_objects.tsx" />
+ <layer id="1" name="Floor" width="28" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,4,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,2,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="Walls" width="28" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+11,0,0,0,11,0,0,0,11,0,0,0,11,0,0,0,11,0,0,0,11,0,0,0,11,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,0
+</data>
+ </layer>
+ <layer id="3" name="GroundDecoration" width="28" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,460,0,0,0,460,0,0,0,460,0,0,0,460,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,456,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="Furniture" color="#a0a0ff">
+  <object id="1" name="今日菜单" x="119" y="41" type="Interactable" width="194" height="38" gid="462">
+   <properties>
+    <property name="objectId" type="string" value="menu" />
+    <property name="displayName" type="string" value="今日菜单" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_menu" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="2" name="三扇校园窗" x="56" y="33" type="Interactable" width="49" height="32" gid="463">
+   <properties>
+    <property name="objectId" type="string" value="window_left" />
+    <property name="displayName" type="string" value="三扇校园窗" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="3" name="三扇校园窗" x="342" y="33" type="Interactable" width="49" height="32" gid="463">
+   <properties>
+    <property name="objectId" type="string" value="window_right" />
+    <property name="displayName" type="string" value="三扇校园窗" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="4" name="备餐台和汤锅" x="40" y="83" type="Interactable" width="65" height="43" gid="467">
+   <properties>
+    <property name="objectId" type="string" value="prep" />
+    <property name="displayName" type="string" value="备餐台和汤锅" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_prep" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="5" name="餐具柜" x="374" y="83" type="Interactable" width="32" height="48" gid="437">
+   <properties>
+    <property name="objectId" type="string" value="pantry" />
+    <property name="displayName" type="string" value="餐具柜" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_pantry" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="6" name="打餐窗口" x="86" y="118" type="Interactable" width="274" height="51" gid="475">
+   <properties>
+    <property name="objectId" type="string" value="serving_counter" />
+    <property name="displayName" type="string" value="打餐窗口" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_serving_counter" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="7" name="餐盘回收箱" x="378" y="138" type="Interactable" width="28" height="35" gid="476">
+   <properties>
+    <property name="objectId" type="string" value="tray_return" />
+    <property name="displayName" type="string" value="餐盘回收箱" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_tray_return" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="8" name="1 号餐桌" x="56" y="213" type="Interactable" width="97" height="59" gid="464">
+   <properties>
+    <property name="objectId" type="string" value="dining_1" />
+    <property name="displayName" type="string" value="1 号餐桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_dining_1" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="11" name="2 号餐桌" x="175" y="213" type="Interactable" width="97" height="59" gid="465">
+   <properties>
+    <property name="objectId" type="string" value="dining_2" />
+    <property name="displayName" type="string" value="2 号餐桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_dining_2" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="13" name="3 号餐桌" x="294" y="213" type="Interactable" width="97" height="59" gid="464">
+   <properties>
+    <property name="objectId" type="string" value="dining_3" />
+    <property name="displayName" type="string" value="3 号餐桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_dining_3" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="15" name="4 号餐桌" x="56" y="285" type="Interactable" width="97" height="59" gid="465">
+   <properties>
+    <property name="objectId" type="string" value="dining_4" />
+    <property name="displayName" type="string" value="4 号餐桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_dining_4" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="16" name="5 号餐桌" x="175" y="285" type="Interactable" width="97" height="59" gid="464">
+   <properties>
+    <property name="objectId" type="string" value="dining_5" />
+    <property name="displayName" type="string" value="5 号餐桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_dining_5" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="19" name="6 号餐桌" x="294" y="285" type="Interactable" width="97" height="59" gid="465">
+   <properties>
+    <property name="objectId" type="string" value="dining_6" />
+    <property name="displayName" type="string" value="6 号餐桌" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_dining_6" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="21" name="盆栽" x="33" y="314" type="Interactable" width="32" height="48" gid="421">
+   <properties>
+    <property name="objectId" type="string" value="plant_left" />
+    <property name="displayName" type="string" value="盆栽" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="22" name="盆栽" x="382" y="314" type="Interactable" width="32" height="48" gid="421">
+   <properties>
+    <property name="objectId" type="string" value="plant_right" />
+    <property name="displayName" type="string" value="盆栽" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="Items" color="#ffff80">
+  <object id="9" name="餐盘" x="94" y="184" type="Interactable" width="21" height="13" gid="479">
+   <properties>
+    <property name="objectId" type="string" value="tray_1" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="10" name="餐盘" x="122" y="188" type="Interactable" width="21" height="13" gid="478">
+   <properties>
+    <property name="objectId" type="string" value="tray_extra_1" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="12" name="餐盘" x="232" y="184" type="Interactable" width="21" height="13" gid="478">
+   <properties>
+    <property name="objectId" type="string" value="tray_2" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="14" name="餐盘" x="313" y="184" type="Interactable" width="21" height="13" gid="479">
+   <properties>
+    <property name="objectId" type="string" value="tray_3" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="17" name="餐盘" x="232" y="256" type="Interactable" width="21" height="13" gid="479">
+   <properties>
+    <property name="objectId" type="string" value="tray_5" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="18" name="餐盘" x="196" y="260" type="Interactable" width="21" height="13" gid="478">
+   <properties>
+    <property name="objectId" type="string" value="tray_extra_5" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="20" name="餐盘" x="313" y="256" type="Interactable" width="21" height="13" gid="478">
+   <properties>
+    <property name="objectId" type="string" value="tray_6" />
+    <property name="displayName" type="string" value="餐盘" />
+    <property name="interactable" type="bool" value="false" />
+    <property name="highlightType" type="string" value="none" />
+    <property name="interactionType" type="string" value="investigate" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+  <object id="23" name="走廊出口" x="199" y="320" type="Interactable" width="51" height="12" gid="457">
+   <properties>
+    <property name="objectId" type="string" value="exit" />
+    <property name="displayName" type="string" value="走廊出口" />
+    <property name="interactable" type="bool" value="true" />
+    <property name="highlightType" type="string" value="outline" />
+    <property name="interactionType" type="string" value="transition" />
+    <property name="hitTestType" type="string" value="alpha" />
+    <property name="eventId" type="string" value="ev_campus_cafeteria_exit" />
+    <property name="conditionId" type="string" value="" />
+    <property name="repeatable" type="bool" value="true" />
+    <property name="visible" type="bool" value="true" />
+    <property name="sortingOrder" type="int" value="0" />
+    <property name="stateId" type="string" value="default" />
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="Foreground" color="#80ffb0" />
+ <objectgroup id="7" name="Hotspots" color="#ff8080" />
+</map>

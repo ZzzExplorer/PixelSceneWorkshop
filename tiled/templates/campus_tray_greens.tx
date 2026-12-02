@@ -1,0 +1,80 @@
+{
+    "type": "template",
+    "object": {
+        "name": "餐盘",
+        "type": "Interactable",
+        "x": 0,
+        "y": 0,
+        "width": 21,
+        "height": 13,
+        "rotation": 0,
+        "gid": 62,
+        "visible": true,
+        "properties": [
+            {
+                "name": "objectId",
+                "type": "string",
+                "value": "campus_tray_greens"
+            },
+            {
+                "name": "displayName",
+                "type": "string",
+                "value": "餐盘"
+            },
+            {
+                "name": "interactable",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "highlightType",
+                "type": "string",
+                "value": "outline"
+            },
+            {
+                "name": "interactionType",
+                "type": "string",
+                "value": "pickup"
+            },
+            {
+                "name": "hitTestType",
+                "type": "string",
+                "value": "alpha"
+            },
+            {
+                "name": "eventId",
+                "type": "string",
+                "value": ""
+            },
+            {
+                "name": "conditionId",
+                "type": "string",
+                "value": ""
+            },
+            {
+                "name": "repeatable",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "visible",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "sortingOrder",
+                "type": "int",
+                "value": 0
+            },
+            {
+                "name": "stateId",
+                "type": "string",
+                "value": "default"
+            }
+        ]
+    },
+    "tileset": {
+        "firstgid": 1,
+        "source": "../tilesets/interiors_objects.tsx"
+    }
+}

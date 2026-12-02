@@ -1,0 +1,12 @@
+{
+  "sceneId": "campus_dorm",
+  "outDir": "exports/campus_dorm",
+  "background": "exports/campus_dorm/background.png",
+  "foreground": "exports/campus_dorm/foreground.png",
+  "objects": 19,
+  "interactable": 13,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

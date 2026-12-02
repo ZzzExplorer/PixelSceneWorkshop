@@ -1,0 +1,12 @@
+{
+  "sceneId": "example_house",
+  "outDir": "exports/example_house",
+  "background": "exports/example_house/background.png",
+  "foreground": "exports/example_house/foreground.png",
+  "objects": 29,
+  "interactable": 23,
+  "bakedForeground": 1,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

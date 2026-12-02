@@ -1,0 +1,624 @@
+[gd_scene load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/hover_prop.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/background.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_notice_board.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_clock.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_window.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_wash.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/outlines/dorm_wide_wash.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_bed_blue.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/outlines/campus_bed_blue.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_bed_gold.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/outlines/campus_bed_gold.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_lockers.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/outlines/campus_lockers.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_trunk.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_desk_teal.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/outlines/dorm_wide_desk_teal.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_desk_rust.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/outlines/dorm_wide_desk_rust.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_chair_teal.png" id="19"]
+[ext_resource type="Texture2D" path="res://assets/outlines/dorm_wide_chair_teal.png" id="20"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_chair_rust.png" id="21"]
+[ext_resource type="Texture2D" path="res://assets/outlines/dorm_wide_chair_rust.png" id="22"]
+[ext_resource type="Texture2D" path="res://assets/objects/deco_plant_pot_01.png" id="23"]
+[ext_resource type="Texture2D" path="res://assets/objects/campus_library_book.png" id="24"]
+[ext_resource type="Texture2D" path="res://assets/outlines/campus_library_book.png" id="25"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_slippers.png" id="26"]
+[ext_resource type="Texture2D" path="res://assets/objects/dorm_wide_threshold.png" id="27"]
+[ext_resource type="Texture2D" path="res://assets/outlines/dorm_wide_threshold.png" id="28"]
+[ext_resource type="Texture2D" path="res://assets/foreground.png" id="29"]
+
+[node name="DormPreview" type="Control"]
+texture_filter = 1
+clip_contents = true
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 960.0
+offset_bottom = 540.0
+mouse_filter = 2
+
+[node name="MapArt" type="Control" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+scale = Vector2(2, 2)
+mouse_filter = 2
+
+[node name="FixedSurfaces" type="Control" parent="MapArt"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="Background" type="TextureRect" parent="MapArt/FixedSurfaces"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("2")
+metadata/_edit_lock_ = true
+
+[node name="Furniture" type="Control" parent="MapArt"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+
+[node name="notice" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 219.0
+offset_top = 8.0
+offset_right = 256.0
+offset_bottom = 35.0
+mouse_filter = 2
+texture = ExtResource("3")
+metadata/object_id = "notice"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="clock" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 194.0
+offset_top = 12.0
+offset_right = 217.0
+offset_bottom = 35.0
+mouse_filter = 2
+texture = ExtResource("4")
+metadata/object_id = "clock"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="window_1" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 68.0
+offset_top = 9.0
+offset_right = 117.0
+offset_bottom = 41.0
+mouse_filter = 2
+texture = ExtResource("5")
+metadata/object_id = "window_1"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="window_2" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 135.0
+offset_top = 9.0
+offset_right = 184.0
+offset_bottom = 41.0
+mouse_filter = 2
+texture = ExtResource("5")
+metadata/object_id = "window_2"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="window_3" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 295.0
+offset_top = 9.0
+offset_right = 344.0
+offset_bottom = 41.0
+mouse_filter = 2
+texture = ExtResource("5")
+metadata/object_id = "window_3"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="window_4" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 362.0
+offset_top = 9.0
+offset_right = 411.0
+offset_bottom = 41.0
+mouse_filter = 2
+texture = ExtResource("5")
+metadata/object_id = "window_4"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="wash_stand" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 208.0
+offset_top = 49.0
+offset_right = 272.0
+offset_bottom = 114.0
+focus_mode = 0
+texture_normal = ExtResource("6")
+script = ExtResource("1")
+metadata/object_id = "wash_stand"
+metadata/movable = false
+metadata/_edit_lock_ = true
+metadata/event_id = "ev_dorm_960_wash_stand"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/wash_stand"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 65.0
+offset_bottom = 66.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("7")
+
+[node name="bed_1" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 69.0
+offset_top = 55.0
+offset_right = 117.0
+offset_bottom = 129.0
+focus_mode = 0
+texture_normal = ExtResource("8")
+script = ExtResource("1")
+metadata/object_id = "bed_1"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_bed_1"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/bed_1"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 49.0
+offset_bottom = 75.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("9")
+
+[node name="bed_2" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 136.0
+offset_top = 55.0
+offset_right = 184.0
+offset_bottom = 129.0
+focus_mode = 0
+texture_normal = ExtResource("10")
+script = ExtResource("1")
+metadata/object_id = "bed_2"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_bed_2"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/bed_2"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 49.0
+offset_bottom = 75.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("11")
+
+[node name="bed_3" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 296.0
+offset_top = 55.0
+offset_right = 344.0
+offset_bottom = 129.0
+focus_mode = 0
+texture_normal = ExtResource("8")
+script = ExtResource("1")
+metadata/object_id = "bed_3"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_bed_3"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/bed_3"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 49.0
+offset_bottom = 75.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("9")
+
+[node name="bed_4" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 363.0
+offset_top = 55.0
+offset_right = 411.0
+offset_bottom = 129.0
+focus_mode = 0
+texture_normal = ExtResource("10")
+script = ExtResource("1")
+metadata/object_id = "bed_4"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_bed_4"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/bed_4"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 49.0
+offset_bottom = 75.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("11")
+
+[node name="uniform_locker" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 20.0
+offset_top = 74.0
+offset_right = 66.0
+offset_bottom = 132.0
+focus_mode = 0
+texture_normal = ExtResource("12")
+script = ExtResource("1")
+metadata/object_id = "uniform_locker"
+metadata/movable = false
+metadata/_edit_lock_ = true
+metadata/event_id = "ev_dorm_960_uniform_locker"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/uniform_locker"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 47.0
+offset_bottom = 59.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("13")
+
+[node name="roommate_locker" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 414.0
+offset_top = 74.0
+offset_right = 460.0
+offset_bottom = 132.0
+mouse_filter = 2
+texture = ExtResource("12")
+metadata/object_id = "roommate_locker"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="trunk_1" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 76.0
+offset_top = 134.0
+offset_right = 106.0
+offset_bottom = 154.0
+mouse_filter = 2
+texture = ExtResource("14")
+metadata/object_id = "trunk_1"
+metadata/movable = true
+
+[node name="trunk_2" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 143.0
+offset_top = 134.0
+offset_right = 173.0
+offset_bottom = 154.0
+mouse_filter = 2
+texture = ExtResource("14")
+metadata/object_id = "trunk_2"
+metadata/movable = true
+
+[node name="trunk_3" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 303.0
+offset_top = 134.0
+offset_right = 333.0
+offset_bottom = 154.0
+mouse_filter = 2
+texture = ExtResource("14")
+metadata/object_id = "trunk_3"
+metadata/movable = true
+
+[node name="trunk_4" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 370.0
+offset_top = 134.0
+offset_right = 400.0
+offset_bottom = 154.0
+mouse_filter = 2
+texture = ExtResource("14")
+metadata/object_id = "trunk_4"
+metadata/movable = true
+
+[node name="desk_1" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 40.0
+offset_top = 171.0
+offset_right = 98.0
+offset_bottom = 209.0
+focus_mode = 0
+texture_normal = ExtResource("15")
+script = ExtResource("1")
+metadata/object_id = "desk_1"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_desk_1"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/desk_1"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 59.0
+offset_bottom = 39.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("16")
+
+[node name="desk_2" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 117.0
+offset_top = 171.0
+offset_right = 175.0
+offset_bottom = 209.0
+focus_mode = 0
+texture_normal = ExtResource("17")
+script = ExtResource("1")
+metadata/object_id = "desk_2"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_desk_2"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/desk_2"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 59.0
+offset_bottom = 39.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("18")
+
+[node name="desk_3" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 305.0
+offset_top = 171.0
+offset_right = 363.0
+offset_bottom = 209.0
+focus_mode = 0
+texture_normal = ExtResource("15")
+script = ExtResource("1")
+metadata/object_id = "desk_3"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_desk_3"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/desk_3"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 59.0
+offset_bottom = 39.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("16")
+
+[node name="desk_4" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 382.0
+offset_top = 171.0
+offset_right = 440.0
+offset_bottom = 209.0
+focus_mode = 0
+texture_normal = ExtResource("17")
+script = ExtResource("1")
+metadata/object_id = "desk_4"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_desk_4"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/desk_4"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 59.0
+offset_bottom = 39.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("18")
+
+[node name="chair_1" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 56.0
+offset_top = 205.0
+offset_right = 79.0
+offset_bottom = 229.0
+focus_mode = 0
+texture_normal = ExtResource("19")
+script = ExtResource("1")
+metadata/object_id = "chair_1"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_chair_1"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/chair_1"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 24.0
+offset_bottom = 25.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("20")
+
+[node name="chair_2" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 133.0
+offset_top = 205.0
+offset_right = 156.0
+offset_bottom = 229.0
+focus_mode = 0
+texture_normal = ExtResource("21")
+script = ExtResource("1")
+metadata/object_id = "chair_2"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_chair_2"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/chair_2"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 24.0
+offset_bottom = 25.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("22")
+
+[node name="chair_3" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 321.0
+offset_top = 205.0
+offset_right = 344.0
+offset_bottom = 229.0
+focus_mode = 0
+texture_normal = ExtResource("19")
+script = ExtResource("1")
+metadata/object_id = "chair_3"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_chair_3"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/chair_3"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 24.0
+offset_bottom = 25.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("20")
+
+[node name="chair_4" type="TextureButton" parent="MapArt/Furniture"]
+offset_left = 398.0
+offset_top = 205.0
+offset_right = 421.0
+offset_bottom = 229.0
+focus_mode = 0
+texture_normal = ExtResource("21")
+script = ExtResource("1")
+metadata/object_id = "chair_4"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_chair_4"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Furniture/chair_4"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 24.0
+offset_bottom = 25.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("22")
+
+[node name="plant_left" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 18.0
+offset_top = 198.0
+offset_right = 50.0
+offset_bottom = 246.0
+mouse_filter = 2
+texture = ExtResource("23")
+metadata/object_id = "plant_left"
+metadata/movable = true
+
+[node name="plant_right" type="TextureRect" parent="MapArt/Furniture"]
+offset_left = 432.0
+offset_top = 198.0
+offset_right = 464.0
+offset_bottom = 246.0
+mouse_filter = 2
+texture = ExtResource("23")
+metadata/object_id = "plant_right"
+metadata/movable = true
+
+[node name="Items" type="Control" parent="MapArt"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+
+[node name="book_1" type="TextureRect" parent="MapArt/Items"]
+offset_left = 61.0
+offset_top = 182.0
+offset_right = 72.0
+offset_bottom = 192.0
+mouse_filter = 2
+texture = ExtResource("24")
+metadata/object_id = "book_1"
+metadata/movable = true
+
+[node name="book_2" type="TextureButton" parent="MapArt/Items"]
+offset_left = 131.0
+offset_top = 182.0
+offset_right = 142.0
+offset_bottom = 192.0
+focus_mode = 0
+texture_normal = ExtResource("24")
+script = ExtResource("1")
+metadata/object_id = "book_2"
+metadata/movable = true
+metadata/event_id = "ev_dorm_960_book_2"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Items/book_2"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 12.0
+offset_bottom = 11.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("25")
+
+[node name="book_3" type="TextureRect" parent="MapArt/Items"]
+offset_left = 326.0
+offset_top = 182.0
+offset_right = 337.0
+offset_bottom = 192.0
+mouse_filter = 2
+texture = ExtResource("24")
+metadata/object_id = "book_3"
+metadata/movable = true
+
+[node name="book_4" type="TextureRect" parent="MapArt/Items"]
+offset_left = 396.0
+offset_top = 182.0
+offset_right = 407.0
+offset_bottom = 192.0
+mouse_filter = 2
+texture = ExtResource("24")
+metadata/object_id = "book_4"
+metadata/movable = true
+
+[node name="slippers_right" type="TextureRect" parent="MapArt/Items"]
+offset_left = 308.0
+offset_top = 226.0
+offset_right = 324.0
+offset_bottom = 240.0
+mouse_filter = 2
+texture = ExtResource("26")
+metadata/object_id = "slippers_right"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="slippers_left" type="TextureRect" parent="MapArt/Items"]
+offset_left = 154.0
+offset_top = 232.0
+offset_right = 170.0
+offset_bottom = 246.0
+mouse_filter = 2
+texture = ExtResource("26")
+metadata/object_id = "slippers_left"
+metadata/movable = false
+metadata/_edit_lock_ = true
+
+[node name="exit" type="TextureButton" parent="MapArt/Items"]
+offset_left = 192.0
+offset_top = 246.0
+offset_right = 288.0
+offset_bottom = 270.0
+focus_mode = 0
+texture_normal = ExtResource("27")
+script = ExtResource("1")
+metadata/object_id = "exit"
+metadata/movable = false
+metadata/_edit_lock_ = true
+metadata/event_id = "ev_dorm_960_exit"
+
+[node name="Outline" type="TextureRect" parent="MapArt/Items/exit"]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 97.0
+offset_bottom = 25.0
+mouse_filter = 2
+visible = false
+texture = ExtResource("28")
+
+[node name="Foreground" type="Control" parent="MapArt"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="Overlay" type="TextureRect" parent="MapArt/Foreground"]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 480.0
+offset_bottom = 270.0
+mouse_filter = 2
+texture = ExtResource("29")
+metadata/_edit_lock_ = true

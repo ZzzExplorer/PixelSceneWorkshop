@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-01T09:35:49+08:00",
+  "scenes": [
+    {
+      "sceneId": "campus_cafeteria",
+      "sceneName": "学校食堂",
+      "dir": "campus_cafeteria",
+      "objects": 23
+    },
+    {
+      "sceneId": "campus_classroom",
+      "sceneName": "普通教室",
+      "dir": "campus_classroom",
+      "objects": 22
+    },
+    {
+      "sceneId": "campus_dorm",
+      "sceneName": "四人宿舍",
+      "dir": "campus_dorm",
+      "objects": 19
+    },
+    {
+      "sceneId": "campus_dorm_960",
+      "sceneName": "四人宿舍 · 宽屏",
+      "dir": "campus_dorm_960",
+      "objects": 34
+    },
+    {
+      "sceneId": "example_house",
+      "sceneName": "示例小屋（卧室 / 厨房 / 客厅）",
+      "dir": "example_house",
+      "objects": 29
+    }
+  ]
+}

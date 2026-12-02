@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelSceneWorkshop · 场景预览</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="dot"></span>
+    <strong>PixelSceneWorkshop</strong>
+    <span class="sub">场景预览 / 交互验证</span>
+  </div>
+  <div class="controls">
+    <select id="sceneSelect" title="选择导出场景"></select>
+    <button id="zoomOut" title="缩小">−</button>
+    <span id="zoomLabel">1x</span>
+    <button id="zoomIn" title="放大">+</button>
+    <button id="zoomFit" title="适应窗口">适应</button>
+    <label class="chk"><input type="checkbox" id="showAreas"> 显示检测区域</label>
+    <label class="chk"><input type="checkbox" id="showFootprint"> 显示占地</label>
+    <button id="reset" title="重新载入场景">重置场景</button>
+  </div>
+</header>
+
+<main>
+  <div id="stage">
+    <canvas id="scene"></canvas>
+    <div id="hint">鼠标移到家具上看高亮 · 点击查看 objectId / eventId</div>
+  </div>
+
+  <aside id="panel">
+    <h2>对象信息</h2>
+    <div id="info" class="empty">未选中对象</div>
+    <h2>场景</h2>
+    <dl id="sceneInfo"></dl>
+    <h2>操作日志</h2>
+    <ul id="log"></ul>
+  </aside>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

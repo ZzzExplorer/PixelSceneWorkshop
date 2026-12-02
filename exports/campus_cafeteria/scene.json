@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "campus_cafeteria",
+  "sceneName": "学校食堂",
+  "generatedAt": "2026-12-01T00:24:01+08:00",
+  "mapFile": "tiled/maps/campus_cafeteria.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 28,
+    "tilesH": 20,
+    "pxW": 448,
+    "pxH": 320
+  },
+  "imageSize": {
+    "width": 448,
+    "height": 320
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "tilePlacement": "tiles are drawn with their bottom-left corner at the cell's bottom-left",
+    "objectX": "sprite left (top-left origin)",
+    "objectY": "sprite top (top-left origin)",
+    "tiledObjectX": "Tiled raw value = sprite bottom-left x",
+    "tiledObjectY": "Tiled raw value = sprite bottom-left y",
+    "pivot": "suggested anchor relative to the sprite, bottom-center by default",
+    "toYUpEngine": "y_up = imageHeight - y - height ; for the raw Tiled value y_up = imageHeight - tiledY"
+  },
+  "layers": [
+    {
+      "name": "Floor",
+      "type": "tile",
+      "purpose": "地板"
+    },
+    {
+      "name": "Walls",
+      "type": "tile",
+      "purpose": "墙壁"
+    },
+    {
+      "name": "GroundDecoration",
+      "type": "tile",
+      "purpose": "地毯等地面装饰"
+    },
+    {
+      "name": "Furniture",
+      "type": "object",
+      "purpose": "独立家具"
+    },
+    {
+      "name": "Items",
+      "type": "object",
+      "purpose": "信件、书籍等小型物品"
+    },
+    {
+      "name": "Foreground",
+      "type": "object",
+      "purpose": "前景遮挡物"
+    },
+    {
+      "name": "Hotspots",
+      "type": "object",
+      "purpose": "自定义交互区域"
+    }
+  ],
+  "layerStats": {
+    "Floor": {
+      "drawn": 72,
+      "missingTileset": 0,
+      "missingImage": 0
+    },
+    "Walls": {
+      "drawn": 17,
+      "missingTileset": 0,
+      "missingImage": 0
+    },
+    "GroundDecoration": {
+      "drawn": 5,
+      "missingTileset": 0,
+      "missingImage": 0
+    }
+  },
+  "objects": [
+    {
+      "objectId": "window_left",
+      "tiledObjectId": 2,
+      "name": "三扇校园窗",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_window",
+      "type": "Interactable",
+      "x": 56.0,
+      "y": 1.0,
+      "width": 49.0,
+      "height": 32.0,
+      "tiledX": 56.0,
+      "tiledY": 33.0,
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 56.0,
+          "y": 1.0
+        }
+      },
+      "sortY": 33.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_window.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "width": 49,
+        "height": 4,
+        "tiles": [
+          3.0625,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 49,
+        "height": 32
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "window_right",
+      "tiledObjectId": 3,
+      "name": "三扇校园窗",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_window",
+      "type": "Interactable",
+      "x": 342.0,
+      "y": 1.0,
+      "width": 49.0,
+      "height": 32.0,
+      "tiledX": 342.0,
+      "tiledY": 33.0,
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 342.0,
+          "y": 1.0
+        }
+      },
+      "sortY": 33.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_window.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "width": 49,
+        "height": 4,
+        "tiles": [
+          3.0625,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 49,
+        "height": 32
+      },
+      "renderIndex": 1
+    },
+    {
+      "objectId": "menu",
+      "tiledObjectId": 1,
+      "name": "今日菜单",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_menu_board",
+      "type": "Interactable",
+      "x": 119.0,
+      "y": 3.0,
+      "width": 194.0,
+      "height": 38.0,
+      "tiledX": 119.0,
+      "tiledY": 41.0,
+      "pivot": {
+        "x": 97,
+        "y": 38,
+        "mode": "bottom-center",
+        "world": {
+          "x": 119.0,
+          "y": 3.0
+        }
+      },
+      "sortY": 41.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_menu",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_menu_board.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 34,
+        "width": 194,
+        "height": 4,
+        "tiles": [
+          12.125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 194,
+        "height": 38
+      },
+      "renderIndex": 2
+    },
+    {
+      "objectId": "prep",
+      "tiledObjectId": 4,
+      "name": "备餐台和汤锅",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_prep_station",
+      "type": "Interactable",
+      "x": 40.0,
+      "y": 40.0,
+      "width": 65.0,
+      "height": 43.0,
+      "tiledX": 40.0,
+      "tiledY": 83.0,
+      "pivot": {
+        "x": 32,
+        "y": 43,
+        "mode": "bottom-center",
+        "world": {
+          "x": 40.0,
+          "y": 40.0
+        }
+      },
+      "sortY": 83.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_prep",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_prep_station.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 33,
+        "width": 65,
+        "height": 10,
+        "tiles": [
+          4.0625,
+          0.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 65,
+        "height": 43
+      },
+      "renderIndex": 3
+    },
+    {
+      "objectId": "pantry",
+      "tiledObjectId": 5,
+      "name": "餐具柜",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_pantry_wood_01",
+      "type": "Interactable",
+      "x": 374.0,
+      "y": 35.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 374.0,
+      "tiledY": 83.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 374.0,
+          "y": 35.0
+        }
+      },
+      "sortY": 83.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_pantry",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_pantry_wood_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 4
+    },
+    {
+      "objectId": "serving_counter",
+      "tiledObjectId": 6,
+      "name": "打餐窗口",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_serving_counter",
+      "type": "Interactable",
+      "x": 86.0,
+      "y": 67.0,
+      "width": 274.0,
+      "height": 51.0,
+      "tiledX": 86.0,
+      "tiledY": 118.0,
+      "pivot": {
+        "x": 137,
+        "y": 51,
+        "mode": "bottom-center",
+        "world": {
+          "x": 86.0,
+          "y": 67.0
+        }
+      },
+      "sortY": 118.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_serving_counter",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_serving_counter.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 21,
+        "width": 274,
+        "height": 30,
+        "tiles": [
+          17.125,
+          1.875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 274,
+        "height": 51
+      },
+      "renderIndex": 5
+    },
+    {
+      "objectId": "tray_return",
+      "tiledObjectId": 7,
+      "name": "餐盘回收箱",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_tray_return",
+      "type": "Interactable",
+      "x": 378.0,
+      "y": 103.0,
+      "width": 28.0,
+      "height": 35.0,
+      "tiledX": 378.0,
+      "tiledY": 138.0,
+      "pivot": {
+        "x": 14,
+        "y": 35,
+        "mode": "bottom-center",
+        "world": {
+          "x": 378.0,
+          "y": 103.0
+        }
+      },
+      "sortY": 138.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_tray_return",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_return.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 25,
+        "width": 26,
+        "height": 10,
+        "tiles": [
+          1.625,
+          0.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 28,
+        "height": 35
+      },
+      "renderIndex": 6
+    },
+    {
+      "objectId": "dining_1",
+      "tiledObjectId": 8,
+      "name": "1 号餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_dining_set_green",
+      "type": "Interactable",
+      "x": 56.0,
+      "y": 154.0,
+      "width": 97.0,
+      "height": 59.0,
+      "tiledX": 56.0,
+      "tiledY": 213.0,
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center",
+        "world": {
+          "x": 56.0,
+          "y": 154.0
+        }
+      },
+      "sortY": 213.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_dining_1",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_dining_set_green.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 97,
+        "height": 59
+      },
+      "renderIndex": 7
+    },
+    {
+      "objectId": "dining_2",
+      "tiledObjectId": 11,
+      "name": "2 号餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_dining_set_rust",
+      "type": "Interactable",
+      "x": 175.0,
+      "y": 154.0,
+      "width": 97.0,
+      "height": 59.0,
+      "tiledX": 175.0,
+      "tiledY": 213.0,
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center",
+        "world": {
+          "x": 175.0,
+          "y": 154.0
+        }
+      },
+      "sortY": 213.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_dining_2",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_dining_set_rust.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 97,
+        "height": 59
+      },
+      "renderIndex": 8
+    },
+    {
+      "objectId": "dining_3",
+      "tiledObjectId": 13,
+      "name": "3 号餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_dining_set_green",
+      "type": "Interactable",
+      "x": 294.0,
+      "y": 154.0,
+      "width": 97.0,
+      "height": 59.0,
+      "tiledX": 294.0,
+      "tiledY": 213.0,
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center",
+        "world": {
+          "x": 294.0,
+          "y": 154.0
+        }
+      },
+      "sortY": 213.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_dining_3",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_dining_set_green.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 97,
+        "height": 59
+      },
+      "renderIndex": 9
+    },
+    {
+      "objectId": "dining_4",
+      "tiledObjectId": 15,
+      "name": "4 号餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_dining_set_rust",
+      "type": "Interactable",
+      "x": 56.0,
+      "y": 226.0,
+      "width": 97.0,
+      "height": 59.0,
+      "tiledX": 56.0,
+      "tiledY": 285.0,
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center",
+        "world": {
+          "x": 56.0,
+          "y": 226.0
+        }
+      },
+      "sortY": 285.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_dining_4",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_dining_set_rust.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 97,
+        "height": 59
+      },
+      "renderIndex": 10
+    },
+    {
+      "objectId": "dining_5",
+      "tiledObjectId": 16,
+      "name": "5 号餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_dining_set_green",
+      "type": "Interactable",
+      "x": 175.0,
+      "y": 226.0,
+      "width": 97.0,
+      "height": 59.0,
+      "tiledX": 175.0,
+      "tiledY": 285.0,
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center",
+        "world": {
+          "x": 175.0,
+          "y": 226.0
+        }
+      },
+      "sortY": 285.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_dining_5",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_dining_set_green.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 97,
+        "height": 59
+      },
+      "renderIndex": 11
+    },
+    {
+      "objectId": "dining_6",
+      "tiledObjectId": 19,
+      "name": "6 号餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_dining_set_rust",
+      "type": "Interactable",
+      "x": 294.0,
+      "y": 226.0,
+      "width": 97.0,
+      "height": 59.0,
+      "tiledX": 294.0,
+      "tiledY": 285.0,
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center",
+        "world": {
+          "x": 294.0,
+          "y": 226.0
+        }
+      },
+      "sortY": 285.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_dining_6",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_dining_set_rust.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 97,
+        "height": 59
+      },
+      "renderIndex": 12
+    },
+    {
+      "objectId": "plant_left",
+      "tiledObjectId": 21,
+      "name": "盆栽",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_plant_pot_01",
+      "type": "Interactable",
+      "x": 33.0,
+      "y": 266.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 33.0,
+      "tiledY": 314.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 33.0,
+          "y": 266.0
+        }
+      },
+      "sortY": 314.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_plant_pot_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 13
+    },
+    {
+      "objectId": "plant_right",
+      "tiledObjectId": 22,
+      "name": "盆栽",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_plant_pot_01",
+      "type": "Interactable",
+      "x": 382.0,
+      "y": 266.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 382.0,
+      "tiledY": 314.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 382.0,
+          "y": 266.0
+        }
+      },
+      "sortY": 314.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_plant_pot_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 14
+    },
+    {
+      "objectId": "tray_1",
+      "tiledObjectId": 9,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_rice",
+      "type": "Interactable",
+      "x": 94.0,
+      "y": 171.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 94.0,
+      "tiledY": 184.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 94.0,
+          "y": 171.0
+        }
+      },
+      "sortY": 184.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_rice.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 15
+    },
+    {
+      "objectId": "tray_2",
+      "tiledObjectId": 12,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_greens",
+      "type": "Interactable",
+      "x": 232.0,
+      "y": 171.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 232.0,
+      "tiledY": 184.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 232.0,
+          "y": 171.0
+        }
+      },
+      "sortY": 184.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_greens.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 16
+    },
+    {
+      "objectId": "tray_3",
+      "tiledObjectId": 14,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_rice",
+      "type": "Interactable",
+      "x": 313.0,
+      "y": 171.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 313.0,
+      "tiledY": 184.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 313.0,
+          "y": 171.0
+        }
+      },
+      "sortY": 184.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_rice.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 17
+    },
+    {
+      "objectId": "tray_extra_1",
+      "tiledObjectId": 10,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_greens",
+      "type": "Interactable",
+      "x": 122.0,
+      "y": 175.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 122.0,
+      "tiledY": 188.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 122.0,
+          "y": 175.0
+        }
+      },
+      "sortY": 188.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_greens.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 18
+    },
+    {
+      "objectId": "tray_5",
+      "tiledObjectId": 17,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_rice",
+      "type": "Interactable",
+      "x": 232.0,
+      "y": 243.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 232.0,
+      "tiledY": 256.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 232.0,
+          "y": 243.0
+        }
+      },
+      "sortY": 256.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_rice.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 19
+    },
+    {
+      "objectId": "tray_6",
+      "tiledObjectId": 20,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_greens",
+      "type": "Interactable",
+      "x": 313.0,
+      "y": 243.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 313.0,
+      "tiledY": 256.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 313.0,
+          "y": 243.0
+        }
+      },
+      "sortY": 256.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_greens.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 20
+    },
+    {
+      "objectId": "tray_extra_5",
+      "tiledObjectId": 18,
+      "name": "餐盘",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_tray_greens",
+      "type": "Interactable",
+      "x": 196.0,
+      "y": 247.0,
+      "width": 21.0,
+      "height": 13.0,
+      "tiledX": 196.0,
+      "tiledY": 260.0,
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center",
+        "world": {
+          "x": 196.0,
+          "y": 247.0
+        }
+      },
+      "sortY": 260.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_tray_greens.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 21,
+        "height": 13
+      },
+      "renderIndex": 21
+    },
+    {
+      "objectId": "exit",
+      "tiledObjectId": 23,
+      "name": "走廊出口",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_threshold",
+      "type": "Interactable",
+      "x": 199.0,
+      "y": 308.0,
+      "width": 51.0,
+      "height": 12.0,
+      "tiledX": 199.0,
+      "tiledY": 320.0,
+      "pivot": {
+        "x": 25,
+        "y": 12,
+        "mode": "bottom-center",
+        "world": {
+          "x": 199.0,
+          "y": 308.0
+        }
+      },
+      "sortY": 320.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "transition",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_cafeteria_exit",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_threshold.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 8,
+        "width": 51,
+        "height": 4,
+        "tiles": [
+          3.1875,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 51,
+        "height": 12
+      },
+      "renderIndex": 22
+    }
+  ],
+  "stats": {
+    "objects": 23,
+    "interactable": 12,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 12
+  }
+}

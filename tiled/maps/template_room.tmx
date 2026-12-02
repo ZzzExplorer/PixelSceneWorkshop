@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="12" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="1">
+ <properties>
+  <property name="sceneId" type="string" value="template_room" />
+  <property name="sceneName" type="string" value="空白房间模板" />
+  <property name="grid" type="string" value="16" />
+  <property name="layerSpec" type="string" value="Floor,Walls,GroundDecoration,Furniture,Items,Foreground,Hotspots" />
+ </properties>
+ <tileset firstgid="1" source="../tilesets/floors.tsx" />
+ <tileset firstgid="10" source="../tilesets/walls.tsx" />
+ <tileset firstgid="18" source="../tilesets/walls_vertical.tsx" />
+ <tileset firstgid="26" source="../tilesets/room_builder_16.tsx" />
+ <tileset firstgid="417" source="../tilesets/interiors_objects.tsx" />
+ <layer id="1" name="Floor" width="12" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="Walls" width="12" height="10">
+  <data encoding="csv">
+10,0,0,0,10,0,0,0,10,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="3" name="GroundDecoration" width="12" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="Furniture" color="#a0a0ff" />
+ <objectgroup id="5" name="Items" color="#ffff80" />
+ <objectgroup id="6" name="Foreground" color="#80ffb0" />
+ <objectgroup id="7" name="Hotspots" color="#ff8080" />
+</map>

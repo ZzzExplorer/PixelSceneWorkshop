@@ -1,0 +1,16 @@
+{
+  "_comment": "The pack ships modular pieces (curtain panels / sofa arm+seat). A prefab stitches those source sprites into ONE transparent PNG so that a complete piece of furniture stays a single Tiled object. Only pixels from the original pack are used - nothing is redrawn.",
+  "prefabs": [
+    {
+      "id": "deco_curtain_pair_01",
+      "name": "对开窗帘",
+      "category": "Decoration",
+      "tags": ["curtain", "window", "wall", "modular"],
+      "parts": [
+        { "asset": "it_1222_57", "dx": 0 },
+        { "asset": "it_1222_81", "dx": 30 }
+      ],
+      "trim": true
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "_comment": "Seed list used by tools/curate.py. 'assetId' is the auto id (it_<y>_<x>) produced by the first extraction pass; curate.py converts each entry into a sourceRectangle key inside configs/asset_names.json so that re-extraction keeps the name.",
+  "assets": [
+    {
+      "assetId": "it_779_66",
+      "id": "fur_bed_wood_01",
+      "name": "木制顶篷床",
+      "category": "Furniture",
+      "tags": [
+        "bed",
+        "bedroom",
+        "wood",
+        "sleep"
+      ]
+    },
+    {
+      "assetId": "it_779_34",
+      "id": "fur_bed_wood_02",
+      "name": "木制单人床",
+      "category": "Furniture",
+      "tags": [
+        "bed",
+        "bedroom",
+        "wood",
+        "sleep"
+      ]
+    },
+    {
+      "assetId": "it_772_114",
+      "id": "fur_wardrobe_wood_01",
+      "name": "木制双门衣柜",
+      "category": "Furniture",
+      "tags": [
+        "wardrobe",
+        "storage",
+        "bedroom",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_980_2",
+      "id": "fur_dresser_wood_01",
+      "name": "木制五斗柜",
+      "category": "Furniture",
+      "tags": [
+        "dresser",
+        "storage",
+        "bedroom",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_704_64",
+      "id": "fur_nightstand_purple_01",
+      "name": "紫色梳妆台",
+      "category": "Furniture",
+      "tags": [
+        "nightstand",
+        "bedroom",
+        "vanity",
+        "purple"
+      ]
+    },
+    {
+      "assetId": "it_749_37",
+      "id": "fur_bench_purple_01",
+      "name": "紫色长凳",
+      "category": "Furniture",
+      "tags": [
+        "bench",
+        "seating",
+        "bedroom",
+        "purple"
+      ]
+    },
+    {
+      "assetId": "it_296_32",
+      "id": "fur_bookshelf_color_01",
+      "name": "彩色书架",
+      "category": "Furniture",
+      "tags": [
+        "bookshelf",
+        "storage",
+        "living",
+        "clue",
+        "books"
+      ]
+    },
+    {
+      "assetId": "it_583_82",
+      "id": "fur_desk_green_01",
+      "name": "深绿书桌",
+      "category": "Furniture",
+      "tags": [
+        "desk",
+        "study",
+        "writing",
+        "table"
+      ]
+    },
+    {
+      "assetId": "it_497_146",
+      "id": "fur_chair_brown_01",
+      "name": "棕色木椅",
+      "category": "Furniture",
+      "tags": [
+        "chair",
+        "seating",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_529_193",
+      "id": "fur_chair_red_01",
+      "name": "红背木椅",
+      "category": "Furniture",
+      "tags": [
+        "chair",
+        "seating",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_1376_144",
+      "id": "fur_stove_wood_01",
+      "name": "柴火炉灶",
+      "category": "Furniture",
+      "tags": [
+        "kitchen",
+        "stove",
+        "cooking",
+        "fire"
+      ]
+    },
+    {
+      "assetId": "it_820_114",
+      "id": "fur_pantry_wood_01",
+      "name": "木制餐具柜",
+      "category": "Furniture",
+      "tags": [
+        "kitchen",
+        "storage",
+        "cabinet",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_577_16",
+      "id": "fur_counter_kitchen_01",
+      "name": "厨房操作台",
+      "category": "Furniture",
+      "tags": [
+        "kitchen",
+        "counter",
+        "cooking",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_860_80",
+      "id": "fur_table_low_01",
+      "name": "矮木桌",
+      "category": "Furniture",
+      "tags": [
+        "table",
+        "living",
+        "low"
+      ]
+    },
+    {
+      "assetId": "it_827_33",
+      "id": "fur_bench_lattice_01",
+      "name": "格纹长凳",
+      "category": "Furniture",
+      "tags": [
+        "bench",
+        "seating",
+        "living"
+      ]
+    },
+    {
+      "assetId": "it_387_176",
+      "id": "door_wood_01",
+      "name": "木门",
+      "category": "Door & Window",
+      "tags": [
+        "door",
+        "exit",
+        "wood"
+      ]
+    },
+    {
+      "assetId": "it_391_115",
+      "id": "window_red_frame_01",
+      "name": "红框窗户",
+      "category": "Door & Window",
+      "tags": [
+        "window",
+        "wall",
+        "light"
+      ]
+    },
+    {
+      "assetId": "it_423_13",
+      "id": "door_sliding_glass_01",
+      "name": "玻璃推拉门",
+      "category": "Door & Window",
+      "tags": [
+        "door",
+        "glass",
+        "balcony"
+      ]
+    },
+    {
+      "assetId": "it_674_3",
+      "id": "deco_rug_green_01",
+      "name": "绿色地毯",
+      "category": "Decoration",
+      "tags": [
+        "rug",
+        "floor",
+        "bedroom"
+      ]
+    },
+    {
+      "assetId": "it_244_114",
+      "id": "deco_rug_red_01",
+      "name": "红纹地毯",
+      "category": "Decoration",
+      "tags": [
+        "rug",
+        "floor",
+        "living"
+      ]
+    },
+    {
+      "assetId": "it_451_163",
+      "id": "deco_rug_green_small_01",
+      "name": "小方毯",
+      "category": "Decoration",
+      "tags": [
+        "rug",
+        "floor",
+        "small"
+      ]
+    },
+    {
+      "assetId": "it_1065_160",
+      "id": "deco_poster_map_01",
+      "name": "世界地图挂画",
+      "category": "Decoration",
+      "tags": [
+        "poster",
+        "wall",
+        "map"
+      ]
+    },
+    {
+      "assetId": "it_346_165",
+      "id": "deco_painting_green_01",
+      "name": "绿色风景画",
+      "category": "Decoration",
+      "tags": [
+        "painting",
+        "wall",
+        "art"
+      ]
+    },
+    {
+      "assetId": "it_713_167",
+      "id": "deco_plant_pot_01",
+      "name": "盆栽",
+      "category": "Decoration",
+      "tags": [
+        "plant",
+        "greenery",
+        "decor"
+      ]
+    },
+    {
+      "assetId": "it_856_176",
+      "id": "deco_lamp_red_01",
+      "name": "红色台灯",
+      "category": "Decoration",
+      "tags": [
+        "lamp",
+        "light",
+        "bedroom"
+      ]
+    },
+    {
+      "assetId": "it_1057_193",
+      "id": "deco_globe_01",
+      "name": "地球仪",
+      "category": "Decoration",
+      "tags": [
+        "globe",
+        "study",
+        "living"
+      ]
+    },
+    {
+      "assetId": "it_160_224",
+      "id": "item_book_blue_01",
+      "name": "蓝色封面的书",
+      "category": "Item",
+      "tags": [
+        "book",
+        "pickup",
+        "clue",
+        "clue-item"
+      ]
+    },
+    {
+      "assetId": "it_945_113",
+      "id": "item_ledger_01",
+      "name": "旧账簿",
+      "category": "Item",
+      "tags": [
+        "book",
+        "paper",
+        "pickup",
+        "clue"
+      ]
+    },
+    {
+      "assetId": "it_572_144",
+      "id": "item_letter_01",
+      "name": "信件",
+      "category": "Item",
+      "tags": [
+        "letter",
+        "paper",
+        "pickup",
+        "story"
+      ]
+    },
+    {
+      "assetId": "it_197_180",
+      "id": "item_burger_01",
+      "name": "汉堡",
+      "category": "Item",
+      "tags": [
+        "food",
+        "kitchen",
+        "pickup"
+      ]
+    },
+    {
+      "assetId": "it_213_196",
+      "id": "item_tomato_01",
+      "name": "番茄",
+      "category": "Item",
+      "tags": [
+        "food",
+        "kitchen",
+        "pickup"
+      ]
+    },
+    {
+      "assetId": "it_209_97",
+      "id": "item_bread_01",
+      "name": "面包",
+      "category": "Item",
+      "tags": [
+        "food",
+        "kitchen",
+        "pickup"
+      ]
+    },
+    {
+      "assetId": "it_177_193",
+      "id": "item_crate_01",
+      "name": "木箱",
+      "category": "Item",
+      "tags": [
+        "container",
+        "storage",
+        "pickup"
+      ]
+    },
+    {
+      "assetId": "it_884_144",
+      "id": "item_cup_01",
+      "name": "水杯",
+      "category": "Item",
+      "tags": [
+        "cup",
+        "kitchen",
+        "pickup"
+      ]
+    },
+    {
+      "assetId": "it_216_117",
+      "id": "fur_sofa_brown_01",
+      "name": "棕色沙发",
+      "category": "Furniture",
+      "tags": [
+        "sofa",
+        "seating",
+        "living",
+        "couch"
+      ]
+    },
+    {
+      "assetId": "it_253_16",
+      "id": "fur_table_dining_01",
+      "name": "六人餐桌",
+      "category": "Furniture",
+      "tags": [
+        "table",
+        "dining",
+        "kitchen",
+        "seating"
+      ]
+    },
+    {
+      "assetId": "it_217_52",
+      "id": "window_blue_01",
+      "name": "蓝天窗户",
+      "category": "Door & Window",
+      "tags": [
+        "window",
+        "wall",
+        "light",
+        "sky"
+      ]
+    },
+    {
+      "assetId": "it_730_117",
+      "id": "fur_bed_purple_01",
+      "name": "紫色双人床",
+      "category": "Furniture",
+      "tags": [
+        "bed",
+        "bedroom",
+        "purple",
+        "sleep"
+      ]
+    }
+  ]
+}

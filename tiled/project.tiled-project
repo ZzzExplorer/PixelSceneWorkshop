@@ -1,0 +1,131 @@
+{
+    "automappingRulesFile": "",
+    "commands": [],
+    "compatibilityVersion": 1100,
+    "extensionsPath": "",
+    "folders": [
+        "maps",
+        "templates",
+        "tilesets"
+    ],
+    "propertyTypes": [
+        {
+            "name": "HighlightType",
+            "type": "enum",
+            "values": [
+                "none",
+                "outline",
+                "bright"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "name": "InteractionType",
+            "type": "enum",
+            "values": [
+                "investigate",
+                "pickup",
+                "dialogue",
+                "transition"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "name": "HitTestType",
+            "type": "enum",
+            "values": [
+                "alpha",
+                "rectangle",
+                "polygon"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "name": "Interactable",
+            "type": "class",
+            "color": "#ffa500",
+            "members": [
+                {
+                    "name": "objectId",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "displayName",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "interactable",
+                    "type": "bool",
+                    "value": true
+                },
+                {
+                    "name": "highlightType",
+                    "type": "string",
+                    "propertyType": "HighlightType",
+                    "value": "outline"
+                },
+                {
+                    "name": "interactionType",
+                    "type": "string",
+                    "propertyType": "InteractionType",
+                    "value": "investigate"
+                },
+                {
+                    "name": "hitTestType",
+                    "type": "string",
+                    "propertyType": "HitTestType",
+                    "value": "alpha"
+                },
+                {
+                    "name": "eventId",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "conditionId",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "repeatable",
+                    "type": "bool",
+                    "value": true
+                },
+                {
+                    "name": "visible",
+                    "type": "bool",
+                    "value": true
+                },
+                {
+                    "name": "sortingOrder",
+                    "type": "int",
+                    "value": 0
+                },
+                {
+                    "name": "stateId",
+                    "type": "string",
+                    "value": "default"
+                }
+            ]
+        }
+    ],
+    "tilesets": [
+        {
+            "path": "tilesets/floors.tsx"
+        },
+        {
+            "path": "tilesets/walls.tsx"
+        },
+        {
+            "path": "tilesets/walls_vertical.tsx"
+        },
+        {
+            "path": "tilesets/room_builder_16.tsx"
+        },
+        {
+            "path": "tilesets/interiors_objects.tsx"
+        }
+    ]
+}

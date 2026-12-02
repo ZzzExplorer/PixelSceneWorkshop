@@ -1,0 +1,1312 @@
+{
+  "sourceRoot": "D:\\01-development\\001-Project\\Modern tiles_Free",
+  "license": {
+    "commercialUse": "NOT ALLOWED",
+    "rawExcerpt": "FREE VERSION LICENSE:\n\nCAN:\nYOU CAN USE THE ASSET IN NON COMMERCIAL PROJECTS\nYOU CAN EDIT THE SPRITES AND USE THEM IN NON COMMERCIAL PROJECTS\n\nCAN'T:\nYOU CAN'T USE THE ASSET IN COMMERCIAL PROJECTS\nYOU CAN'T EDIT THE SPRITES AND USE THEM IN COMMERCIAL PROJECTS\nYOU CAN'T EDIT AND RESELL THE SPRITES"
+  },
+  "files": [
+    {
+      "width": 384,
+      "height": 224,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 9,
+        "width": 384,
+        "height": 215
+      },
+      "colors": 62,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_16x16.png",
+      "relPath": "Characters_free\\Adam_16x16.png",
+      "sha1": "0b1e50b3a7ef99bc748d3dcf5bfedbe0e99f14ed",
+      "bytes": 16831,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 64,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 9,
+        "width": 64,
+        "height": 23
+      },
+      "colors": 69,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_idle_16x16.png",
+      "relPath": "Characters_free\\Adam_idle_16x16.png",
+      "sha1": "356e871b28706f529e2d1e5a8b9e373537ec155d",
+      "bytes": 1993,
+      "kind": "small-image"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 8,
+        "width": 384,
+        "height": 24
+      },
+      "colors": 94,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_idle_anim_16x16.png",
+      "relPath": "Characters_free\\Adam_idle_anim_16x16.png",
+      "sha1": "8d18303fb428914605241d707de0e13478be06de",
+      "bytes": 4076,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 144,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 8,
+        "width": 144,
+        "height": 24
+      },
+      "colors": 62,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_phone_16x16.png",
+      "relPath": "Characters_free\\Adam_phone_16x16.png",
+      "sha1": "487528eb0018cb44172267ae8c8202a2818e8303",
+      "bytes": 1798,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 8,
+        "width": 384,
+        "height": 24
+      },
+      "colors": 111,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_run_16x16.png",
+      "relPath": "Characters_free\\Adam_run_16x16.png",
+      "sha1": "2a6beaf7e365ed5ab8d65b4005d4349b5e7e6138",
+      "bytes": 5765,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 5,
+        "y": 2,
+        "width": 374,
+        "height": 23
+      },
+      "colors": 47,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_sit2_16x16.png",
+      "relPath": "Characters_free\\Adam_sit2_16x16.png",
+      "sha1": "9077c04886bae81fb975701cb8556884393e8b00",
+      "bytes": 2456,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 192,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 8,
+        "width": 192,
+        "height": 23
+      },
+      "colors": 53,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_sit3_16x16.png",
+      "relPath": "Characters_free\\Adam_sit3_16x16.png",
+      "sha1": "098abd5c657056fdb1abd21f5acbb96a9ddf6c19",
+      "bytes": 2224,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 6,
+        "y": 8,
+        "width": 372,
+        "height": 23
+      },
+      "colors": 47,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Adam_sit_16x16.png",
+      "relPath": "Characters_free\\Adam_sit_16x16.png",
+      "sha1": "19d5806c526608920d57f9f627bb6c9f0ca56084",
+      "bytes": 2420,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 224,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 10,
+        "width": 383,
+        "height": 214
+      },
+      "colors": 132,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_16x16.png",
+      "relPath": "Characters_free\\Alex_16x16.png",
+      "sha1": "ba74bb08780750c1c3d84a75988513f4f67cbc43",
+      "bytes": 18938,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 64,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 10,
+        "width": 63,
+        "height": 22
+      },
+      "colors": 56,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_idle_16x16.png",
+      "relPath": "Characters_free\\Alex_idle_16x16.png",
+      "sha1": "6570cd8b3c9c5e35576894e7c05c295fe1902d15",
+      "bytes": 1812,
+      "kind": "small-image"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 383,
+        "height": 23
+      },
+      "colors": 64,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_idle_anim_16x16.png",
+      "relPath": "Characters_free\\Alex_idle_anim_16x16.png",
+      "sha1": "b3a355c9df5dd5454e093c3dd2ff65f64fe715a2",
+      "bytes": 3537,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 144,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 143,
+        "height": 23
+      },
+      "colors": 30,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_phone_16x16.png",
+      "relPath": "Characters_free\\Alex_phone_16x16.png",
+      "sha1": "f07f830ad7f776a78b2462995950acfc608a785e",
+      "bytes": 1390,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 382,
+        "height": 23
+      },
+      "colors": 97,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_run_16x16.png",
+      "relPath": "Characters_free\\Alex_run_16x16.png",
+      "sha1": "8d7b51d8bc67991da15c6453e337f6178007fe57",
+      "bytes": 5392,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 6,
+        "y": 3,
+        "width": 372,
+        "height": 22
+      },
+      "colors": 49,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_sit2_16x16.png",
+      "relPath": "Characters_free\\Alex_sit2_16x16.png",
+      "sha1": "3ea3a86c9734aa3e5eb476d9158e1015323e225c",
+      "bytes": 2375,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 192,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 2,
+        "y": 9,
+        "width": 188,
+        "height": 22
+      },
+      "colors": 47,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_sit3_16x16.png",
+      "relPath": "Characters_free\\Alex_sit3_16x16.png",
+      "sha1": "f3a6121bae20bb8ae45dc107c95f64e6a5d06ae5",
+      "bytes": 2080,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 7,
+        "y": 9,
+        "width": 370,
+        "height": 22
+      },
+      "colors": 23,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Alex_sit_16x16.png",
+      "relPath": "Characters_free\\Alex_sit_16x16.png",
+      "sha1": "28f8855021f87a3a67b5f09f46ef128020ed8350",
+      "bytes": 1863,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 224,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 10,
+        "width": 384,
+        "height": 214
+      },
+      "colors": 60,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_16x16.png",
+      "relPath": "Characters_free\\Amelia_16x16.png",
+      "sha1": "00a146657cd5aaa900795a3e8f8e2ca0d3f18664",
+      "bytes": 15282,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 64,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 10,
+        "width": 63,
+        "height": 22
+      },
+      "colors": 65,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_idle_16x16.png",
+      "relPath": "Characters_free\\Amelia_idle_16x16.png",
+      "sha1": "cf6e387ddb1666efc7c13cd8c8a5e724f7bb2252",
+      "bytes": 1871,
+      "kind": "small-image"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 383,
+        "height": 23
+      },
+      "colors": 86,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_idle_anim_16x16.png",
+      "relPath": "Characters_free\\Amelia_idle_anim_16x16.png",
+      "sha1": "577d0741852d0d16dcd10ff48db81a34c984f885",
+      "bytes": 3764,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 144,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 9,
+        "width": 144,
+        "height": 23
+      },
+      "colors": 64,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_phone_16x16.png",
+      "relPath": "Characters_free\\Amelia_phone_16x16.png",
+      "sha1": "c57897a312732c6d061c27718e6cfae02b4e8998",
+      "bytes": 1610,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 383,
+        "height": 23
+      },
+      "colors": 113,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_run_16x16.png",
+      "relPath": "Characters_free\\Amelia_run_16x16.png",
+      "sha1": "7c33cbd64e473274c108b3811bab135f3d177910",
+      "bytes": 5356,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 6,
+        "y": 3,
+        "width": 372,
+        "height": 22
+      },
+      "colors": 52,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_sit2_16x16.png",
+      "relPath": "Characters_free\\Amelia_sit2_16x16.png",
+      "sha1": "88d13755b493ad6f8b9e56ef0742bac681f4ba53",
+      "bytes": 2206,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 192,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 2,
+        "y": 9,
+        "width": 188,
+        "height": 22
+      },
+      "colors": 49,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_sit3_16x16.png",
+      "relPath": "Characters_free\\Amelia_sit3_16x16.png",
+      "sha1": "9fa105ba8d7939dd2983da8873c113368616e1e1",
+      "bytes": 2130,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 7,
+        "y": 9,
+        "width": 370,
+        "height": 22
+      },
+      "colors": 47,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Amelia_sit_16x16.png",
+      "relPath": "Characters_free\\Amelia_sit_16x16.png",
+      "sha1": "161c565a0b8de018e970f67c72fc36600a5b522a",
+      "bytes": 2103,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 224,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 10,
+        "width": 383,
+        "height": 214
+      },
+      "colors": 96,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_16x16.png",
+      "relPath": "Characters_free\\Bob_16x16.png",
+      "sha1": "7660f6f13407844656443556fc7737b161848806",
+      "bytes": 17760,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 64,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 10,
+        "width": 63,
+        "height": 22
+      },
+      "colors": 56,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_idle_16x16.png",
+      "relPath": "Characters_free\\Bob_idle_16x16.png",
+      "sha1": "2062e46239190e433e4b1d9eafd385db53ce3113",
+      "bytes": 1700,
+      "kind": "small-image"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 383,
+        "height": 23
+      },
+      "colors": 65,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_idle_anim_16x16.png",
+      "relPath": "Characters_free\\Bob_idle_anim_16x16.png",
+      "sha1": "11809c462153de8a9ded96354c943ff248f75b50",
+      "bytes": 3327,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 144,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 143,
+        "height": 23
+      },
+      "colors": 45,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_phone_16x16.png",
+      "relPath": "Characters_free\\Bob_phone_16x16.png",
+      "sha1": "c0f71916856411f6d47641ead90fadaa88fda72f",
+      "bytes": 1504,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 1,
+        "y": 9,
+        "width": 382,
+        "height": 23
+      },
+      "colors": 77,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_run_16x16.png",
+      "relPath": "Characters_free\\Bob_run_16x16.png",
+      "sha1": "2bd273a09e26017c59f0be5ea939cb537c2d721b",
+      "bytes": 5070,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 6,
+        "y": 3,
+        "width": 372,
+        "height": 22
+      },
+      "colors": 47,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_sit2_16x16.png",
+      "relPath": "Characters_free\\Bob_sit2_16x16.png",
+      "sha1": "073a7b339900954f2290d7cf7d7bf4d37d14ecca",
+      "bytes": 2153,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 192,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 2,
+        "y": 9,
+        "width": 188,
+        "height": 22
+      },
+      "colors": 43,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_sit3_16x16.png",
+      "relPath": "Characters_free\\Bob_sit3_16x16.png",
+      "sha1": "1797ebeef84b4475aafca3236e29272fe7a8fe13",
+      "bytes": 1877,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 7,
+        "y": 9,
+        "width": 370,
+        "height": 22
+      },
+      "colors": 43,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\Bob_sit_16x16.png",
+      "relPath": "Characters_free\\Bob_sit_16x16.png",
+      "sha1": "92d329f5641d04d156804a3587d5adceb71428c6",
+      "bytes": 2205,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 27,
+        "width": 576,
+        "height": 357
+      },
+      "colors": 244,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Characters_free\\RPGMAKERMV\\Characters_MV.png",
+      "relPath": "Characters_free\\RPGMAKERMV\\Characters_MV.png",
+      "sha1": "c67aa36c8fc600b04dae132d9532101077776980",
+      "bytes": 21818,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 1886,
+      "height": 1792,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 1886,
+        "height": 1792
+      },
+      "colors": 2688,
+      "hardAlpha": false,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\free_overview.png",
+      "relPath": "free_overview.png",
+      "sha1": "8eeb3cb8bfa5ba1c602201e161e3349fb6e1fa37",
+      "bytes": 297078,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 256,
+      "height": 1424,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 12,
+        "width": 256,
+        "height": 1404
+      },
+      "colors": 2039,
+      "hardAlpha": false,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Interiors_free\\16x16\\Interiors_free_16x16.png",
+      "relPath": "Interiors_free\\16x16\\Interiors_free_16x16.png",
+      "sha1": "680e596d4ee2e63a07ffe864ed2e9d8edcd1d170",
+      "bytes": 134462,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 272,
+      "height": 368,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 272,
+        "height": 336
+      },
+      "colors": 295,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Interiors_free\\16x16\\Room_Builder_free_16x16.png",
+      "relPath": "Interiors_free\\16x16\\Room_Builder_free_16x16.png",
+      "sha1": "4aa1f2ce70703481c2f6717b334d8ed285c82390",
+      "bytes": 11307,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 512,
+      "height": 2848,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 24,
+        "width": 512,
+        "height": 2808
+      },
+      "colors": 2039,
+      "hardAlpha": false,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Interiors_free\\32x32\\Interiors_free_32x32.png",
+      "relPath": "Interiors_free\\32x32\\Interiors_free_32x32.png",
+      "sha1": "cd85149893b809e41a8b9d18bed377579f5a3aeb",
+      "bytes": 178783,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 544,
+      "height": 736,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 544,
+        "height": 672
+      },
+      "colors": 295,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Interiors_free\\32x32\\Room_Builder_free_32x32.png",
+      "relPath": "Interiors_free\\32x32\\Room_Builder_free_32x32.png",
+      "sha1": "a476ca23e1e0610a600669ae58076fd8124872dd",
+      "bytes": 16544,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 768,
+      "height": 4272,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 36,
+        "width": 768,
+        "height": 4212
+      },
+      "colors": 2039,
+      "hardAlpha": false,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Interiors_free\\48x48\\Interiors_free_48x48.png",
+      "relPath": "Interiors_free\\48x48\\Interiors_free_48x48.png",
+      "sha1": "100e2c891c7505820d509bd28539211c89c4a62a",
+      "bytes": 207991,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 816,
+      "height": 1104,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 816,
+        "height": 1008
+      },
+      "colors": 295,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Interiors_free\\48x48\\Room_Builder_free_48x48.png",
+      "relPath": "Interiors_free\\48x48\\Room_Builder_free_48x48.png",
+      "sha1": "cf58a570fd2c74bb59310349ede8337ab4551dd1",
+      "bytes": 21487,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 64,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 2,
+        "y": 11,
+        "width": 62,
+        "height": 21
+      },
+      "colors": 17,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\idle_16x16_2.png",
+      "relPath": "Old\\idle_16x16_2.png",
+      "sha1": "581ebc501423bb549c39c23528eaadb2e9976ef6",
+      "bytes": 1315,
+      "kind": "small-image"
+    },
+    {
+      "width": 128,
+      "height": 64,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 4,
+        "y": 22,
+        "width": 124,
+        "height": 42
+      },
+      "colors": 46,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\idle_32x32_2.png",
+      "relPath": "Old\\idle_32x32_2.png",
+      "sha1": "796405c414a5c465dd23933047be4a5d63da71cc",
+      "bytes": 2016,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 192,
+      "height": 96,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 6,
+        "y": 33,
+        "width": 186,
+        "height": 63
+      },
+      "colors": 46,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\idle_48x48_2.png",
+      "relPath": "Old\\idle_48x48_2.png",
+      "sha1": "621e538e36b1aeb95dce840c3f6487bdad9e54d8",
+      "bytes": 2223,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 48,
+      "height": 128,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 11,
+        "width": 48,
+        "height": 117
+      },
+      "colors": 87,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\mv\\Character_2_16x16_RPGMAKER.png",
+      "relPath": "Old\\mv\\Character_2_16x16_RPGMAKER.png",
+      "sha1": "f7528e56777b309f5812c2aa53aaf70815db4b75",
+      "bytes": 3495,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 96,
+      "height": 256,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 22,
+        "width": 96,
+        "height": 234
+      },
+      "colors": 83,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\mv\\Character_2_32x32_RPGMAKER.png",
+      "relPath": "Old\\mv\\Character_2_32x32_RPGMAKER.png",
+      "sha1": "268cd16776c959ce5cdff768dfd415e85ef66f27",
+      "bytes": 4519,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 144,
+      "height": 384,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 33,
+        "width": 144,
+        "height": 351
+      },
+      "colors": 83,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\mv\\Character_2_48x48_RPGMAKER.png",
+      "relPath": "Old\\mv\\Character_2_48x48_RPGMAKER.png",
+      "sha1": "6913ca406c8ac8264afc4f4c24acd58abdedc34d",
+      "bytes": 5900,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 32,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 2,
+        "y": 10,
+        "width": 381,
+        "height": 22
+      },
+      "colors": 91,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\run_horizontal_16x16_2.png",
+      "relPath": "Old\\run_horizontal_16x16_2.png",
+      "sha1": "67e9c75e0d166dfa1e31f690fd8cfba1827f9fec",
+      "bytes": 5725,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 768,
+      "height": 64,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 4,
+        "y": 20,
+        "width": 762,
+        "height": 44
+      },
+      "colors": 91,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\run_horizontal_32x32_2.png",
+      "relPath": "Old\\run_horizontal_32x32_2.png",
+      "sha1": "89898d021260ea3cd7d1be5d67df786c93699a6d",
+      "bytes": 6572,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 1152,
+      "height": 96,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 6,
+        "y": 30,
+        "width": 1143,
+        "height": 66
+      },
+      "colors": 91,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\run_horizontal_48x48_2.png",
+      "relPath": "Old\\run_horizontal_48x48_2.png",
+      "sha1": "b31cfd0eb3ca0ae0ccbdaadc667d1701adde43f5",
+      "bytes": 7438,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 160,
+        "height": 160
+      },
+      "colors": 18,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_16x16_1.png",
+      "relPath": "Old\\Tileset_16x16_1.png",
+      "sha1": "f8759d46b0158a2f2cbd9c5dd9d27edf1a782007",
+      "bytes": 2246,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 192,
+      "height": 224,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 192,
+        "height": 224
+      },
+      "colors": 147,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_16x16_16.png",
+      "relPath": "Old\\Tileset_16x16_16.png",
+      "sha1": "6e24bcc496a55510b671f8018c7d4a8073bdee35",
+      "bytes": 6510,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 160,
+        "height": 160
+      },
+      "colors": 21,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_16x16_2.png",
+      "relPath": "Old\\Tileset_16x16_2.png",
+      "sha1": "0c735887344051e46e7bbfb8f8d532c30c4c7a4a",
+      "bytes": 2562,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 160,
+        "height": 160
+      },
+      "colors": 76,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_16x16_3.png",
+      "relPath": "Old\\Tileset_16x16_3.png",
+      "sha1": "125a6e32a1f4edddcef22917b673d1dca08993e4",
+      "bytes": 3174,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 160,
+      "height": 160,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 160,
+        "height": 160
+      },
+      "colors": 173,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_16x16_9.png",
+      "relPath": "Old\\Tileset_16x16_9.png",
+      "sha1": "6127f7e02d20010b235e669dfa7b66a050b4b860",
+      "bytes": 5773,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "colors": 86,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_32x32_1.png",
+      "relPath": "Old\\Tileset_32x32_1.png",
+      "sha1": "873a5394b31f74d70b0421d77c5cf9608c9fae9a",
+      "bytes": 4702,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 384,
+      "height": 448,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 384,
+        "height": 448
+      },
+      "colors": 147,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_32x32_16.png",
+      "relPath": "Old\\Tileset_32x32_16.png",
+      "sha1": "d66b5697b982013d758a8866437291e2f4ba7f16",
+      "bytes": 10176,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "colors": 83,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_32x32_2.png",
+      "relPath": "Old\\Tileset_32x32_2.png",
+      "sha1": "53c91553542f24ca50001eab10dfd7249128c863",
+      "bytes": 4954,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "colors": 76,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_32x32_3.png",
+      "relPath": "Old\\Tileset_32x32_3.png",
+      "sha1": "f4b891980cf15902316708e82c85314d6c304096",
+      "bytes": 4556,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      },
+      "colors": 173,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_32x32_9.png",
+      "relPath": "Old\\Tileset_32x32_9.png",
+      "sha1": "4201696aec44e5307d72ec818f5ae967c6baba24",
+      "bytes": 9608,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 480,
+      "height": 480,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 480
+      },
+      "colors": 86,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_48x48_1.png",
+      "relPath": "Old\\Tileset_48x48_1.png",
+      "sha1": "de40b31e56fbffa70f9651e6f78fd1cd26afb8df",
+      "bytes": 5995,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 576,
+      "height": 672,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 576,
+        "height": 672
+      },
+      "colors": 147,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_48x48_16.png",
+      "relPath": "Old\\Tileset_48x48_16.png",
+      "sha1": "f070b926dfa4e09dc2fc51b178ad926ddea7ec20",
+      "bytes": 13066,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 480,
+      "height": 480,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 480
+      },
+      "colors": 83,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_48x48_2.png",
+      "relPath": "Old\\Tileset_48x48_2.png",
+      "sha1": "b36889ae9b6017cfd9d4582108379799766b68c1",
+      "bytes": 6248,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 480,
+      "height": 480,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 480
+      },
+      "colors": 76,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_48x48_3.png",
+      "relPath": "Old\\Tileset_48x48_3.png",
+      "sha1": "0fc062cb21b1ba7992a9f8b927a9ba75547da1e4",
+      "bytes": 5845,
+      "kind": "sprite-sheet"
+    },
+    {
+      "width": 480,
+      "height": 480,
+      "mode": "RGBA",
+      "hasAlpha": true,
+      "contentBox": {
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 480
+      },
+      "colors": 173,
+      "hardAlpha": true,
+      "path": "D:\\01-development\\001-Project\\Modern tiles_Free\\Old\\Tileset_48x48_9.png",
+      "relPath": "Old\\Tileset_48x48_9.png",
+      "sha1": "264497e3789ddb631187cd3de732d766bcb780d5",
+      "bytes": 11599,
+      "kind": "sprite-sheet"
+    }
+  ],
+  "folders": {
+    "Characters_free": 33,
+    "Characters_free\\RPGMAKERMV": 1,
+    "Interiors_free": 3,
+    "Interiors_free\\16x16": 2,
+    "Interiors_free\\32x32": 2,
+    "Interiors_free\\48x48": 2,
+    "Old": 22,
+    "Old\\mv": 3
+  },
+  "individualObjectPngs": [
+    "Old\\idle_16x16_2.png"
+  ],
+  "possibleIndexFiles": [],
+  "duplicateUpscales": [
+    {
+      "base": "Interiors_free\\16x16\\Interiors_free_16x16.png",
+      "duplicate": "Interiors_free\\32x32\\Interiors_free_32x32.png",
+      "factor": 2,
+      "conclusion": "identical art at 2x, use the native 16px version"
+    },
+    {
+      "base": "Interiors_free\\16x16\\Interiors_free_16x16.png",
+      "duplicate": "Interiors_free\\48x48\\Interiors_free_48x48.png",
+      "factor": 3,
+      "conclusion": "identical art at 3x, use the native 16px version"
+    },
+    {
+      "base": "Interiors_free\\16x16\\Room_Builder_free_16x16.png",
+      "duplicate": "Interiors_free\\32x32\\Room_Builder_free_32x32.png",
+      "factor": 2,
+      "conclusion": "identical art at 2x, use the native 16px version"
+    },
+    {
+      "base": "Interiors_free\\16x16\\Room_Builder_free_16x16.png",
+      "duplicate": "Interiors_free\\48x48\\Room_Builder_free_48x48.png",
+      "factor": 3,
+      "conclusion": "identical art at 3x, use the native 16px version"
+    },
+    {
+      "base": "Old\\Tileset_16x16_16.png",
+      "duplicate": "Old\\Tileset_32x32_16.png",
+      "factor": 2,
+      "conclusion": "identical art at 2x, use the native 16px version"
+    },
+    {
+      "base": "Old\\Tileset_16x16_16.png",
+      "duplicate": "Old\\Tileset_48x48_16.png",
+      "factor": 3,
+      "conclusion": "identical art at 3x, use the native 16px version"
+    },
+    {
+      "base": "Old\\Tileset_16x16_3.png",
+      "duplicate": "Old\\Tileset_32x32_3.png",
+      "factor": 2,
+      "conclusion": "identical art at 2x, use the native 16px version"
+    },
+    {
+      "base": "Old\\Tileset_16x16_3.png",
+      "duplicate": "Old\\Tileset_48x48_3.png",
+      "factor": 3,
+      "conclusion": "identical art at 3x, use the native 16px version"
+    },
+    {
+      "base": "Old\\Tileset_16x16_9.png",
+      "duplicate": "Old\\Tileset_32x32_9.png",
+      "factor": 2,
+      "conclusion": "identical art at 2x, use the native 16px version"
+    },
+    {
+      "base": "Old\\Tileset_16x16_9.png",
+      "duplicate": "Old\\Tileset_48x48_9.png",
+      "factor": 3,
+      "conclusion": "identical art at 3x, use the native 16px version"
+    }
+  ],
+  "notes": [
+    "The pack ships sprite sheets only: no per-object PNG, no atlas index, no .tsx/.tps metadata.",
+    "Interiors_free/16x16 is the native resolution; the 32x32 and 48x48 folders are exact nearest-neighbour upscales (verified pixel by pixel) and are therefore ignored.",
+    "Characters_free contains animation strips (idle / run / sit / phone) used for the Animation category.",
+    "Room_Builder_free_16x16.png is a 16px tile sheet with wall segments (64x32) and floor patches (48x32); it is used directly as a Tiled grid tileset."
+  ],
+  "textFiles": {
+    "LICENSE.txt": "\nFREE VERSION LICENSE:\n\nCAN:\nYOU CAN USE THE ASSET IN NON COMMERCIAL PROJECTS\nYOU CAN EDIT THE SPRITES AND USE THEM IN NON COMMERCIAL PROJECTS\n\nCAN'T:\nYOU CAN'T USE THE ASSET IN COMMERCIAL PROJECTS\nYOU CAN'T EDIT THE SPRITES AND USE THEM IN COMMERCIAL PROJECTS\nYOU CAN'T EDIT AND RESELL THE SPRITES",
+    "license.txt": "\nFREE VERSION LICENSE:\n\nCAN:\nYOU CAN USE THE ASSET IN NON COMMERCIAL PROJECTS\nYOU CAN EDIT THE SPRITES AND USE THEM IN NON COMMERCIAL PROJECTS\n\nCAN'T:\nYOU CAN'T USE THE ASSET IN COMMERCIAL PROJECTS\nYOU CAN'T EDIT THE SPRITES AND USE THEM IN COMMERCIAL PROJECTS\nYOU CAN'T EDIT AND RESELL THE SPRITES",
+    "READ ME.txt": "Hi, thank you for downloading the free version!\n\nThis version has around 1% of material of the full asset\n\nConsider buying the complete version (1.20$) if you like the asset :)\n"
+  }
+}

@@ -1,0 +1,1855 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "example_house",
+  "sceneName": "示例小屋（卧室 / 厨房 / 客厅）",
+  "generatedAt": "2026-11-30T23:43:42+08:00",
+  "mapFile": "tiled/maps/example_house.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 44,
+    "tilesH": 22,
+    "pxW": 704,
+    "pxH": 352
+  },
+  "imageSize": {
+    "width": 704,
+    "height": 352
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "tilePlacement": "tiles are drawn with their bottom-left corner at the cell's bottom-left",
+    "objectX": "sprite left (top-left origin)",
+    "objectY": "sprite top (top-left origin)",
+    "tiledObjectX": "Tiled raw value = sprite bottom-left x",
+    "tiledObjectY": "Tiled raw value = sprite bottom-left y",
+    "pivot": "suggested anchor relative to the sprite, bottom-center by default",
+    "toYUpEngine": "y_up = imageHeight - y - height ; for the raw Tiled value y_up = imageHeight - tiledY"
+  },
+  "layers": [
+    {
+      "name": "Floor",
+      "type": "tile",
+      "purpose": "地板"
+    },
+    {
+      "name": "Walls",
+      "type": "tile",
+      "purpose": "墙壁"
+    },
+    {
+      "name": "GroundDecoration",
+      "type": "tile",
+      "purpose": "地毯等地面装饰"
+    },
+    {
+      "name": "Furniture",
+      "type": "object",
+      "purpose": "独立家具"
+    },
+    {
+      "name": "Items",
+      "type": "object",
+      "purpose": "信件、书籍等小型物品"
+    },
+    {
+      "name": "Foreground",
+      "type": "object",
+      "purpose": "前景遮挡物"
+    },
+    {
+      "name": "Hotspots",
+      "type": "object",
+      "purpose": "自定义交互区域"
+    }
+  ],
+  "layerStats": {
+    "Floor": {
+      "drawn": 120,
+      "missingTileset": 0,
+      "missingImage": 0
+    },
+    "Walls": {
+      "drawn": 35,
+      "missingTileset": 0,
+      "missingImage": 0
+    },
+    "GroundDecoration": {
+      "drawn": 3,
+      "missingTileset": 0,
+      "missingImage": 0
+    }
+  },
+  "objects": [
+    {
+      "objectId": "obj_window_bedroom_01",
+      "tiledObjectId": 5,
+      "name": "红框窗户",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "window_red_frame_01",
+      "type": "Interactable",
+      "x": 128.0,
+      "y": 0.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 128.0,
+      "tiledY": 32.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 128.0,
+          "y": 0.0
+        }
+      },
+      "sortY": 32.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_window_look",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/window_red_frame_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "obj_door_bedroom_01",
+      "tiledObjectId": 6,
+      "name": "卧室门",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "door_wood_01",
+      "type": "Interactable",
+      "x": 32.0,
+      "y": 0.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 32.0,
+      "tiledY": 32.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 32.0,
+          "y": 0.0
+        }
+      },
+      "sortY": 32.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "transition",
+      "hitTestType": "alpha",
+      "eventId": "ev_go_kitchen",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/door_wood_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 1
+    },
+    {
+      "objectId": "obj_painting_bedroom_01",
+      "tiledObjectId": 7,
+      "name": "绿色风景画",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_painting_green_01",
+      "type": "Interactable",
+      "x": 80.0,
+      "y": 0.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 80.0,
+      "tiledY": 32.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 80.0,
+          "y": 0.0
+        }
+      },
+      "sortY": 32.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "outline",
+      "interactionType": "none",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_painting_green_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 2
+    },
+    {
+      "objectId": "obj_poster_01",
+      "tiledObjectId": 26,
+      "name": "世界地图挂画",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_poster_map_01",
+      "type": "Interactable",
+      "x": 528.0,
+      "y": 0.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 528.0,
+      "tiledY": 32.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 528.0,
+          "y": 0.0
+        }
+      },
+      "sortY": 32.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "outline",
+      "interactionType": "none",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_poster_map_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 3
+    },
+    {
+      "objectId": "obj_window_living_01",
+      "tiledObjectId": 27,
+      "name": "蓝天窗户",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "window_blue_01",
+      "type": "Interactable",
+      "x": 608.0,
+      "y": 0.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 608.0,
+      "tiledY": 32.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 608.0,
+          "y": 0.0
+        }
+      },
+      "sortY": 32.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_window_sky",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/window_blue_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 4
+    },
+    {
+      "objectId": "obj_globe_01",
+      "tiledObjectId": 25,
+      "name": "地球仪",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_globe_01",
+      "type": "Interactable",
+      "x": 656.0,
+      "y": 16.0,
+      "width": 16.0,
+      "height": 32.0,
+      "tiledX": 656.0,
+      "tiledY": 48.0,
+      "pivot": {
+        "x": 8,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 656.0,
+          "y": 16.0
+        }
+      },
+      "sortY": 48.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "dialogue",
+      "hitTestType": "alpha",
+      "eventId": "ev_globe_look",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_globe_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 32
+      },
+      "renderIndex": 5
+    },
+    {
+      "objectId": "obj_plant_kitchen_01",
+      "tiledObjectId": 17,
+      "name": "盆栽",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_plant_pot_01",
+      "type": "Interactable",
+      "x": 416.0,
+      "y": 16.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 416.0,
+      "tiledY": 64.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 416.0,
+          "y": 16.0
+        }
+      },
+      "sortY": 64.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "outline",
+      "interactionType": "none",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_plant_pot_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 6
+    },
+    {
+      "objectId": "obj_counter_01",
+      "tiledObjectId": 10,
+      "name": "厨房操作台",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_counter_kitchen_01",
+      "type": "Interactable",
+      "x": 256.0,
+      "y": 48.0,
+      "width": 64.0,
+      "height": 32.0,
+      "tiledX": 256.0,
+      "tiledY": 80.0,
+      "pivot": {
+        "x": 32,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 256.0,
+          "y": 48.0
+        }
+      },
+      "sortY": 80.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_counter_check",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_counter_kitchen_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 64,
+        "height": 16,
+        "tiles": [
+          4.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 64,
+        "height": 32
+      },
+      "renderIndex": 7
+    },
+    {
+      "objectId": "obj_bookshelf_01",
+      "tiledObjectId": 21,
+      "name": "彩色书架",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_bookshelf_color_01",
+      "type": "Interactable",
+      "x": 576.0,
+      "y": 32.0,
+      "width": 64.0,
+      "height": 48.0,
+      "tiledX": 576.0,
+      "tiledY": 80.0,
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 576.0,
+          "y": 32.0
+        }
+      },
+      "sortY": 80.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_bookshelf_clue",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_bookshelf_color_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 64,
+        "height": 16,
+        "tiles": [
+          4.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 64,
+        "height": 48
+      },
+      "renderIndex": 8
+    },
+    {
+      "objectId": "obj_letter_01",
+      "tiledObjectId": 24,
+      "name": "信件",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "item_letter_01",
+      "type": "Interactable",
+      "x": 640.0,
+      "y": 64.0,
+      "width": 16.0,
+      "height": 32.0,
+      "tiledX": 640.0,
+      "tiledY": 96.0,
+      "pivot": {
+        "x": 8,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 640.0,
+          "y": 64.0
+        }
+      },
+      "sortY": 96.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "pickup",
+      "hitTestType": "alpha",
+      "eventId": "ev_letter_pickup",
+      "conditionId": "",
+      "repeatable": false,
+      "stateId": "default",
+      "image": "objects/item_letter_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 32
+      },
+      "renderIndex": 9
+    },
+    {
+      "objectId": "obj_lamp_bedroom_01",
+      "tiledObjectId": 3,
+      "name": "红色台灯",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_lamp_red_01",
+      "type": "Interactable",
+      "x": 104.0,
+      "y": 72.0,
+      "width": 16.0,
+      "height": 32.0,
+      "tiledX": 104.0,
+      "tiledY": 104.0,
+      "pivot": {
+        "x": 8,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 104.0,
+          "y": 72.0
+        }
+      },
+      "sortY": 104.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "bright",
+      "interactionType": "none",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_lamp_red_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 32
+      },
+      "renderIndex": 10
+    },
+    {
+      "objectId": "obj_bed_01",
+      "tiledObjectId": 1,
+      "name": "木制单人床",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_bed_wood_02",
+      "type": "Interactable",
+      "x": 48.0,
+      "y": 64.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 48.0,
+      "tiledY": 112.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 48.0,
+          "y": 64.0
+        }
+      },
+      "sortY": 112.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_bed_rest",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_bed_wood_02.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 11
+    },
+    {
+      "objectId": "obj_nightstand_01",
+      "tiledObjectId": 2,
+      "name": "紫色梳妆台",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_nightstand_purple_01",
+      "type": "Interactable",
+      "x": 96.0,
+      "y": 80.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 96.0,
+      "tiledY": 112.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 96.0,
+          "y": 80.0
+        }
+      },
+      "sortY": 112.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_nightstand_check",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_nightstand_purple_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 12
+    },
+    {
+      "objectId": "obj_stove_01",
+      "tiledObjectId": 11,
+      "name": "柴火炉灶",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_stove_wood_01",
+      "type": "Interactable",
+      "x": 336.0,
+      "y": 64.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 336.0,
+      "tiledY": 112.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 336.0,
+          "y": 64.0
+        }
+      },
+      "sortY": 112.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_stove_cook",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_stove_wood_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 13
+    },
+    {
+      "objectId": "obj_pantry_01",
+      "tiledObjectId": 12,
+      "name": "木制餐具柜",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_pantry_wood_01",
+      "type": "Interactable",
+      "x": 400.0,
+      "y": 64.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 400.0,
+      "tiledY": 112.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 400.0,
+          "y": 64.0
+        }
+      },
+      "sortY": 112.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_pantry_search",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_pantry_wood_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 14
+    },
+    {
+      "objectId": "obj_desk_01",
+      "tiledObjectId": 22,
+      "name": "深绿书桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_desk_green_01",
+      "type": "Interactable",
+      "x": 624.0,
+      "y": 80.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 624.0,
+      "tiledY": 112.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 624.0,
+          "y": 80.0
+        }
+      },
+      "sortY": 112.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_desk_note",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_desk_green_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 15
+    },
+    {
+      "objectId": "obj_wardrobe_01",
+      "tiledObjectId": 4,
+      "name": "木制双门衣柜",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_wardrobe_wood_01",
+      "type": "Interactable",
+      "x": 160.0,
+      "y": 80.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 160.0,
+      "tiledY": 128.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 160.0,
+          "y": 80.0
+        }
+      },
+      "sortY": 128.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "dialogue",
+      "hitTestType": "alpha",
+      "eventId": "ev_wardrobe_look",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_wardrobe_wood_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 16
+    },
+    {
+      "objectId": "obj_sofa_01",
+      "tiledObjectId": 19,
+      "name": "棕色沙发",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_sofa_brown_01",
+      "type": "Interactable",
+      "x": 512.0,
+      "y": 112.0,
+      "width": 48.0,
+      "height": 32.0,
+      "tiledX": 512.0,
+      "tiledY": 144.0,
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 512.0,
+          "y": 112.0
+        }
+      },
+      "sortY": 144.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_sofa_rest",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_sofa_brown_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 48,
+        "height": 16,
+        "tiles": [
+          3.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 48,
+        "height": 32
+      },
+      "renderIndex": 17
+    },
+    {
+      "objectId": "obj_chair_01",
+      "tiledObjectId": 23,
+      "name": "棕色木椅",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_chair_brown_01",
+      "type": "Interactable",
+      "x": 624.0,
+      "y": 112.0,
+      "width": 16.0,
+      "height": 32.0,
+      "tiledX": 624.0,
+      "tiledY": 144.0,
+      "pivot": {
+        "x": 8,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 624.0,
+          "y": 112.0
+        }
+      },
+      "sortY": 144.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "outline",
+      "interactionType": "none",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_chair_brown_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 32
+      },
+      "renderIndex": 18
+    },
+    {
+      "objectId": "obj_cup_01",
+      "tiledObjectId": 16,
+      "name": "水杯",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "item_cup_01",
+      "type": "Interactable",
+      "x": 320.0,
+      "y": 160.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 320.0,
+      "tiledY": 176.0,
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center",
+        "world": {
+          "x": 320.0,
+          "y": 160.0
+        }
+      },
+      "sortY": 176.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "pickup",
+      "hitTestType": "alpha",
+      "eventId": "ev_cup_pickup",
+      "conditionId": "",
+      "repeatable": false,
+      "stateId": "default",
+      "image": "objects/item_cup_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 16
+      },
+      "renderIndex": 19
+    },
+    {
+      "objectId": "obj_dresser_01",
+      "tiledObjectId": 8,
+      "name": "木制五斗柜",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_dresser_wood_01",
+      "type": "Interactable",
+      "x": 32.0,
+      "y": 112.0,
+      "width": 64.0,
+      "height": 80.0,
+      "tiledX": 32.0,
+      "tiledY": 192.0,
+      "pivot": {
+        "x": 32,
+        "y": 80,
+        "mode": "bottom-center",
+        "world": {
+          "x": 32.0,
+          "y": 112.0
+        }
+      },
+      "sortY": 192.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_dresser_open",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_dresser_wood_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 64,
+        "width": 64,
+        "height": 16,
+        "tiles": [
+          4.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 64,
+        "height": 80
+      },
+      "renderIndex": 20
+    },
+    {
+      "objectId": "obj_dining_table_01",
+      "tiledObjectId": 13,
+      "name": "六人餐桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_table_dining_01",
+      "type": "Interactable",
+      "x": 288.0,
+      "y": 144.0,
+      "width": 64.0,
+      "height": 48.0,
+      "tiledX": 288.0,
+      "tiledY": 192.0,
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 288.0,
+          "y": 144.0
+        }
+      },
+      "sortY": 192.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_table_look",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_table_dining_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 16,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 64,
+        "height": 48
+      },
+      "renderIndex": 21
+    },
+    {
+      "objectId": "obj_coffee_table_01",
+      "tiledObjectId": 20,
+      "name": "矮木桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_table_low_01",
+      "type": "Interactable",
+      "x": 544.0,
+      "y": 160.0,
+      "width": 96.0,
+      "height": 32.0,
+      "tiledX": 544.0,
+      "tiledY": 192.0,
+      "pivot": {
+        "x": 48,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 544.0,
+          "y": 160.0
+        }
+      },
+      "sortY": 192.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_table_items",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_table_low_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 96,
+        "height": 16,
+        "tiles": [
+          6.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 96,
+        "height": 32
+      },
+      "renderIndex": 22
+    },
+    {
+      "objectId": "obj_crate_kitchen_01",
+      "tiledObjectId": 18,
+      "name": "木箱",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "item_crate_01",
+      "type": "Interactable",
+      "x": 416.0,
+      "y": 256.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 416.0,
+      "tiledY": 272.0,
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center",
+        "world": {
+          "x": 416.0,
+          "y": 256.0
+        }
+      },
+      "sortY": 272.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "pickup",
+      "hitTestType": "alpha",
+      "eventId": "ev_crate_pickup",
+      "conditionId": "",
+      "repeatable": false,
+      "stateId": "default",
+      "image": "objects/item_crate_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 16
+      },
+      "renderIndex": 23
+    },
+    {
+      "objectId": "obj_plant_bedroom_01",
+      "tiledObjectId": 9,
+      "name": "盆栽",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_plant_pot_01",
+      "type": "Interactable",
+      "x": 32.0,
+      "y": 240.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 32.0,
+      "tiledY": 288.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 32.0,
+          "y": 240.0
+        }
+      },
+      "sortY": 288.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "outline",
+      "interactionType": "none",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_plant_pot_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 24
+    },
+    {
+      "objectId": "obj_tomato_01",
+      "tiledObjectId": 15,
+      "name": "番茄",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "item_tomato_01",
+      "type": "Interactable",
+      "x": 278.0,
+      "y": 52.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 278.0,
+      "tiledY": 68.0,
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center",
+        "world": {
+          "x": 278.0,
+          "y": 52.0
+        }
+      },
+      "sortY": 68.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "pickup",
+      "hitTestType": "alpha",
+      "eventId": "ev_tomato_pickup",
+      "conditionId": "",
+      "repeatable": false,
+      "stateId": "default",
+      "image": "objects/item_tomato_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 16
+      },
+      "renderIndex": 25
+    },
+    {
+      "objectId": "obj_bread_01",
+      "tiledObjectId": 14,
+      "name": "面包",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "item_bread_01",
+      "type": "Interactable",
+      "x": 324.0,
+      "y": 160.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 324.0,
+      "tiledY": 176.0,
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center",
+        "world": {
+          "x": 324.0,
+          "y": 160.0
+        }
+      },
+      "sortY": 176.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "pickup",
+      "hitTestType": "alpha",
+      "eventId": "ev_bread_pickup",
+      "conditionId": "",
+      "repeatable": false,
+      "stateId": "default",
+      "image": "objects/item_bread_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16,
+        "tiles": [
+          1.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 16,
+        "height": 16
+      },
+      "renderIndex": 26
+    },
+    {
+      "objectId": "hotspot_counter_01",
+      "tiledObjectId": 30,
+      "name": "窗台",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 256.0,
+      "y": 8.0,
+      "width": 128.0,
+      "height": 32.0,
+      "tiledX": 256.0,
+      "tiledY": 40.0,
+      "pivot": {
+        "x": 64.0,
+        "y": 32.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 256.0,
+          "y": 8.0
+        }
+      },
+      "sortY": 40.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "rectangle",
+      "eventId": "ev_windowsill",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 256.0,
+          "y": 8.0,
+          "width": 128.0,
+          "height": 32.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 27
+    },
+    {
+      "objectId": "hotspot_exit_01",
+      "tiledObjectId": 29,
+      "name": "出口",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 480.0,
+      "y": 288.0,
+      "width": 48.0,
+      "height": 32.0,
+      "tiledX": 480.0,
+      "tiledY": 320.0,
+      "pivot": {
+        "x": 24.0,
+        "y": 32.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 480.0,
+          "y": 288.0
+        }
+      },
+      "sortY": 320.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "transition",
+      "hitTestType": "alpha",
+      "eventId": "ev_leave_house",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 480.0,
+          "y": 288.0,
+          "width": 48.0,
+          "height": 32.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 28
+    }
+  ],
+  "stats": {
+    "objects": 29,
+    "interactable": 23,
+    "bakedForegroundObjects": 1,
+    "uniqueImages": 26
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "ok": true,
+  "passed": 43,
+  "total": 43,
+  "items": [
+    {
+      "name": "asset_index.json 字段完整",
+      "ok": true,
+      "detail": "318 条"
+    },
+    {
+      "name": "素材类别合法",
+      "ok": true,
+      "detail": "{'Animation': 3, 'Decoration': 29, 'Door & Window': 5, 'Floor': 9, 'Furniture': 93, 'Item': 171, 'Wall': 8}"
+    },
+    {
+      "name": "素材文件全部存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "索引尺寸与图片一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "家具/道具 PNG 均带 Alpha 通道",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "已人工确认的素材 >= 20",
+      "ok": true,
+      "detail": "97 个"
+    },
+    {
+      "name": "外部 Tileset 数量 >= 4",
+      "ok": true,
+      "detail": "floors.tsx, interiors_objects.tsx, room_builder_16.tsx, walls.tsx, walls_vertical.tsx"
+    },
+    {
+      "name": "Tileset 结构与图片匹配",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "地板集为 48x32 网格图",
+      "ok": true,
+      "detail": "48x32 cols=3"
+    },
+    {
+      "name": "墙集为 64x32 网格图",
+      "ok": true,
+      "detail": "64x32"
+    },
+    {
+      "name": "家具集为 Collection of Images",
+      "ok": true,
+      "detail": "80 个独立瓦片"
+    },
+    {
+      "name": "project.tiled-project 定义 Interactable 类",
+      "ok": true,
+      "detail": "12 个属性"
+    },
+    {
+      "name": "枚举 HighlightType 存在",
+      "ok": true,
+      "detail": "none,outline,bright"
+    },
+    {
+      "name": "枚举 InteractionType 存在",
+      "ok": true,
+      "detail": "investigate,pickup,dialogue,transition"
+    },
+    {
+      "name": "枚举 HitTestType 存在",
+      "ok": true,
+      "detail": "alpha,rectangle,polygon"
+    },
+    {
+      "name": "示例地图存在",
+      "ok": true,
+      "detail": "D:\\01-development\\001-Project\\PixelSceneWorkshop\\tiled\\maps\\example_house.tmx"
+    },
+    {
+      "name": "7 个标准图层且顺序正确",
+      "ok": true,
+      "detail": "Floor > Walls > GroundDecoration > Furniture > Items > Foreground > Hotspots"
+    },
+    {
+      "name": "地图内所有 GID 均可解析",
+      "ok": true,
+      "detail": "0 个无效 GID"
+    },
+    {
+      "name": "对象 objectId 唯一",
+      "ok": true,
+      "detail": "30 个对象"
+    },
+    {
+      "name": "可交互对象 >= 3",
+      "ok": true,
+      "detail": "23 个"
+    },
+    {
+      "name": "包含 investigate 与 pickup 交互",
+      "ok": true,
+      "detail": "dialogue,investigate,pickup,transition"
+    },
+    {
+      "name": "对象模板已生成",
+      "ok": true,
+      "detail": "80 个 .tx"
+    },
+    {
+      "name": "scene.json 已生成",
+      "ok": true,
+      "detail": "D:\\01-development\\001-Project\\PixelSceneWorkshop\\exports\\example_house\\scene.json"
+    },
+    {
+      "name": "scene.json 含 sceneId",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 sceneName",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 imageSize",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 mapSize",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 tileSize",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 backgroundImage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 foregroundImage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 objects",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene.json 含 coordinateSystem",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "background.png 尺寸与地图一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "foreground.png 已生成",
+      "ok": true,
+      "detail": "包含烘焙前景对象"
+    },
+    {
+      "name": "独立对象图片齐全",
+      "ok": true,
+      "detail": "27 张"
+    },
+    {
+      "name": "同一素材复用同一图片（不重复生成）",
+      "ok": true,
+      "detail": "27 次引用 -> 26 个文件，复用 1 次"
+    },
+    {
+      "name": "对象含坐标/锚点/翻转字段",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "拾取类对象不可重复",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview/index.html 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview/app.js 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview/style.css 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "预览使用 alpha 命中检测",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "预览关闭插值缩放",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

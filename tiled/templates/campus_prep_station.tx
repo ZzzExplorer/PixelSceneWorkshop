@@ -1,0 +1,80 @@
+{
+    "type": "template",
+    "object": {
+        "name": "备餐柜和汤锅",
+        "type": "Interactable",
+        "x": 0,
+        "y": 0,
+        "width": 65,
+        "height": 43,
+        "rotation": 0,
+        "gid": 51,
+        "visible": true,
+        "properties": [
+            {
+                "name": "objectId",
+                "type": "string",
+                "value": "campus_prep_station"
+            },
+            {
+                "name": "displayName",
+                "type": "string",
+                "value": "备餐柜和汤锅"
+            },
+            {
+                "name": "interactable",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "highlightType",
+                "type": "string",
+                "value": "outline"
+            },
+            {
+                "name": "interactionType",
+                "type": "string",
+                "value": "investigate"
+            },
+            {
+                "name": "hitTestType",
+                "type": "string",
+                "value": "alpha"
+            },
+            {
+                "name": "eventId",
+                "type": "string",
+                "value": ""
+            },
+            {
+                "name": "conditionId",
+                "type": "string",
+                "value": ""
+            },
+            {
+                "name": "repeatable",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "visible",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "sortingOrder",
+                "type": "int",
+                "value": 0
+            },
+            {
+                "name": "stateId",
+                "type": "string",
+                "value": "default"
+            }
+        ]
+    },
+    "tileset": {
+        "firstgid": 1,
+        "source": "../tilesets/interiors_objects.tsx"
+    }
+}

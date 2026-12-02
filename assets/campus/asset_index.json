@@ -1,0 +1,1464 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T09:33:41+08:00",
+  "baseGrid": 16,
+  "counts": {
+    "Decoration": 16,
+    "Door & Window": 1,
+    "Furniture": 20,
+    "Item": 4
+  },
+  "sources": [],
+  "assets": [
+    {
+      "assetId": "campus_chalkboard",
+      "name": "教室黑板",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_chalkboard.png",
+      "width": 147,
+      "height": 41,
+      "sourcePath": "assets/campus/campus_chalkboard.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 147,
+        "height": 41
+      },
+      "pivot": {
+        "x": 73,
+        "y": 41,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 37,
+        "width": 145,
+        "height": 4,
+        "tiles": [
+          9.0625,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_clock",
+      "name": "挂钟",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_clock.png",
+      "width": 23,
+      "height": 23,
+      "sourcePath": "assets/campus/campus_clock.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 23,
+        "height": 23
+      },
+      "pivot": {
+        "x": 11,
+        "y": 23,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 20,
+        "width": 23,
+        "height": 3,
+        "tiles": [
+          1.4375,
+          0.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_entry_mat",
+      "name": "入口地垫",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_entry_mat.png",
+      "width": 65,
+      "height": 31,
+      "sourcePath": "assets/campus/campus_entry_mat.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 65,
+        "height": 31
+      },
+      "pivot": {
+        "x": 32,
+        "y": 31,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "width": 65,
+        "height": 3,
+        "tiles": [
+          4.0625,
+          0.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_menu_board",
+      "name": "食堂菜单牌",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_menu_board.png",
+      "width": 194,
+      "height": 38,
+      "sourcePath": "assets/campus/campus_menu_board.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 194,
+        "height": 38
+      },
+      "pivot": {
+        "x": 97,
+        "y": 38,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 34,
+        "width": 194,
+        "height": 4,
+        "tiles": [
+          12.125,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_notice_board",
+      "name": "公告栏",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_notice_board.png",
+      "width": 37,
+      "height": 27,
+      "sourcePath": "assets/campus/campus_notice_board.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 37,
+        "height": 27
+      },
+      "pivot": {
+        "x": 18,
+        "y": 27,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 23,
+        "width": 36,
+        "height": 4,
+        "tiles": [
+          2.25,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_queue_arrows",
+      "name": "排队地面指引",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_queue_arrows.png",
+      "width": 50,
+      "height": 12,
+      "sourcePath": "assets/campus/campus_queue_arrows.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 12
+      },
+      "pivot": {
+        "x": 25,
+        "y": 12,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 4,
+        "y": 8,
+        "width": 43,
+        "height": 4,
+        "tiles": [
+          2.6875,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_threshold",
+      "name": "入口门槛",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_threshold.png",
+      "width": 51,
+      "height": 12,
+      "sourcePath": "assets/campus/campus_threshold.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 51,
+        "height": 12
+      },
+      "pivot": {
+        "x": 25,
+        "y": 12,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 8,
+        "width": 51,
+        "height": 4,
+        "tiles": [
+          3.1875,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_wood_floor",
+      "name": "宿舍木板地砖",
+      "category": "Decoration",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_wood_floor.png",
+      "width": 48,
+      "height": 32,
+      "sourcePath": "assets/campus/campus_wood_floor.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 32
+      },
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 48,
+        "height": 16,
+        "tiles": [
+          3.0,
+          1.0
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_back_wall",
+      "name": "宿舍后墙",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_back_wall.png",
+      "width": 48,
+      "height": 48,
+      "sourcePath": "assets/campus/dorm_wide_back_wall.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 48
+      },
+      "pivot": {
+        "x": 24,
+        "y": 48,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 44,
+        "width": 48,
+        "height": 4,
+        "tiles": [
+          3.0,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_floor",
+      "name": "宿舍窄木地板",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_floor.png",
+      "width": 48,
+      "height": 32,
+      "sourcePath": "assets/campus/dorm_wide_floor.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 32
+      },
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 48,
+        "height": 16,
+        "tiles": [
+          3.0,
+          1.0
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_floor_alt",
+      "name": "宿舍窄木地板",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_floor_alt.png",
+      "width": 48,
+      "height": 32,
+      "sourcePath": "assets/campus/dorm_wide_floor_alt.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 32
+      },
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 48,
+        "height": 16,
+        "tiles": [
+          3.0,
+          1.0
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_front_wall",
+      "name": "宿舍前墙边",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_front_wall.png",
+      "width": 16,
+      "height": 16,
+      "sourcePath": "assets/campus/dorm_wide_front_wall.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 13,
+        "width": 16,
+        "height": 3,
+        "tiles": [
+          1.0,
+          0.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_runner",
+      "name": "公共通道编织毯",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_runner.png",
+      "width": 128,
+      "height": 96,
+      "sourcePath": "assets/campus/dorm_wide_runner.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 128,
+        "height": 96
+      },
+      "pivot": {
+        "x": 64,
+        "y": 96,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 92,
+        "width": 128,
+        "height": 4,
+        "tiles": [
+          8.0,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_threshold",
+      "name": "宿舍宽门槛",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_threshold.png",
+      "width": 96,
+      "height": 24,
+      "sourcePath": "assets/campus/dorm_wide_threshold.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 96,
+        "height": 24
+      },
+      "pivot": {
+        "x": 48,
+        "y": 24,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 20,
+        "width": 96,
+        "height": 4,
+        "tiles": [
+          6.0,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_wall_left",
+      "name": "宿舍侧墙",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_wall_left.png",
+      "width": 16,
+      "height": 16,
+      "sourcePath": "assets/campus/dorm_wide_wall_left.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 13,
+        "width": 16,
+        "height": 3,
+        "tiles": [
+          1.0,
+          0.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_wall_right",
+      "name": "宿舍侧墙",
+      "category": "Decoration",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_wall_right.png",
+      "width": 16,
+      "height": 16,
+      "sourcePath": "assets/campus/dorm_wide_wall_right.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 16
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 13,
+        "width": 16,
+        "height": 3,
+        "tiles": [
+          1.0,
+          0.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_window",
+      "name": "三扇校园窗",
+      "category": "Door & Window",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_window.png",
+      "width": 49,
+      "height": 32,
+      "sourcePath": "assets/campus/campus_window.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 49,
+        "height": 32
+      },
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "width": 49,
+        "height": 4,
+        "tiles": [
+          3.0625,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_bed_blue",
+      "name": "蓝被单人床",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_bed_blue.png",
+      "width": 48,
+      "height": 74,
+      "sourcePath": "assets/campus/campus_bed_blue.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 74
+      },
+      "pivot": {
+        "x": 24,
+        "y": 74,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 21,
+        "width": 48,
+        "height": 53,
+        "tiles": [
+          3.0,
+          3.3125
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_bed_gold",
+      "name": "黄被单人床",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_bed_gold.png",
+      "width": 48,
+      "height": 74,
+      "sourcePath": "assets/campus/campus_bed_gold.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 74
+      },
+      "pivot": {
+        "x": 24,
+        "y": 74,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 21,
+        "width": 48,
+        "height": 53,
+        "tiles": [
+          3.0,
+          3.3125
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_class_desk_book",
+      "name": "学生课桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_class_desk_book.png",
+      "width": 46,
+      "height": 41,
+      "sourcePath": "assets/campus/campus_class_desk_book.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 41
+      },
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_class_desk_notes",
+      "name": "学生课桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_class_desk_notes.png",
+      "width": 46,
+      "height": 41,
+      "sourcePath": "assets/campus/campus_class_desk_notes.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 41
+      },
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_class_desk_plain",
+      "name": "学生课桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_class_desk_plain.png",
+      "width": 46,
+      "height": 41,
+      "sourcePath": "assets/campus/campus_class_desk_plain.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 41
+      },
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_dining_set_green",
+      "name": "六人餐桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_dining_set_green.png",
+      "width": 97,
+      "height": 59,
+      "sourcePath": "assets/campus/campus_dining_set_green.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 59
+      },
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_dining_set_rust",
+      "name": "六人餐桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_dining_set_rust.png",
+      "width": 97,
+      "height": 59,
+      "sourcePath": "assets/campus/campus_dining_set_rust.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 97,
+        "height": 59
+      },
+      "pivot": {
+        "x": 48,
+        "y": 59,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 8,
+        "width": 95,
+        "height": 51,
+        "tiles": [
+          5.9375,
+          3.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_lockers",
+      "name": "双门储物柜",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_lockers.png",
+      "width": 46,
+      "height": 58,
+      "sourcePath": "assets/campus/campus_lockers.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 58
+      },
+      "pivot": {
+        "x": 23,
+        "y": 58,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 48,
+        "width": 46,
+        "height": 10,
+        "tiles": [
+          2.875,
+          0.625
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_prep_station",
+      "name": "备餐柜和汤锅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_prep_station.png",
+      "width": 65,
+      "height": 43,
+      "sourcePath": "assets/campus/campus_prep_station.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 65,
+        "height": 43
+      },
+      "pivot": {
+        "x": 32,
+        "y": 43,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 33,
+        "width": 65,
+        "height": 10,
+        "tiles": [
+          4.0625,
+          0.625
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_serving_counter",
+      "name": "食堂打餐台",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_serving_counter.png",
+      "width": 274,
+      "height": 51,
+      "sourcePath": "assets/campus/campus_serving_counter.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 274,
+        "height": 51
+      },
+      "pivot": {
+        "x": 137,
+        "y": 51,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 21,
+        "width": 274,
+        "height": 30,
+        "tiles": [
+          17.125,
+          1.875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_study_desk_mint",
+      "name": "宿舍书桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_study_desk_mint.png",
+      "width": 61,
+      "height": 48,
+      "sourcePath": "assets/campus/campus_study_desk_mint.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 61,
+        "height": 48
+      },
+      "pivot": {
+        "x": 30,
+        "y": 48,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 19,
+        "width": 59,
+        "height": 29,
+        "tiles": [
+          3.6875,
+          1.8125
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_study_desk_rust",
+      "name": "宿舍书桌和座椅",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_study_desk_rust.png",
+      "width": 61,
+      "height": 48,
+      "sourcePath": "assets/campus/campus_study_desk_rust.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 61,
+        "height": 48
+      },
+      "pivot": {
+        "x": 30,
+        "y": 48,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 19,
+        "width": 59,
+        "height": 29,
+        "tiles": [
+          3.6875,
+          1.8125
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_teacher_desk",
+      "name": "讲台",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_teacher_desk.png",
+      "width": 82,
+      "height": 39,
+      "sourcePath": "assets/campus/campus_teacher_desk.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 82,
+        "height": 39
+      },
+      "pivot": {
+        "x": 41,
+        "y": 39,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 25,
+        "width": 82,
+        "height": 14,
+        "tiles": [
+          5.125,
+          0.875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_tray_return",
+      "name": "餐盘回收箱",
+      "category": "Furniture",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_tray_return.png",
+      "width": 28,
+      "height": 35,
+      "sourcePath": "assets/campus/campus_tray_return.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 28,
+        "height": 35
+      },
+      "pivot": {
+        "x": 14,
+        "y": 35,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 1,
+        "y": 25,
+        "width": 26,
+        "height": 10,
+        "tiles": [
+          1.625,
+          0.625
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_chair_rust",
+      "name": "宿舍书桌椅",
+      "category": "Furniture",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_chair_rust.png",
+      "width": 23,
+      "height": 24,
+      "sourcePath": "assets/campus/dorm_wide_chair_rust.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 23,
+        "height": 24
+      },
+      "pivot": {
+        "x": 11,
+        "y": 24,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 12,
+        "width": 23,
+        "height": 12,
+        "tiles": [
+          1.4375,
+          0.75
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_chair_teal",
+      "name": "宿舍书桌椅",
+      "category": "Furniture",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_chair_teal.png",
+      "width": 23,
+      "height": 24,
+      "sourcePath": "assets/campus/dorm_wide_chair_teal.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 23,
+        "height": 24
+      },
+      "pivot": {
+        "x": 11,
+        "y": 24,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 12,
+        "width": 23,
+        "height": 12,
+        "tiles": [
+          1.4375,
+          0.75
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_desk_rust",
+      "name": "带台灯的宿舍书桌",
+      "category": "Furniture",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_desk_rust.png",
+      "width": 58,
+      "height": 38,
+      "sourcePath": "assets/campus/dorm_wide_desk_rust.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 58,
+        "height": 38
+      },
+      "pivot": {
+        "x": 29,
+        "y": 38,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 25,
+        "width": 58,
+        "height": 13,
+        "tiles": [
+          3.625,
+          0.8125
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_desk_teal",
+      "name": "带台灯的宿舍书桌",
+      "category": "Furniture",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_desk_teal.png",
+      "width": 58,
+      "height": 38,
+      "sourcePath": "assets/campus/dorm_wide_desk_teal.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 58,
+        "height": 38
+      },
+      "pivot": {
+        "x": 29,
+        "y": 38,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 25,
+        "width": 58,
+        "height": 13,
+        "tiles": [
+          3.625,
+          0.8125
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_trunk",
+      "name": "床边收纳箱",
+      "category": "Furniture",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_trunk.png",
+      "width": 30,
+      "height": 20,
+      "sourcePath": "assets/campus/dorm_wide_trunk.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 20
+      },
+      "pivot": {
+        "x": 15,
+        "y": 20,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 12,
+        "width": 30,
+        "height": 8,
+        "tiles": [
+          1.875,
+          0.5
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_wash",
+      "name": "洗漱台和镜子",
+      "category": "Furniture",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_wash.png",
+      "width": 64,
+      "height": 65,
+      "sourcePath": "assets/campus/dorm_wide_wash.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 64,
+        "height": 65
+      },
+      "pivot": {
+        "x": 32,
+        "y": 65,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 51,
+        "width": 64,
+        "height": 14,
+        "tiles": [
+          4.0,
+          0.875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_library_book",
+      "name": "蓝皮借阅书",
+      "category": "Item",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_library_book.png",
+      "width": 11,
+      "height": 10,
+      "sourcePath": "assets/campus/campus_library_book.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 11,
+        "height": 10
+      },
+      "pivot": {
+        "x": 5,
+        "y": 10,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 6,
+        "width": 10,
+        "height": 4,
+        "tiles": [
+          0.625,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_tray_greens",
+      "name": "餐盘",
+      "category": "Item",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_tray_greens.png",
+      "width": 21,
+      "height": 13,
+      "sourcePath": "assets/campus/campus_tray_greens.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 21,
+        "height": 13
+      },
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "campus_tray_rice",
+      "name": "餐盘",
+      "category": "Item",
+      "tags": [
+        "campus"
+      ],
+      "path": "assets/campus/campus_tray_rice.png",
+      "width": 21,
+      "height": 13,
+      "sourcePath": "assets/campus/campus_tray_rice.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 21,
+        "height": 13
+      },
+      "pivot": {
+        "x": 10,
+        "y": 13,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 9,
+        "width": 21,
+        "height": 4,
+        "tiles": [
+          1.3125,
+          0.25
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    },
+    {
+      "assetId": "dorm_wide_slippers",
+      "name": "宿舍拖鞋",
+      "category": "Item",
+      "tags": [
+        "campus",
+        "dorm"
+      ],
+      "path": "assets/campus/dorm_wide_slippers.png",
+      "width": 16,
+      "height": 14,
+      "sourcePath": "assets/campus/dorm_wide_slippers.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 14
+      },
+      "pivot": {
+        "x": 8,
+        "y": 14,
+        "mode": "bottom-center"
+      },
+      "footprint": {
+        "x": 0,
+        "y": 11,
+        "width": 16,
+        "height": 3,
+        "tiles": [
+          1.0,
+          0.1875
+        ]
+      },
+      "curated": true,
+      "needsReview": false
+    }
+  ]
+}

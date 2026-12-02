@@ -1,0 +1,1438 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "campus_classroom",
+  "sceneName": "普通教室",
+  "generatedAt": "2026-12-01T00:24:00+08:00",
+  "mapFile": "tiled/maps/campus_classroom.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 28,
+    "tilesH": 18,
+    "pxW": 448,
+    "pxH": 288
+  },
+  "imageSize": {
+    "width": 448,
+    "height": 288
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "tilePlacement": "tiles are drawn with their bottom-left corner at the cell's bottom-left",
+    "objectX": "sprite left (top-left origin)",
+    "objectY": "sprite top (top-left origin)",
+    "tiledObjectX": "Tiled raw value = sprite bottom-left x",
+    "tiledObjectY": "Tiled raw value = sprite bottom-left y",
+    "pivot": "suggested anchor relative to the sprite, bottom-center by default",
+    "toYUpEngine": "y_up = imageHeight - y - height ; for the raw Tiled value y_up = imageHeight - tiledY"
+  },
+  "layers": [
+    {
+      "name": "Floor",
+      "type": "tile",
+      "purpose": "地板"
+    },
+    {
+      "name": "Walls",
+      "type": "tile",
+      "purpose": "墙壁"
+    },
+    {
+      "name": "GroundDecoration",
+      "type": "tile",
+      "purpose": "地毯等地面装饰"
+    },
+    {
+      "name": "Furniture",
+      "type": "object",
+      "purpose": "独立家具"
+    },
+    {
+      "name": "Items",
+      "type": "object",
+      "purpose": "信件、书籍等小型物品"
+    },
+    {
+      "name": "Foreground",
+      "type": "object",
+      "purpose": "前景遮挡物"
+    },
+    {
+      "name": "Hotspots",
+      "type": "object",
+      "purpose": "自定义交互区域"
+    }
+  ],
+  "layerStats": {
+    "Floor": {
+      "drawn": 64,
+      "missingTileset": 0,
+      "missingImage": 0
+    },
+    "Walls": {
+      "drawn": 15,
+      "missingTileset": 0,
+      "missingImage": 0
+    },
+    "GroundDecoration": {
+      "drawn": 1,
+      "missingTileset": 0,
+      "missingImage": 0
+    }
+  },
+  "objects": [
+    {
+      "objectId": "clock",
+      "tiledObjectId": 5,
+      "name": "挂钟",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_clock",
+      "type": "Interactable",
+      "x": 309.0,
+      "y": 4.0,
+      "width": 23.0,
+      "height": 23.0,
+      "tiledX": 309.0,
+      "tiledY": 27.0,
+      "pivot": {
+        "x": 11,
+        "y": 23,
+        "mode": "bottom-center",
+        "world": {
+          "x": 309.0,
+          "y": 4.0
+        }
+      },
+      "sortY": 27.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_clock.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 20,
+        "width": 23,
+        "height": 3,
+        "tiles": [
+          1.4375,
+          0.1875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 23,
+        "height": 23
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "window_left",
+      "tiledObjectId": 3,
+      "name": "三扇校园窗",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_window",
+      "type": "Interactable",
+      "x": 49.0,
+      "y": 1.0,
+      "width": 49.0,
+      "height": 32.0,
+      "tiledX": 49.0,
+      "tiledY": 33.0,
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 49.0,
+          "y": 1.0
+        }
+      },
+      "sortY": 33.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_window.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "width": 49,
+        "height": 4,
+        "tiles": [
+          3.0625,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 49,
+        "height": 32
+      },
+      "renderIndex": 1
+    },
+    {
+      "objectId": "window_right",
+      "tiledObjectId": 4,
+      "name": "三扇校园窗",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_window",
+      "type": "Interactable",
+      "x": 346.0,
+      "y": 1.0,
+      "width": 49.0,
+      "height": 32.0,
+      "tiledX": 346.0,
+      "tiledY": 33.0,
+      "pivot": {
+        "x": 24,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 346.0,
+          "y": 1.0
+        }
+      },
+      "sortY": 33.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_window.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 28,
+        "width": 49,
+        "height": 4,
+        "tiles": [
+          3.0625,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 49,
+        "height": 32
+      },
+      "renderIndex": 2
+    },
+    {
+      "objectId": "map",
+      "tiledObjectId": 2,
+      "name": "墙上的地图",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_poster_map_01",
+      "type": "Interactable",
+      "x": 104.0,
+      "y": 2.0,
+      "width": 32.0,
+      "height": 32.0,
+      "tiledX": 104.0,
+      "tiledY": 34.0,
+      "pivot": {
+        "x": 16,
+        "y": 32,
+        "mode": "bottom-center",
+        "world": {
+          "x": 104.0,
+          "y": 2.0
+        }
+      },
+      "sortY": 34.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_poster_map_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1.0
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 32
+      },
+      "renderIndex": 3
+    },
+    {
+      "objectId": "chalkboard",
+      "tiledObjectId": 1,
+      "name": "几何板书",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_chalkboard",
+      "type": "Interactable",
+      "x": 150.0,
+      "y": 4.0,
+      "width": 147.0,
+      "height": 41.0,
+      "tiledX": 150.0,
+      "tiledY": 45.0,
+      "pivot": {
+        "x": 73,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 150.0,
+          "y": 4.0
+        }
+      },
+      "sortY": 45.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_chalkboard",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_chalkboard.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 37,
+        "width": 145,
+        "height": 4,
+        "tiles": [
+          9.0625,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 147,
+        "height": 41
+      },
+      "renderIndex": 4
+    },
+    {
+      "objectId": "notice_board",
+      "tiledObjectId": 8,
+      "name": "班级公告栏",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_notice_board",
+      "type": "Interactable",
+      "x": 365.0,
+      "y": 34.0,
+      "width": 37.0,
+      "height": 27.0,
+      "tiledX": 365.0,
+      "tiledY": 61.0,
+      "pivot": {
+        "x": 18,
+        "y": 27,
+        "mode": "bottom-center",
+        "world": {
+          "x": 365.0,
+          "y": 34.0
+        }
+      },
+      "sortY": 61.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_notice_board",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_notice_board.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 23,
+        "width": 36,
+        "height": 4,
+        "tiles": [
+          2.25,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 37,
+        "height": 27
+      },
+      "renderIndex": 5
+    },
+    {
+      "objectId": "bookshelf",
+      "tiledObjectId": 7,
+      "name": "教学书架",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "fur_bookshelf_color_01",
+      "type": "Interactable",
+      "x": 42.0,
+      "y": 40.0,
+      "width": 64.0,
+      "height": 48.0,
+      "tiledX": 42.0,
+      "tiledY": 88.0,
+      "pivot": {
+        "x": 32,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 42.0,
+          "y": 40.0
+        }
+      },
+      "sortY": 88.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_bookshelf",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/fur_bookshelf_color_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 64,
+        "height": 16,
+        "tiles": [
+          4.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 64,
+        "height": 48
+      },
+      "renderIndex": 6
+    },
+    {
+      "objectId": "teacher_desk",
+      "tiledObjectId": 6,
+      "name": "讲台",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_teacher_desk",
+      "type": "Interactable",
+      "x": 183.0,
+      "y": 57.0,
+      "width": 82.0,
+      "height": 39.0,
+      "tiledX": 183.0,
+      "tiledY": 96.0,
+      "pivot": {
+        "x": 41,
+        "y": 39,
+        "mode": "bottom-center",
+        "world": {
+          "x": 183.0,
+          "y": 57.0
+        }
+      },
+      "sortY": 96.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_teacher_desk",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_teacher_desk.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 25,
+        "width": 82,
+        "height": 14,
+        "tiles": [
+          5.125,
+          0.875
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 82,
+        "height": 39
+      },
+      "renderIndex": 7
+    },
+    {
+      "objectId": "plant",
+      "tiledObjectId": 9,
+      "name": "盆栽",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "deco_plant_pot_01",
+      "type": "Interactable",
+      "x": 370.0,
+      "y": 53.0,
+      "width": 32.0,
+      "height": 48.0,
+      "tiledX": 370.0,
+      "tiledY": 101.0,
+      "pivot": {
+        "x": 16,
+        "y": 48,
+        "mode": "bottom-center",
+        "world": {
+          "x": 370.0,
+          "y": 53.0
+        }
+      },
+      "sortY": 101.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/deco_plant_pot_01.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 16,
+        "tiles": [
+          2.0,
+          1
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 32,
+        "height": 48
+      },
+      "renderIndex": 8
+    },
+    {
+      "objectId": "desk_1_1",
+      "tiledObjectId": 10,
+      "name": "第 1 排第 1 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_notes",
+      "type": "Interactable",
+      "x": 66.0,
+      "y": 108.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 66.0,
+      "tiledY": 149.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 66.0,
+          "y": 108.0
+        }
+      },
+      "sortY": 149.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_1_1",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_notes.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 9
+    },
+    {
+      "objectId": "desk_1_2",
+      "tiledObjectId": 11,
+      "name": "第 1 排第 2 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_plain",
+      "type": "Interactable",
+      "x": 137.0,
+      "y": 108.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 137.0,
+      "tiledY": 149.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 137.0,
+          "y": 108.0
+        }
+      },
+      "sortY": 149.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_plain.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 10
+    },
+    {
+      "objectId": "desk_1_3",
+      "tiledObjectId": 12,
+      "name": "第 1 排第 3 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_book",
+      "type": "Interactable",
+      "x": 264.0,
+      "y": 108.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 264.0,
+      "tiledY": 149.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 264.0,
+          "y": 108.0
+        }
+      },
+      "sortY": 149.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_1_3",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_book.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 11
+    },
+    {
+      "objectId": "desk_1_4",
+      "tiledObjectId": 13,
+      "name": "第 1 排第 4 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_plain",
+      "type": "Interactable",
+      "x": 335.0,
+      "y": 108.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 335.0,
+      "tiledY": 149.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 335.0,
+          "y": 108.0
+        }
+      },
+      "sortY": 149.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_plain.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 12
+    },
+    {
+      "objectId": "desk_2_1",
+      "tiledObjectId": 14,
+      "name": "第 2 排第 1 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_plain",
+      "type": "Interactable",
+      "x": 66.0,
+      "y": 161.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 66.0,
+      "tiledY": 202.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 66.0,
+          "y": 161.0
+        }
+      },
+      "sortY": 202.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_plain.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 13
+    },
+    {
+      "objectId": "desk_2_2",
+      "tiledObjectId": 15,
+      "name": "第 2 排第 2 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_book",
+      "type": "Interactable",
+      "x": 137.0,
+      "y": 161.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 137.0,
+      "tiledY": 202.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 137.0,
+          "y": 161.0
+        }
+      },
+      "sortY": 202.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_2_2",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_book.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 14
+    },
+    {
+      "objectId": "desk_2_3",
+      "tiledObjectId": 16,
+      "name": "第 2 排第 3 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_plain",
+      "type": "Interactable",
+      "x": 264.0,
+      "y": 161.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 264.0,
+      "tiledY": 202.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 264.0,
+          "y": 161.0
+        }
+      },
+      "sortY": 202.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_plain.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 15
+    },
+    {
+      "objectId": "desk_2_4",
+      "tiledObjectId": 17,
+      "name": "第 2 排第 4 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_notes",
+      "type": "Interactable",
+      "x": 335.0,
+      "y": 161.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 335.0,
+      "tiledY": 202.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 335.0,
+          "y": 161.0
+        }
+      },
+      "sortY": 202.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_2_4",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_notes.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 16
+    },
+    {
+      "objectId": "desk_3_1",
+      "tiledObjectId": 18,
+      "name": "第 3 排第 1 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_book",
+      "type": "Interactable",
+      "x": 66.0,
+      "y": 214.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 66.0,
+      "tiledY": 255.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 66.0,
+          "y": 214.0
+        }
+      },
+      "sortY": 255.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_3_1",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_book.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 17
+    },
+    {
+      "objectId": "desk_3_2",
+      "tiledObjectId": 19,
+      "name": "第 3 排第 2 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_notes",
+      "type": "Interactable",
+      "x": 137.0,
+      "y": 214.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 137.0,
+      "tiledY": 255.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 137.0,
+          "y": 214.0
+        }
+      },
+      "sortY": 255.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_3_2",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_notes.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 18
+    },
+    {
+      "objectId": "desk_3_3",
+      "tiledObjectId": 20,
+      "name": "第 3 排第 3 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_plain",
+      "type": "Interactable",
+      "x": 264.0,
+      "y": 214.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 264.0,
+      "tiledY": 255.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 264.0,
+          "y": 214.0
+        }
+      },
+      "sortY": 255.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_plain.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 19
+    },
+    {
+      "objectId": "desk_3_4",
+      "tiledObjectId": 21,
+      "name": "第 3 排第 4 张课桌",
+      "layer": "Furniture",
+      "layerIndex": 3,
+      "assetId": "campus_class_desk_book",
+      "type": "Interactable",
+      "x": 335.0,
+      "y": 214.0,
+      "width": 46.0,
+      "height": 41.0,
+      "tiledX": 335.0,
+      "tiledY": 255.0,
+      "pivot": {
+        "x": 23,
+        "y": 41,
+        "mode": "bottom-center",
+        "world": {
+          "x": 335.0,
+          "y": 214.0
+        }
+      },
+      "sortY": 255.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_desk_3_4",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_class_desk_book.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 1,
+        "y": 15,
+        "width": 44,
+        "height": 26,
+        "tiles": [
+          2.75,
+          1.625
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 46,
+        "height": 41
+      },
+      "renderIndex": 20
+    },
+    {
+      "objectId": "exit",
+      "tiledObjectId": 22,
+      "name": "走廊出口",
+      "layer": "Items",
+      "layerIndex": 4,
+      "assetId": "campus_threshold",
+      "type": "Interactable",
+      "x": 199.0,
+      "y": 276.0,
+      "width": 51.0,
+      "height": 12.0,
+      "tiledX": 199.0,
+      "tiledY": 288.0,
+      "pivot": {
+        "x": 25,
+        "y": 12,
+        "mode": "bottom-center",
+        "world": {
+          "x": 199.0,
+          "y": 276.0
+        }
+      },
+      "sortY": 288.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "outline",
+      "interactionType": "transition",
+      "hitTestType": "alpha",
+      "eventId": "ev_campus_classroom_exit",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": "objects/campus_threshold.png",
+      "hasAlpha": true,
+      "hitArea": null,
+      "footprint": {
+        "x": 0,
+        "y": 8,
+        "width": 51,
+        "height": 4,
+        "tiles": [
+          3.1875,
+          0.25
+        ]
+      },
+      "custom": {},
+      "imageSize": {
+        "width": 51,
+        "height": 12
+      },
+      "renderIndex": 21
+    }
+  ],
+  "stats": {
+    "objects": 22,
+    "interactable": 12,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 12
+  }
+}

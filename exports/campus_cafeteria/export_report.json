@@ -1,0 +1,12 @@
+{
+  "sceneId": "campus_cafeteria",
+  "outDir": "exports/campus_cafeteria",
+  "background": "exports/campus_cafeteria/background.png",
+  "foreground": "exports/campus_cafeteria/foreground.png",
+  "objects": 23,
+  "interactable": 12,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

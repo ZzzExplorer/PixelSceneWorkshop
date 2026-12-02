@@ -1,0 +1,80 @@
+{
+    "type": "template",
+    "object": {
+        "name": "格纹长凳",
+        "type": "Interactable",
+        "x": 0,
+        "y": 0,
+        "width": 32,
+        "height": 32,
+        "rotation": 0,
+        "gid": 23,
+        "visible": true,
+        "properties": [
+            {
+                "name": "objectId",
+                "type": "string",
+                "value": "fur_bench_lattice_01"
+            },
+            {
+                "name": "displayName",
+                "type": "string",
+                "value": "格纹长凳"
+            },
+            {
+                "name": "interactable",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "highlightType",
+                "type": "string",
+                "value": "outline"
+            },
+            {
+                "name": "interactionType",
+                "type": "string",
+                "value": "investigate"
+            },
+            {
+                "name": "hitTestType",
+                "type": "string",
+                "value": "alpha"
+            },
+            {
+                "name": "eventId",
+                "type": "string",
+                "value": ""
+            },
+            {
+                "name": "conditionId",
+                "type": "string",
+                "value": ""
+            },
+            {
+                "name": "repeatable",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "visible",
+                "type": "bool",
+                "value": true
+            },
+            {
+                "name": "sortingOrder",
+                "type": "int",
+                "value": 0
+            },
+            {
+                "name": "stateId",
+                "type": "string",
+                "value": "default"
+            }
+        ]
+    },
+    "tileset": {
+        "firstgid": 1,
+        "source": "../tilesets/interiors_objects.tsx"
+    }
+}

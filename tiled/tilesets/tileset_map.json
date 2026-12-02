@@ -1,0 +1,30 @@
+{
+  "tilesets": {
+    "floors.tsx": {
+      "firstgid": 1,
+      "tilecount": 9,
+      "source": "../tilesets/floors.tsx"
+    },
+    "walls.tsx": {
+      "firstgid": 10,
+      "tilecount": 8,
+      "source": "../tilesets/walls.tsx"
+    },
+    "walls_vertical.tsx": {
+      "firstgid": 18,
+      "tilecount": 8,
+      "source": "../tilesets/walls_vertical.tsx"
+    },
+    "room_builder_16.tsx": {
+      "firstgid": 26,
+      "tilecount": 391,
+      "source": "../tilesets/room_builder_16.tsx"
+    },
+    "interiors_objects.tsx": {
+      "firstgid": 417,
+      "tilecount": 80,
+      "source": "../tilesets/interiors_objects.tsx"
+    }
+  },
+  "grid": 16
+}
