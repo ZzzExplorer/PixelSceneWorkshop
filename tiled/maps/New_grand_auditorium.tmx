@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="30" height="17" tilewidth="16" tileheight="16" infinite="0" nextlayerid="9" nextobjectid="35">
+ <properties>
+  <property name="exportHeight" type="int" value="270" />
+  <property name="sceneId" type="string" value="New_grand_auditorium" />
+  <property name="sceneName" type="string" value="大礼堂" />
+  <property name="grid" type="string" value="16" />
+ </properties>
+ <tileset firstgid="1" source="../tilesets/floors.tsx" />
+ <tileset firstgid="10" source="../tilesets/walls.tsx" />
+ <tileset firstgid="18" source="../tilesets/walls_vertical.tsx" />
+ <tileset firstgid="26" source="../tilesets/room_builder_16.tsx" />
+ <tileset firstgid="417" source="../tilesets/interiors_objects.tsx" />
+ <tileset firstgid="600" source="../tilesets/monastery_auditorium.tsx" />
+ <tileset firstgid="700" source="../tilesets/monastery_corridor.tsx" />
+ <layer id="1" name="Floor" width="30" height="17" locked="1">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0,488,0,0,489,0,0
+</data>
+ </layer>
+ <layer id="2" name="Walls" width="30" height="17" locked="1">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+486,0,0,486,0,0,486,0,0,486,0,0,486,0,0,486,0,0,486,0,0,486,0,0,486,0,0,486,0,0,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,484,
+485,485,485,485,485,485,485,485,485,485,485,485,0,0,0,0,0,0,485,485,485,485,485,485,485,485,485,485,485,485
+</data>
+ </layer>
+ <layer id="3" name="GroundDecoration" width="30" height="17" locked="1">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="4" name="Furniture" draworder="index">
+  <object id="1" name="球场" gid="600" x="31" y="249" width="282" height="146" />
+  <object id="2" name="窗" gid="463" x="35" y="41" width="49" height="32" />
+  <object id="3" name="窗" gid="463" x="103" y="41" width="49" height="32" />
+  <object id="4" name="窗" gid="463" x="328" y="41" width="49" height="32" />
+  <object id="5" name="窗" gid="463" x="396" y="41" width="49" height="32" />
+  <object id="26" name="舞台后门" gid="701" x="220" y="65" width="40" height="55" />
+  <object id="6" name="舞台" gid="601" x="147" y="87" width="186" height="40" />
+  <object id="7" name="舞台左幕" gid="602" x="148" y="70" width="34" height="45" />
+  <object id="8" name="舞台右幕" gid="602" x="299" y="70" width="34" height="45" />
+  <object id="9" name="球网" gid="603" x="111" y="181" width="122" height="27" />
+  <object id="10" name="球筐" gid="604" x="265" y="228" width="42" height="29" />
+  <object id="11" name="奖杯桌" gid="605" x="365" y="145" width="74" height="35" />
+  <object id="12" name="书架" gid="432" x="370" y="93" width="64" height="48" />
+  <object id="13" name="长凳" gid="439" x="358" y="244" width="32" height="32" />
+  <object id="14" name="盆栽" gid="421" x="18" y="248" width="32" height="48" />
+  <object id="15" name="盆栽" gid="421" x="431" y="248" width="32" height="48" />
+  <object id="16" name="中央花园出口" gid="487" x="192" y="270" width="96" height="24" />
+ </objectgroup>
+ <objectgroup id="5" name="Collision" visible="0">
+  <object id="17" name="舞台" x="148" y="61" width="184" height="26" />
+  <object id="18" name="球网" x="111" y="170" width="122" height="11" />
+  <object id="19" name="球筐" x="266" y="215" width="40" height="13" />
+  <object id="20" name="奖杯桌" x="365" y="128" width="74" height="17" />
+  <object id="21" name="书架" x="370" y="75" width="64" height="18" />
+  <object id="27" name="边界-上墙" x="0" y="0" width="480" height="48" />
+  <object id="28" name="边界-左墙" x="0" y="48" width="12" height="208" />
+  <object id="29" name="边界-右墙" x="468" y="48" width="12" height="208" />
+  <object id="30" name="边界-下墙左" x="0" y="256" width="192" height="16" />
+  <object id="31" name="边界-下墙右" x="288" y="256" width="192" height="16" />
+  <object id="32" name="边界-长凳" x="358" y="229" width="32" height="15" />
+  <object id="33" name="盆栽足部" x="28" y="236" width="12" height="10" />
+  <object id="34" name="盆栽足部" x="441" y="236" width="12" height="10" />
+ </objectgroup>
+ <objectgroup id="6" name="Entrance" visible="0">
+  <object id="22" name="中央花园" x="204" y="256" width="72" height="14">
+   <properties>
+    <property name="targetMap" value="New_garden.tmx" />
+    <property name="targetEntrance" value="大礼堂" />
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="SpawnPoint" visible="0">
+  <object id="23" name="来自中央花园" x="228" y="235" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="garden" />
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="8" name="Interaction" visible="0">
+  <object id="24" name="球筐" x="266" y="230" width="40" height="10">
+   <properties>
+    <property name="action" value="play" />
+    <property name="objectId" value="sports_equipment" />
+   </properties>
+  </object>
+  <object id="25" name="奖杯" x="370" y="146" width="65" height="12">
+   <properties>
+    <property name="action" value="inspect" />
+    <property name="objectId" value="trophies" />
+   </properties>
+  </object>
+ </objectgroup>
+</map>

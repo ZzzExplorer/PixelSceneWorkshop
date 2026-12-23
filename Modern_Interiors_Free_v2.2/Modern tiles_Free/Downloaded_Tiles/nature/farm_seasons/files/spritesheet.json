@@ -1,0 +1,605 @@
+{
+ "meta": {
+  "name": "Pixel Farm Seasons Tileset Vol 2",
+  "tile_size": 16,
+  "image": "spritesheet.png",
+  "count": 85
+ },
+ "frames": {
+  "spring_grass_1": {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_grass_2": {
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_grass_3": {
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_grass_tall": {
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_dirt_path": {
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_pond": {
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_tree": {
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_bush": {
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_flower_a": {
+   "x": 128,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_flower_b": {
+   "x": 144,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_rock": {
+   "x": 160,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_fence": {
+   "x": 176,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "spring_foliage_pile": {
+   "x": 0,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "spring"
+  },
+  "summer_grass_1": {
+   "x": 16,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_grass_2": {
+   "x": 32,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_grass_3": {
+   "x": 48,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_grass_tall": {
+   "x": 64,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_dirt_path": {
+   "x": 80,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_pond": {
+   "x": 96,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_tree": {
+   "x": 112,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_bush": {
+   "x": 128,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_flower_a": {
+   "x": 144,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_flower_b": {
+   "x": 160,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_rock": {
+   "x": 176,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_fence": {
+   "x": 0,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "summer_foliage_pile": {
+   "x": 16,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "summer"
+  },
+  "autumn_grass_1": {
+   "x": 32,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_grass_2": {
+   "x": 48,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_grass_3": {
+   "x": 64,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_grass_tall": {
+   "x": 80,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_dirt_path": {
+   "x": 96,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_pond": {
+   "x": 112,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_tree": {
+   "x": 128,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_bush": {
+   "x": 144,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_flower_a": {
+   "x": 160,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_flower_b": {
+   "x": 176,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_rock": {
+   "x": 0,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_fence": {
+   "x": 16,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "autumn_foliage_pile": {
+   "x": 32,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "autumn"
+  },
+  "winter_grass_1": {
+   "x": 48,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_grass_2": {
+   "x": 64,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_grass_3": {
+   "x": 80,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_grass_tall": {
+   "x": 96,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_dirt_path": {
+   "x": 112,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_pond": {
+   "x": 128,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_tree": {
+   "x": 144,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_bush": {
+   "x": 160,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_flower_a": {
+   "x": 176,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_flower_b": {
+   "x": 0,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_rock": {
+   "x": 16,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_fence": {
+   "x": 32,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "winter_snow_pile": {
+   "x": 48,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "winter"
+  },
+  "soil_tilled_dry": {
+   "x": 64,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "soil"
+  },
+  "soil_tilled_wet": {
+   "x": 80,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "soil"
+  },
+  "soil_seed_mound": {
+   "x": 96,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "soil"
+  },
+  "crops_wheat_1": {
+   "x": 112,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_carrot_1": {
+   "x": 128,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_pumpkin_1": {
+   "x": 144,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_wheat_2": {
+   "x": 160,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_carrot_2": {
+   "x": 176,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_pumpkin_2": {
+   "x": 0,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_wheat_3": {
+   "x": 16,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_carrot_3": {
+   "x": 32,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_pumpkin_3": {
+   "x": 48,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_wheat_4": {
+   "x": 64,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_carrot_4": {
+   "x": 80,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "crops_pumpkin_4": {
+   "x": 96,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "crops"
+  },
+  "farm_hay_bale": {
+   "x": 112,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_round_hay": {
+   "x": 128,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_scarecrow": {
+   "x": 144,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_barn_wall": {
+   "x": 160,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_barn_roof": {
+   "x": 176,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_barn_door": {
+   "x": 0,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_silo": {
+   "x": 16,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_well": {
+   "x": 32,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_bucket": {
+   "x": 48,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_wooden_sign": {
+   "x": 64,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_crate": {
+   "x": 80,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_barrel": {
+   "x": 96,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_wheelbarrow_cart": {
+   "x": 112,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_water_trough": {
+   "x": 128,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_mailbox": {
+   "x": 144,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_stump": {
+   "x": 160,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_log": {
+   "x": 176,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  },
+  "farm_watering_can": {
+   "x": 0,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "farm"
+  }
+ }
+}

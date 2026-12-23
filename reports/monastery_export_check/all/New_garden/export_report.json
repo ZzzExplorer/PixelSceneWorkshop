@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_garden",
+  "outDir": "reports/monastery_export_check/all/New_garden",
+  "background": "reports/monastery_export_check/all/New_garden/background.png",
+  "foreground": "reports/monastery_export_check/all/New_garden/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_grand_auditorium",
+  "sceneName": "大礼堂",
+  "generatedAt": "2026-12-18T16:55:16+08:00",
+  "mapFile": "tiled/maps/New_grand_auditorium.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 30,
+    "tilesH": 17,
+    "pxW": 480,
+    "pxH": 272
+  },
+  "imageSize": {
+    "width": 480,
+    "height": 272
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "sports_equipment",
+      "tiledObjectId": 24,
+      "name": "球筐",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 266,
+      "y": 230,
+      "width": 40,
+      "height": 10,
+      "tiledX": 266,
+      "tiledY": 230,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 266,
+          "y": 230
+        }
+      },
+      "sortY": 230,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "play",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 266,
+          "y": 230,
+          "width": 40,
+          "height": 10
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "play",
+        "objectId": "sports_equipment"
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "trophies",
+      "tiledObjectId": 25,
+      "name": "奖杯",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 370,
+      "y": 146,
+      "width": 65,
+      "height": 12,
+      "tiledX": 370,
+      "tiledY": 146,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 370,
+          "y": 146
+        }
+      },
+      "sortY": 146,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 370,
+          "y": 146,
+          "width": 65,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "trophies"
+      },
+      "renderIndex": 1
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 17,
+        "name": "舞台",
+        "x": 148,
+        "y": 61,
+        "width": 184,
+        "height": 26,
+        "properties": {}
+      },
+      {
+        "id": 18,
+        "name": "球网",
+        "x": 111,
+        "y": 170,
+        "width": 122,
+        "height": 11,
+        "properties": {}
+      },
+      {
+        "id": 19,
+        "name": "球筐",
+        "x": 266,
+        "y": 215,
+        "width": 40,
+        "height": 13,
+        "properties": {}
+      },
+      {
+        "id": 20,
+        "name": "奖杯桌",
+        "x": 365,
+        "y": 128,
+        "width": 74,
+        "height": 17,
+        "properties": {}
+      },
+      {
+        "id": 21,
+        "name": "书架",
+        "x": 370,
+        "y": 75,
+        "width": 64,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 27,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 48,
+        "properties": {}
+      },
+      {
+        "id": 28,
+        "name": "边界-左墙",
+        "x": 0,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 29,
+        "name": "边界-右墙",
+        "x": 468,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 30,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 31,
+        "name": "边界-下墙右",
+        "x": 288,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 32,
+        "name": "边界-长凳",
+        "x": 358,
+        "y": 229,
+        "width": 32,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 33,
+        "name": "盆栽足部",
+        "x": 28,
+        "y": 236,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      },
+      {
+        "id": 34,
+        "name": "盆栽足部",
+        "x": 441,
+        "y": 236,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 22,
+        "name": "中央花园",
+        "x": 204,
+        "y": 256,
+        "width": 72,
+        "height": 14,
+        "properties": {
+          "targetMap": "New_garden.tmx",
+          "targetEntrance": "大礼堂"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 23,
+        "name": "来自中央花园",
+        "x": 228,
+        "y": 235,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "garden"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 24,
+        "name": "球筐",
+        "x": 266,
+        "y": 230,
+        "width": 40,
+        "height": 10,
+        "properties": {
+          "action": "play",
+          "objectId": "sports_equipment"
+        }
+      },
+      {
+        "id": 25,
+        "name": "奖杯",
+        "x": 370,
+        "y": 146,
+        "width": 65,
+        "height": 12,
+        "properties": {
+          "action": "inspect",
+          "objectId": "trophies"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 2,
+    "interactable": 2,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

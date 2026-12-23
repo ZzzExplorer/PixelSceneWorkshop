@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:35:49+08:00",
+  "generatedAt": "2026-12-18T16:55:56+08:00",
   "scenes": [
     {
       "sceneId": "campus_cafeteria",
@@ -30,6 +30,156 @@
       "sceneName": "示例小屋（卧室 / 厨房 / 客厅）",
       "dir": "example_house",
       "objects": 29
+    },
+    {
+      "sceneId": "New_cafeteria",
+      "sceneName": "食堂",
+      "dir": "New_cafeteria",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_classroom",
+      "sceneName": "教室1",
+      "dir": "New_classroom",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_classroom_02",
+      "sceneName": "教室2",
+      "dir": "New_classroom_02",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_classroom_03",
+      "sceneName": "教室3",
+      "dir": "New_classroom_03",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_classroom_04",
+      "sceneName": "教室4",
+      "dir": "New_classroom_04",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_classroom_05",
+      "sceneName": "教室5",
+      "dir": "New_classroom_05",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_corridor",
+      "sceneName": "宿舍区走廊",
+      "dir": "New_corridor",
+      "objects": 0
+    },
+    {
+      "sceneId": "New_dormitory",
+      "sceneName": "宿舍1",
+      "dir": "New_dormitory",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_02",
+      "sceneName": "宿舍2",
+      "dir": "New_dormitory_02",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_03",
+      "sceneName": "宿舍3",
+      "dir": "New_dormitory_03",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_04",
+      "sceneName": "宿舍4",
+      "dir": "New_dormitory_04",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_05",
+      "sceneName": "宿舍5",
+      "dir": "New_dormitory_05",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_06",
+      "sceneName": "宿舍6",
+      "dir": "New_dormitory_06",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_07",
+      "sceneName": "宿舍7",
+      "dir": "New_dormitory_07",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_08",
+      "sceneName": "宿舍8",
+      "dir": "New_dormitory_08",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_09",
+      "sceneName": "宿舍9",
+      "dir": "New_dormitory_09",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_dormitory_10",
+      "sceneName": "宿舍10",
+      "dir": "New_dormitory_10",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_garden",
+      "sceneName": "中央花园",
+      "dir": "New_garden",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_grand_auditorium",
+      "sceneName": "大礼堂",
+      "dir": "New_grand_auditorium",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_hall",
+      "sceneName": "礼拜堂",
+      "dir": "New_hall",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_main_gate",
+      "sceneName": "修道院正门",
+      "dir": "New_main_gate",
+      "objects": 1
+    },
+    {
+      "sceneId": "New_office",
+      "sceneName": "办公室",
+      "dir": "New_office",
+      "objects": 2
+    },
+    {
+      "sceneId": "New_rear_garden",
+      "sceneName": "后花园",
+      "dir": "New_rear_garden",
+      "objects": 1
+    },
+    {
+      "sceneId": "New_school_building",
+      "sceneName": "教学楼走廊",
+      "dir": "New_school_building",
+      "objects": 0
+    },
+    {
+      "sceneId": "New_school_center",
+      "sceneName": "教学楼入口大厅",
+      "dir": "New_school_center",
+      "objects": 1
     }
   ]
 }

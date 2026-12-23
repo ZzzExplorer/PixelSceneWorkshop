@@ -1,0 +1,2530 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_garden",
+  "sceneName": "中央花园",
+  "generatedAt": "2026-12-18T16:53:10+08:00",
+  "mapFile": "tiled/maps/New_garden.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 36,
+    "tilesH": 20,
+    "pxW": 576,
+    "pxH": 320
+  },
+  "imageSize": {
+    "width": 576,
+    "height": 320
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "tilePlacement": "tiles are drawn with their bottom-left corner at the cell's bottom-left",
+    "objectX": "sprite left (top-left origin)",
+    "objectY": "sprite top (top-left origin)",
+    "tiledObjectX": "Tiled raw value = sprite bottom-left x",
+    "tiledObjectY": "Tiled raw value = sprite bottom-left y",
+    "pivot": "suggested anchor relative to the sprite, bottom-center by default",
+    "toYUpEngine": "y_up = imageHeight - y - height ; for the raw Tiled value y_up = imageHeight - tiledY"
+  },
+  "layers": [
+    {
+      "name": "Floor",
+      "type": "tile",
+      "purpose": "地板"
+    },
+    {
+      "name": "Walls",
+      "type": "tile",
+      "purpose": "墙壁"
+    },
+    {
+      "name": "GroundDecoration",
+      "type": "tile",
+      "purpose": "地毯等地面装饰"
+    },
+    {
+      "name": "Furniture",
+      "type": "object",
+      "purpose": "独立家具"
+    },
+    {
+      "name": "Items",
+      "type": "object",
+      "purpose": "信件、书籍等小型物品"
+    },
+    {
+      "name": "Foreground",
+      "type": "object",
+      "purpose": "前景遮挡物"
+    },
+    {
+      "name": "Hotspots",
+      "type": "object",
+      "purpose": "自定义交互区域"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "obj_51",
+      "tiledObjectId": 51,
+      "name": "铁栅栏",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_10",
+      "type": "Interactable",
+      "x": 150.0,
+      "y": 22.0,
+      "width": 48.0,
+      "height": 13.0,
+      "tiledX": 150.0,
+      "tiledY": 35.0,
+      "pivot": {
+        "x": 24.0,
+        "y": 13.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 150.0,
+          "y": 22.0
+        }
+      },
+      "sortY": 35.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 0
+    },
+    {
+      "objectId": "obj_52",
+      "tiledObjectId": 52,
+      "name": "铁栅栏",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_10",
+      "type": "Interactable",
+      "x": 352.0,
+      "y": 22.0,
+      "width": 48.0,
+      "height": 13.0,
+      "tiledX": 352.0,
+      "tiledY": 35.0,
+      "pivot": {
+        "x": 24.0,
+        "y": 13.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 352.0,
+          "y": 22.0
+        }
+      },
+      "sortY": 35.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 1
+    },
+    {
+      "objectId": "obj_39",
+      "tiledObjectId": 39,
+      "name": "教学楼",
+      "layer": "Entrance",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 90.0,
+      "y": 30.0,
+      "width": 20.0,
+      "height": 12.0,
+      "tiledX": 90.0,
+      "tiledY": 42.0,
+      "pivot": {
+        "x": 10.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 90.0,
+          "y": 30.0
+        }
+      },
+      "sortY": 42.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 90.0,
+          "y": 30.0,
+          "width": 20.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "targetMap": "New_school_center.tmx",
+        "targetEntrance": "garden"
+      },
+      "renderIndex": 2
+    },
+    {
+      "objectId": "obj_40",
+      "tiledObjectId": 40,
+      "name": "礼拜堂",
+      "layer": "Entrance",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 266.0,
+      "y": 30.0,
+      "width": 20.0,
+      "height": 12.0,
+      "tiledX": 266.0,
+      "tiledY": 42.0,
+      "pivot": {
+        "x": 10.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 266.0,
+          "y": 30.0
+        }
+      },
+      "sortY": 42.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 266.0,
+          "y": 30.0,
+          "width": 20.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "targetMap": "New_hall.tmx",
+        "targetEntrance": "garden"
+      },
+      "renderIndex": 3
+    },
+    {
+      "objectId": "obj_41",
+      "tiledObjectId": 41,
+      "name": "食堂",
+      "layer": "Entrance",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 442.0,
+      "y": 30.0,
+      "width": 20.0,
+      "height": 12.0,
+      "tiledX": 442.0,
+      "tiledY": 42.0,
+      "pivot": {
+        "x": 10.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 442.0,
+          "y": 30.0
+        }
+      },
+      "sortY": 42.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 442.0,
+          "y": 30.0,
+          "width": 20.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "targetMap": "New_cafeteria.tmx",
+        "targetEntrance": "garden"
+      },
+      "renderIndex": 4
+    },
+    {
+      "objectId": "obj_1",
+      "tiledObjectId": 1,
+      "name": "教学楼",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_5",
+      "type": "Interactable",
+      "x": 73.0,
+      "y": 8.0,
+      "width": 54.0,
+      "height": 44.0,
+      "tiledX": 73.0,
+      "tiledY": 52.0,
+      "pivot": {
+        "x": 27.0,
+        "y": 44.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 73.0,
+          "y": 8.0
+        }
+      },
+      "sortY": 52.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 5
+    },
+    {
+      "objectId": "obj_2",
+      "tiledObjectId": 2,
+      "name": "礼拜堂",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_6",
+      "type": "Interactable",
+      "x": 249.0,
+      "y": 8.0,
+      "width": 54.0,
+      "height": 44.0,
+      "tiledX": 249.0,
+      "tiledY": 52.0,
+      "pivot": {
+        "x": 27.0,
+        "y": 44.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 249.0,
+          "y": 8.0
+        }
+      },
+      "sortY": 52.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 6
+    },
+    {
+      "objectId": "obj_3",
+      "tiledObjectId": 3,
+      "name": "食堂",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_7",
+      "type": "Interactable",
+      "x": 425.0,
+      "y": 8.0,
+      "width": 54.0,
+      "height": 44.0,
+      "tiledX": 425.0,
+      "tiledY": 52.0,
+      "pivot": {
+        "x": 27.0,
+        "y": 44.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 425.0,
+          "y": 8.0
+        }
+      },
+      "sortY": 52.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 7
+    },
+    {
+      "objectId": "obj_45",
+      "tiledObjectId": 45,
+      "name": "教学楼",
+      "layer": "SpawnPoint",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 90.0,
+      "y": 42.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 90.0,
+      "tiledY": 58.0,
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 90.0,
+          "y": 42.0
+        }
+      },
+      "sortY": 58.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 90.0,
+          "y": 42.0,
+          "width": 16.0,
+          "height": 16.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "entranceId": "教学楼"
+      },
+      "renderIndex": 8
+    },
+    {
+      "objectId": "obj_46",
+      "tiledObjectId": 46,
+      "name": "礼拜堂",
+      "layer": "SpawnPoint",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 266.0,
+      "y": 42.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 266.0,
+      "tiledY": 58.0,
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 266.0,
+          "y": 42.0
+        }
+      },
+      "sortY": 58.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 266.0,
+          "y": 42.0,
+          "width": 16.0,
+          "height": 16.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "entranceId": "礼拜堂"
+      },
+      "renderIndex": 9
+    },
+    {
+      "objectId": "obj_47",
+      "tiledObjectId": 47,
+      "name": "食堂",
+      "layer": "SpawnPoint",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 442.0,
+      "y": 42.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 442.0,
+      "tiledY": 58.0,
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 442.0,
+          "y": 42.0
+        }
+      },
+      "sortY": 58.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 442.0,
+          "y": 42.0,
+          "width": 16.0,
+          "height": 16.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "entranceId": "食堂"
+      },
+      "renderIndex": 10
+    },
+    {
+      "objectId": "obj_33",
+      "tiledObjectId": 33,
+      "name": "花坛",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 125.0,
+      "y": 46.0,
+      "width": 46.0,
+      "height": 18.0,
+      "tiledX": 125.0,
+      "tiledY": 64.0,
+      "pivot": {
+        "x": 23.0,
+        "y": 18.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 125.0,
+          "y": 46.0
+        }
+      },
+      "sortY": 64.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 125.0,
+          "y": 46.0,
+          "width": 46.0,
+          "height": 18.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 11
+    },
+    {
+      "objectId": "obj_34",
+      "tiledObjectId": 34,
+      "name": "花坛",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 368.0,
+      "y": 46.0,
+      "width": 46.0,
+      "height": 18.0,
+      "tiledX": 368.0,
+      "tiledY": 64.0,
+      "pivot": {
+        "x": 23.0,
+        "y": 18.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 368.0,
+          "y": 46.0
+        }
+      },
+      "sortY": 64.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 368.0,
+          "y": 46.0,
+          "width": 46.0,
+          "height": 18.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 12
+    },
+    {
+      "objectId": "obj_17",
+      "tiledObjectId": 17,
+      "name": "花坛",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_4",
+      "type": "Interactable",
+      "x": 122.0,
+      "y": 56.0,
+      "width": 52.0,
+      "height": 30.0,
+      "tiledX": 122.0,
+      "tiledY": 86.0,
+      "pivot": {
+        "x": 26.0,
+        "y": 30.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 122.0,
+          "y": 56.0
+        }
+      },
+      "sortY": 86.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 13
+    },
+    {
+      "objectId": "obj_18",
+      "tiledObjectId": 18,
+      "name": "花坛",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_4",
+      "type": "Interactable",
+      "x": 365.0,
+      "y": 56.0,
+      "width": 52.0,
+      "height": 30.0,
+      "tiledX": 365.0,
+      "tiledY": 86.0,
+      "pivot": {
+        "x": 26.0,
+        "y": 30.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 365.0,
+          "y": 56.0
+        }
+      },
+      "sortY": 86.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 14
+    },
+    {
+      "objectId": "obj_25",
+      "tiledObjectId": 25,
+      "name": "树干",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 44.0,
+      "y": 93.0,
+      "width": 14.0,
+      "height": 12.0,
+      "tiledX": 44.0,
+      "tiledY": 105.0,
+      "pivot": {
+        "x": 7.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 44.0,
+          "y": 93.0
+        }
+      },
+      "sortY": 105.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 44.0,
+          "y": 93.0,
+          "width": 14.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 15
+    },
+    {
+      "objectId": "obj_28",
+      "tiledObjectId": 28,
+      "name": "树干",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 516.0,
+      "y": 93.0,
+      "width": 14.0,
+      "height": 12.0,
+      "tiledX": 516.0,
+      "tiledY": 105.0,
+      "pivot": {
+        "x": 7.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 516.0,
+          "y": 93.0
+        }
+      },
+      "sortY": 105.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 516.0,
+          "y": 93.0,
+          "width": 14.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 16
+    },
+    {
+      "objectId": "obj_9",
+      "tiledObjectId": 9,
+      "name": "乔木",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_2",
+      "type": "Interactable",
+      "x": 18.0,
+      "y": 50.0,
+      "width": 64.0,
+      "height": 69.0,
+      "tiledX": 18.0,
+      "tiledY": 119.0,
+      "pivot": {
+        "x": 32.0,
+        "y": 69.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 18.0,
+          "y": 50.0
+        }
+      },
+      "sortY": 119.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 17
+    },
+    {
+      "objectId": "obj_12",
+      "tiledObjectId": 12,
+      "name": "乔木",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_2",
+      "type": "Interactable",
+      "x": 490.0,
+      "y": 50.0,
+      "width": 64.0,
+      "height": 69.0,
+      "tiledX": 490.0,
+      "tiledY": 119.0,
+      "pivot": {
+        "x": 32.0,
+        "y": 69.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 490.0,
+          "y": 50.0
+        }
+      },
+      "sortY": 119.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 18
+    },
+    {
+      "objectId": "obj_23",
+      "tiledObjectId": 23,
+      "name": "喷泉",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 255.0,
+      "y": 122.0,
+      "width": 66.0,
+      "height": 29.0,
+      "tiledX": 255.0,
+      "tiledY": 151.0,
+      "pivot": {
+        "x": 33.0,
+        "y": 29.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 255.0,
+          "y": 122.0
+        }
+      },
+      "sortY": 151.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 255.0,
+          "y": 122.0,
+          "width": 66.0,
+          "height": 29.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 19
+    },
+    {
+      "objectId": "obj_35",
+      "tiledObjectId": 35,
+      "name": "花坛",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 129.0,
+      "y": 134.0,
+      "width": 46.0,
+      "height": 18.0,
+      "tiledX": 129.0,
+      "tiledY": 152.0,
+      "pivot": {
+        "x": 23.0,
+        "y": 18.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 129.0,
+          "y": 134.0
+        }
+      },
+      "sortY": 152.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 129.0,
+          "y": 134.0,
+          "width": 46.0,
+          "height": 18.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 20
+    },
+    {
+      "objectId": "obj_36",
+      "tiledObjectId": 36,
+      "name": "花坛",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 400.0,
+      "y": 134.0,
+      "width": 46.0,
+      "height": 18.0,
+      "tiledX": 400.0,
+      "tiledY": 152.0,
+      "pivot": {
+        "x": 23.0,
+        "y": 18.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 400.0,
+          "y": 134.0
+        }
+      },
+      "sortY": 152.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 400.0,
+          "y": 134.0,
+          "width": 46.0,
+          "height": 18.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 21
+    },
+    {
+      "objectId": "obj_19",
+      "tiledObjectId": 19,
+      "name": "花坛",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_4",
+      "type": "Interactable",
+      "x": 126.0,
+      "y": 144.0,
+      "width": 52.0,
+      "height": 30.0,
+      "tiledX": 126.0,
+      "tiledY": 174.0,
+      "pivot": {
+        "x": 26.0,
+        "y": 30.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 126.0,
+          "y": 144.0
+        }
+      },
+      "sortY": 174.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 22
+    },
+    {
+      "objectId": "obj_20",
+      "tiledObjectId": 20,
+      "name": "花坛",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_4",
+      "type": "Interactable",
+      "x": 397.0,
+      "y": 144.0,
+      "width": 52.0,
+      "height": 30.0,
+      "tiledX": 397.0,
+      "tiledY": 174.0,
+      "pivot": {
+        "x": 26.0,
+        "y": 30.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 397.0,
+          "y": 144.0
+        }
+      },
+      "sortY": 174.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 23
+    },
+    {
+      "objectId": "obj_7",
+      "tiledObjectId": 7,
+      "name": "喷泉",
+      "layer": "Decoration",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_3",
+      "type": "Interactable",
+      "x": 248.0,
+      "y": 125.0,
+      "width": 80.0,
+      "height": 56.0,
+      "tiledX": 248.0,
+      "tiledY": 181.0,
+      "pivot": {
+        "x": 40.0,
+        "y": 56.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 248.0,
+          "y": 125.0
+        }
+      },
+      "sortY": 181.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 24
+    },
+    {
+      "objectId": "garden_fountain",
+      "tiledObjectId": 53,
+      "name": "中央喷泉",
+      "layer": "Interaction",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 255.0,
+      "y": 169.0,
+      "width": 66.0,
+      "height": 12.0,
+      "tiledX": 255.0,
+      "tiledY": 181.0,
+      "pivot": {
+        "x": 33.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 255.0,
+          "y": 169.0
+        }
+      },
+      "sortY": 181.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 255.0,
+          "y": 169.0,
+          "width": 66.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect"
+      },
+      "renderIndex": 25
+    },
+    {
+      "objectId": "obj_37",
+      "tiledObjectId": 37,
+      "name": "花坛",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 167.0,
+      "y": 198.0,
+      "width": 46.0,
+      "height": 18.0,
+      "tiledX": 167.0,
+      "tiledY": 216.0,
+      "pivot": {
+        "x": 23.0,
+        "y": 18.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 167.0,
+          "y": 198.0
+        }
+      },
+      "sortY": 216.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 167.0,
+          "y": 198.0,
+          "width": 46.0,
+          "height": 18.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 26
+    },
+    {
+      "objectId": "obj_38",
+      "tiledObjectId": 38,
+      "name": "花坛",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 362.0,
+      "y": 198.0,
+      "width": 46.0,
+      "height": 18.0,
+      "tiledX": 362.0,
+      "tiledY": 216.0,
+      "pivot": {
+        "x": 23.0,
+        "y": 18.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 362.0,
+          "y": 198.0
+        }
+      },
+      "sortY": 216.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 362.0,
+          "y": 198.0,
+          "width": 46.0,
+          "height": 18.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 27
+    },
+    {
+      "objectId": "obj_24",
+      "tiledObjectId": 24,
+      "name": "长椅",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 268.0,
+      "y": 204.0,
+      "width": 40.0,
+      "height": 15.0,
+      "tiledX": 268.0,
+      "tiledY": 219.0,
+      "pivot": {
+        "x": 20.0,
+        "y": 15.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 268.0,
+          "y": 204.0
+        }
+      },
+      "sortY": 219.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 268.0,
+          "y": 204.0,
+          "width": 40.0,
+          "height": 15.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 28
+    },
+    {
+      "objectId": "obj_8",
+      "tiledObjectId": 8,
+      "name": "长椅",
+      "layer": "Decoration",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_8",
+      "type": "Interactable",
+      "x": 266.0,
+      "y": 211.0,
+      "width": 44.0,
+      "height": 23.0,
+      "tiledX": 266.0,
+      "tiledY": 234.0,
+      "pivot": {
+        "x": 22.0,
+        "y": 23.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 266.0,
+          "y": 211.0
+        }
+      },
+      "sortY": 234.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 29
+    },
+    {
+      "objectId": "obj_48",
+      "tiledObjectId": 48,
+      "name": "宿舍走廊",
+      "layer": "SpawnPoint",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 90.0,
+      "y": 218.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 90.0,
+      "tiledY": 234.0,
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 90.0,
+          "y": 218.0
+        }
+      },
+      "sortY": 234.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 90.0,
+          "y": 218.0,
+          "width": 16.0,
+          "height": 16.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "entranceId": "宿舍走廊"
+      },
+      "renderIndex": 30
+    },
+    {
+      "objectId": "obj_49",
+      "tiledObjectId": 49,
+      "name": "修道院正门",
+      "layer": "SpawnPoint",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 266.0,
+      "y": 218.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 266.0,
+      "tiledY": 234.0,
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 266.0,
+          "y": 218.0
+        }
+      },
+      "sortY": 234.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 266.0,
+          "y": 218.0,
+          "width": 16.0,
+          "height": 16.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "entranceId": "修道院正门"
+      },
+      "renderIndex": 31
+    },
+    {
+      "objectId": "obj_50",
+      "tiledObjectId": 50,
+      "name": "大礼堂",
+      "layer": "SpawnPoint",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 442.0,
+      "y": 218.0,
+      "width": 16.0,
+      "height": 16.0,
+      "tiledX": 442.0,
+      "tiledY": 234.0,
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 442.0,
+          "y": 218.0
+        }
+      },
+      "sortY": 234.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 442.0,
+          "y": 218.0,
+          "width": 16.0,
+          "height": 16.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "entranceId": "大礼堂"
+      },
+      "renderIndex": 32
+    },
+    {
+      "objectId": "garden_bench",
+      "tiledObjectId": 54,
+      "name": "花园长椅",
+      "layer": "Interaction",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 268.0,
+      "y": 222.0,
+      "width": 40.0,
+      "height": 12.0,
+      "tiledX": 268.0,
+      "tiledY": 234.0,
+      "pivot": {
+        "x": 20.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 268.0,
+          "y": 222.0
+        }
+      },
+      "sortY": 234.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 268.0,
+          "y": 222.0,
+          "width": 40.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "rest"
+      },
+      "renderIndex": 33
+    },
+    {
+      "objectId": "obj_21",
+      "tiledObjectId": 21,
+      "name": "花坛",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_4",
+      "type": "Interactable",
+      "x": 164.0,
+      "y": 208.0,
+      "width": 52.0,
+      "height": 30.0,
+      "tiledX": 164.0,
+      "tiledY": 238.0,
+      "pivot": {
+        "x": 26.0,
+        "y": 30.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 164.0,
+          "y": 208.0
+        }
+      },
+      "sortY": 238.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 34
+    },
+    {
+      "objectId": "obj_22",
+      "tiledObjectId": 22,
+      "name": "花坛",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_4",
+      "type": "Interactable",
+      "x": 359.0,
+      "y": 208.0,
+      "width": 52.0,
+      "height": 30.0,
+      "tiledX": 359.0,
+      "tiledY": 238.0,
+      "pivot": {
+        "x": 26.0,
+        "y": 30.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 359.0,
+          "y": 208.0
+        }
+      },
+      "sortY": 238.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 35
+    },
+    {
+      "objectId": "obj_29",
+      "tiledObjectId": 29,
+      "name": "树干",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 43.0,
+      "y": 227.0,
+      "width": 14.0,
+      "height": 12.0,
+      "tiledX": 43.0,
+      "tiledY": 239.0,
+      "pivot": {
+        "x": 7.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 43.0,
+          "y": 227.0
+        }
+      },
+      "sortY": 239.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 43.0,
+          "y": 227.0,
+          "width": 14.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 36
+    },
+    {
+      "objectId": "obj_32",
+      "tiledObjectId": 32,
+      "name": "树干",
+      "layer": "Collision",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 516.0,
+      "y": 227.0,
+      "width": 14.0,
+      "height": 12.0,
+      "tiledX": 516.0,
+      "tiledY": 239.0,
+      "pivot": {
+        "x": 7.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 516.0,
+          "y": 227.0
+        }
+      },
+      "sortY": 239.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 516.0,
+          "y": 227.0,
+          "width": 14.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 37
+    },
+    {
+      "objectId": "obj_13",
+      "tiledObjectId": 13,
+      "name": "乔木",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_2",
+      "type": "Interactable",
+      "x": 17.0,
+      "y": 184.0,
+      "width": 64.0,
+      "height": 69.0,
+      "tiledX": 17.0,
+      "tiledY": 253.0,
+      "pivot": {
+        "x": 32.0,
+        "y": 69.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 17.0,
+          "y": 184.0
+        }
+      },
+      "sortY": 253.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 38
+    },
+    {
+      "objectId": "obj_16",
+      "tiledObjectId": 16,
+      "name": "乔木",
+      "layer": "Vegetation",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_2",
+      "type": "Interactable",
+      "x": 490.0,
+      "y": 184.0,
+      "width": 64.0,
+      "height": 69.0,
+      "tiledX": 490.0,
+      "tiledY": 253.0,
+      "pivot": {
+        "x": 32.0,
+        "y": 69.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 490.0,
+          "y": 184.0
+        }
+      },
+      "sortY": 253.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 39
+    },
+    {
+      "objectId": "obj_42",
+      "tiledObjectId": 42,
+      "name": "宿舍走廊",
+      "layer": "Entrance",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 90.0,
+      "y": 244.0,
+      "width": 20.0,
+      "height": 12.0,
+      "tiledX": 90.0,
+      "tiledY": 256.0,
+      "pivot": {
+        "x": 10.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 90.0,
+          "y": 244.0
+        }
+      },
+      "sortY": 256.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 90.0,
+          "y": 244.0,
+          "width": 20.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "targetMap": "New_corridor.tmx",
+        "targetEntrance": "garden"
+      },
+      "renderIndex": 40
+    },
+    {
+      "objectId": "obj_43",
+      "tiledObjectId": 43,
+      "name": "修道院正门",
+      "layer": "Entrance",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 266.0,
+      "y": 244.0,
+      "width": 20.0,
+      "height": 12.0,
+      "tiledX": 266.0,
+      "tiledY": 256.0,
+      "pivot": {
+        "x": 10.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 266.0,
+          "y": 244.0
+        }
+      },
+      "sortY": 256.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 266.0,
+          "y": 244.0,
+          "width": 20.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "targetMap": "New_main_gate.tmx",
+        "targetEntrance": "garden"
+      },
+      "renderIndex": 41
+    },
+    {
+      "objectId": "obj_44",
+      "tiledObjectId": 44,
+      "name": "大礼堂",
+      "layer": "Entrance",
+      "layerIndex": 99,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 442.0,
+      "y": 244.0,
+      "width": 20.0,
+      "height": 12.0,
+      "tiledX": 442.0,
+      "tiledY": 256.0,
+      "pivot": {
+        "x": 10.0,
+        "y": 12.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 442.0,
+          "y": 244.0
+        }
+      },
+      "sortY": 256.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 442.0,
+          "y": 244.0,
+          "width": 20.0,
+          "height": 12.0
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "targetMap": "New_grand_auditorium.tmx",
+        "targetEntrance": "garden"
+      },
+      "renderIndex": 42
+    },
+    {
+      "objectId": "obj_4",
+      "tiledObjectId": 4,
+      "name": "宿舍走廊",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_5",
+      "type": "Interactable",
+      "x": 73.0,
+      "y": 258.0,
+      "width": 54.0,
+      "height": 44.0,
+      "tiledX": 73.0,
+      "tiledY": 302.0,
+      "pivot": {
+        "x": 27.0,
+        "y": 44.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 73.0,
+          "y": 258.0
+        }
+      },
+      "sortY": 302.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 43
+    },
+    {
+      "objectId": "obj_5",
+      "tiledObjectId": 5,
+      "name": "修道院正门",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_7",
+      "type": "Interactable",
+      "x": 249.0,
+      "y": 258.0,
+      "width": 54.0,
+      "height": 44.0,
+      "tiledX": 249.0,
+      "tiledY": 302.0,
+      "pivot": {
+        "x": 27.0,
+        "y": 44.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 249.0,
+          "y": 258.0
+        }
+      },
+      "sortY": 302.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 44
+    },
+    {
+      "objectId": "obj_6",
+      "tiledObjectId": 6,
+      "name": "大礼堂",
+      "layer": "Architecture",
+      "layerIndex": 99,
+      "assetId": "monastery_garden_6",
+      "type": "Interactable",
+      "x": 425.0,
+      "y": 258.0,
+      "width": 54.0,
+      "height": 44.0,
+      "tiledX": 425.0,
+      "tiledY": 302.0,
+      "pivot": {
+        "x": 27.0,
+        "y": 44.0,
+        "mode": "bottom-center",
+        "world": {
+          "x": 425.0,
+          "y": 258.0
+        }
+      },
+      "sortY": 302.0,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0.0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": false,
+      "highlightType": "none",
+      "interactionType": "investigate",
+      "hitTestType": "alpha",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": null,
+      "footprint": null,
+      "custom": {},
+      "renderIndex": 45
+    }
+  ],
+  "stats": {
+    "objects": 46,
+    "interactable": 0,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

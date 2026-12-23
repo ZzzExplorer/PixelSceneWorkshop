@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_main_gate",
+  "outDir": "exports/New_main_gate",
+  "background": "exports/New_main_gate/background.png",
+  "foreground": "exports/New_main_gate/foreground.png",
+  "objects": 1,
+  "interactable": 1,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

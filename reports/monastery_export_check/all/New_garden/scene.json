@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_garden",
+  "sceneName": "中央花园",
+  "generatedAt": "2026-12-18T16:55:15+08:00",
+  "mapFile": "tiled/maps/New_garden.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 36,
+    "tilesH": 20,
+    "pxW": 576,
+    "pxH": 320
+  },
+  "imageSize": {
+    "width": 576,
+    "height": 320
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "garden_fountain",
+      "tiledObjectId": 53,
+      "name": "中央喷泉",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 255,
+      "y": 181,
+      "width": 66,
+      "height": 12,
+      "tiledX": 255,
+      "tiledY": 181,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 255,
+          "y": 181
+        }
+      },
+      "sortY": 181,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 255,
+          "y": 181,
+          "width": 66,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "garden_fountain"
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "garden_bench",
+      "tiledObjectId": 54,
+      "name": "花园长椅",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 268,
+      "y": 234,
+      "width": 40,
+      "height": 12,
+      "tiledX": 268,
+      "tiledY": 234,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 268,
+          "y": 234
+        }
+      },
+      "sortY": 234,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "rest",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 268,
+          "y": 234,
+          "width": 40,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "rest",
+        "objectId": "garden_bench"
+      },
+      "renderIndex": 1
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 23,
+        "name": "喷泉",
+        "x": 255,
+        "y": 151,
+        "width": 66,
+        "height": 29,
+        "properties": {}
+      },
+      {
+        "id": 24,
+        "name": "长椅",
+        "x": 268,
+        "y": 219,
+        "width": 40,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 25,
+        "name": "树干",
+        "x": 44,
+        "y": 105,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 28,
+        "name": "树干",
+        "x": 516,
+        "y": 105,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 29,
+        "name": "树干",
+        "x": 43,
+        "y": 239,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 32,
+        "name": "树干",
+        "x": 516,
+        "y": 239,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 33,
+        "name": "花坛",
+        "x": 125,
+        "y": 64,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 34,
+        "name": "花坛",
+        "x": 368,
+        "y": 64,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 35,
+        "name": "花坛",
+        "x": 129,
+        "y": 152,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 36,
+        "name": "花坛",
+        "x": 400,
+        "y": 152,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 37,
+        "name": "花坛",
+        "x": 167,
+        "y": 216,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 38,
+        "name": "花坛",
+        "x": 362,
+        "y": 216,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 39,
+        "name": "教学楼",
+        "x": 90,
+        "y": 42,
+        "width": 20,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_school_center.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 40,
+        "name": "礼拜堂",
+        "x": 266,
+        "y": 42,
+        "width": 20,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_hall.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 41,
+        "name": "食堂",
+        "x": 442,
+        "y": 42,
+        "width": 20,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_cafeteria.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 42,
+        "name": "宿舍走廊",
+        "x": 90,
+        "y": 256,
+        "width": 20,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_corridor.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 43,
+        "name": "修道院正门",
+        "x": 266,
+        "y": 256,
+        "width": 20,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_main_gate.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 44,
+        "name": "大礼堂",
+        "x": 442,
+        "y": 256,
+        "width": 20,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_grand_auditorium.tmx",
+          "targetEntrance": "garden"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 45,
+        "name": "教学楼",
+        "x": 90,
+        "y": 58,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "教学楼"
+        }
+      },
+      {
+        "id": 46,
+        "name": "礼拜堂",
+        "x": 266,
+        "y": 58,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "礼拜堂"
+        }
+      },
+      {
+        "id": 47,
+        "name": "食堂",
+        "x": 442,
+        "y": 58,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "食堂"
+        }
+      },
+      {
+        "id": 48,
+        "name": "宿舍走廊",
+        "x": 90,
+        "y": 234,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍走廊"
+        }
+      },
+      {
+        "id": 49,
+        "name": "修道院正门",
+        "x": 266,
+        "y": 234,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "修道院正门"
+        }
+      },
+      {
+        "id": 50,
+        "name": "大礼堂",
+        "x": 442,
+        "y": 234,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "大礼堂"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 53,
+        "name": "中央喷泉",
+        "x": 255,
+        "y": 181,
+        "width": 66,
+        "height": 12,
+        "properties": {
+          "action": "inspect",
+          "objectId": "garden_fountain"
+        }
+      },
+      {
+        "id": 54,
+        "name": "花园长椅",
+        "x": 268,
+        "y": 234,
+        "width": 40,
+        "height": 12,
+        "properties": {
+          "action": "rest",
+          "objectId": "garden_bench"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 2,
+    "interactable": 2,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

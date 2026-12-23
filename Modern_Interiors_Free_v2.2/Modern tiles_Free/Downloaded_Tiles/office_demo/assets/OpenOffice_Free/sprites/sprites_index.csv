@@ -1,0 +1,5 @@
+category,name,width,height,frame_w,frame_h,frames,path
+floors,floor_carpet,16,16,16,16,1,sprites/floors/floor_carpet.png
+walls,wall_plain,16,16,16,16,1,sprites/walls/wall_plain.png
+furniture,computer_desk_anim,128,16,32,16,4,sprites/furniture/computer_desk_anim.png
+props,water_cooler,16,16,16,16,1,sprites/props/water_cooler.png

@@ -1,0 +1,193 @@
+[
+  [
+    "tiny_rooms",
+    "https://moon-veil.itch.io/tiny-rooms-asset-pack-16x16",
+    "indoor",
+    "Free for non-commercial use; creator announced free use and modification.",
+    [
+      "SpriteSheet.png"
+    ]
+  ],
+  [
+    "tiny_town",
+    "https://moon-veil.itch.io/tiny-town-asset-pack-16x16",
+    "outdoor",
+    "Free for non-commercial use; creator announced free use and modification.",
+    [
+      "TownSpriteSheet.png"
+    ]
+  ],
+  [
+    "interior_rcp",
+    "https://rcpstd.itch.io/interior-tileset-asset-pack-16x16",
+    "indoor",
+    "Commercial and non-commercial use; no asset redistribution.",
+    [
+      "Interiors_Tileset_v1.2.rar"
+    ]
+  ],
+  [
+    "mini_meadow",
+    "https://myobln.itch.io/game-assets",
+    "nature",
+    "CC0 1.0.",
+    [
+      "mini_meadow_upload_bundle.zip"
+    ]
+  ],
+  [
+    "town_reodesuxz",
+    "https://reodesuxz.itch.io/free-pixel-top-down-town-tileset-16x16",
+    "modern",
+    "Free personal and commercial; no standalone redistribution.",
+    [
+      "Pixel_Top-down_Town_Tileset_v1.0.zip"
+    ]
+  ],
+  [
+    "wafu_town",
+    "https://keimori-lab.itch.io/wafu-town-16x16-tileset",
+    "outdoor",
+    "CC0 1.0.",
+    [
+      "K174_tileset_cc0.zip"
+    ]
+  ],
+  [
+    "grass_dirt",
+    "https://northleafstudio.itch.io/free-16x16-grass-dirt-tiles",
+    "nature",
+    "Free personal and commercial; do not redistribute as asset pack.",
+    [
+      "Northleaf-Terrain-Tileset-FREE-grass-dirt.zip",
+      "Northleaf-Terrain-Godot4-FREE.zip"
+    ]
+  ],
+  [
+    "pico8_interior",
+    "https://luem.itch.io/pico8-interior-kit",
+    "indoor",
+    "CC0 1.0.",
+    [
+      "PICO8_Interior_Kit_v1.0.zip"
+    ]
+  ],
+  [
+    "modern_office",
+    "https://rubberstudio.itch.io/modern-office-tileset-16x16-free-sample",
+    "indoor",
+    "Free sample usable in commercial games; consult included license.",
+    [
+      "modern-office-tileset-16x16-free-sample.zip"
+    ]
+  ],
+  [
+    "modern_exteriors",
+    "https://riekahq.itch.io/modern-exteriors-lite",
+    "modern",
+    "Free personal and commercial; credit appreciated.",
+    [
+      "modern-exteriors-lite.zip"
+    ]
+  ],
+  [
+    "hall_pass_demo",
+    "https://falvey.itch.io/hall-pass-top-down-16x16-modern-school-tileset-28-pieces",
+    "indoor",
+    "Free demo for personal and non-commercial projects.",
+    [
+      "HallPass_Free_v1.0.zip"
+    ]
+  ],
+  [
+    "office_demo",
+    "https://falvey.itch.io/open-office-top-down-16x16-modern-office-interior-tileset-22-pieces",
+    "indoor",
+    "Free demo for personal and non-commercial projects.",
+    [
+      "OpenOffice_Free_v1.0.zip"
+    ]
+  ],
+  [
+    "modern_town_sample",
+    "https://chuckyassets.itch.io/modern-town-tileset-free-sample",
+    "modern",
+    "Free sample usable in free and paid games; consult included license.",
+    [
+      "ModernTown_Tileset_FreeSample_v1.0.zip"
+    ]
+  ],
+  [
+    "pulse_streets",
+    "https://edfaygo.itch.io/pulse-everyday-streets-1616",
+    "modern",
+    "CC0 as stated on creator listing.",
+    [
+      "pulse-everyday-streets-16x16.zip"
+    ]
+  ],
+  [
+    "castle_interior",
+    "https://reodesuxz.itch.io/free-pixel-castle-interior-tileset-16x16",
+    "indoor",
+    "Free personal and commercial; no standalone redistribution.",
+    [
+      "Pixel_Castle_Interior_Tileset_v1.0.zip"
+    ]
+  ],
+  [
+    "cozy_house",
+    "https://reodesuxz.itch.io/free-pixel-top-down-cozy-house-tileset-16x16",
+    "indoor",
+    "Free personal and commercial; no standalone redistribution.",
+    [
+      "Pixel_Cozy_House_Tileset_v1.0.zip"
+    ]
+  ],
+  [
+    "home_sample",
+    "https://chuckyassets.itch.io/modern-home-apartment-free-sample",
+    "indoor",
+    "Free personal and commercial; no standalone redistribution.",
+    [
+      "ModernHomeApartment_FreeSample_v1.0.zip"
+    ]
+  ],
+  [
+    "pixel_interior",
+    "https://bitglow.itch.io/pixelinterior-livingroomkitchen",
+    "indoor",
+    "Free personal and commercial; no standalone redistribution.",
+    [
+      "pixelinterior_LRK_v1.1.zip"
+    ]
+  ],
+  [
+    "puny_world",
+    "https://merchant-shade.itch.io/16x16-puny-world",
+    "nature",
+    "CC0.",
+    [
+      "PUNY_WORLD_v1.zip",
+      "punyworld-overworld-tileset.png"
+    ]
+  ],
+  [
+    "farm_seasons",
+    "https://reodesuxz.itch.io/free-pixel-farm-seasons-tileset-vol-2-16x16",
+    "nature",
+    "Free personal and commercial; no standalone redistribution.",
+    [
+      "Pixel_Farm_Seasons_Tileset_Vol2_v1.0.zip"
+    ]
+  ],
+  [
+    "space_furniture",
+    "https://hiimspaceyyy.itch.io/cozy-space-furniture",
+    "indoor",
+    "Free for commercial and non-commercial games; consult included license.",
+    [
+      "cozy-space-furniture.zip"
+    ]
+  ]
+]

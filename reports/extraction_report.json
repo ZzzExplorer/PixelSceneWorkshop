@@ -264,21 +264,19 @@
       "name": "柴火炉灶"
     }
   ],
-  "removedStale": [
-    "it_730_117"
-  ],
+  "removedStale": [],
   "stats": {
-    "total": 277,
+    "total": 318,
     "byCategory": {
       "Animation": 3,
-      "Decoration": 13,
-      "Door & Window": 4,
+      "Decoration": 29,
+      "Door & Window": 5,
       "Floor": 9,
-      "Furniture": 73,
-      "Item": 167,
+      "Furniture": 93,
+      "Item": 171,
       "Wall": 8
     },
     "needsReview": 221,
-    "curated": 56
+    "curated": 97
   }
 }

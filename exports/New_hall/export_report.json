@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_hall",
+  "outDir": "exports/New_hall",
+  "background": "exports/New_hall/background.png",
+  "foreground": "exports/New_hall/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

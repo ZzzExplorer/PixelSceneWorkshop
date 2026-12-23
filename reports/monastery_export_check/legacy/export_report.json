@@ -1,0 +1,12 @@
+{
+  "sceneId": "example_house",
+  "outDir": "reports/monastery_export_check/legacy",
+  "background": "reports/monastery_export_check/legacy/background.png",
+  "foreground": "reports/monastery_export_check/legacy/foreground.png",
+  "objects": 29,
+  "interactable": 23,
+  "bakedForeground": 1,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

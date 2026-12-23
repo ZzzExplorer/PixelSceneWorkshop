@@ -1,0 +1,244 @@
+{
+  "sceneId": "New_garden",
+  "outDir": "reports/monastery_export_check/garden",
+  "background": "reports/monastery_export_check/garden/background.png",
+  "foreground": "reports/monastery_export_check/garden/foreground.png",
+  "objects": 46,
+  "interactable": 0,
+  "bakedForeground": 0,
+  "validateOk": false,
+  "errors": [
+    {
+      "level": "error",
+      "objectId": "obj_51",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_52",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_1",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_2",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_3",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_17",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_18",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_9",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_12",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_19",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_20",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_7",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_8",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_21",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_22",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_13",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_16",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_4",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_5",
+      "issue": "object has neither an image nor a hit area"
+    },
+    {
+      "level": "error",
+      "objectId": "obj_6",
+      "issue": "object has neither an image nor a hit area"
+    }
+  ],
+  "warnings": [
+    {
+      "level": "warning",
+      "objectId": "obj_39",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_40",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_41",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_45",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_46",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_47",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_33",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_34",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_25",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_28",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_23",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_35",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_36",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "garden_fountain",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_37",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_38",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_24",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_48",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_49",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_50",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "garden_bench",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_29",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_32",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_42",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_43",
+      "issue": "no assetId"
+    },
+    {
+      "level": "warning",
+      "objectId": "obj_44",
+      "issue": "no assetId"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="39" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="10" nextobjectid="56">
+ <properties>
+  <property name="sceneId" value="New_rear_garden"/>
+  <property name="sceneName" value="后花园"/>
+ </properties>
+ <tileset firstgid="1" source="../tilesets/monastery_garden.tsx"/>
+ <tileset firstgid="12" source="../tilesets/monastery_corridor.tsx"/>
+ <layer id="1" name="Ground" width="39" height="20">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,2147483650,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,2147483650,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="Road" width="39" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2,2,2,2,2,2,2,2,2,2,2,2,2,2147483650,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,
+2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,
+2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,
+2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,2,2,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,0,0,0,
+0,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,0,0,0,
+0,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,0,0,0,
+0,0,0,0,0,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup draworder="index" id="3" name="Architecture"/>
+ <objectgroup draworder="index" id="4" name="Vegetation">
+  <object id="11" name="乔木" gid="3" x="16" y="173" width="64" height="69"/>
+  <object id="12" name="乔木" gid="3" x="88" y="194" width="64" height="69"/>
+  <object id="13" name="乔木" gid="3" x="472" y="194" width="64" height="69"/>
+  <object id="14" name="乔木" gid="3" x="544" y="173" width="64" height="69"/>
+  <object id="15" name="乔木" gid="3" x="64" y="303" width="64" height="69"/>
+  <object id="16" name="乔木" gid="3" x="496" y="303" width="64" height="69"/>
+  <object id="17" name="花坛" gid="5" x="156" y="178" width="52" height="30"/>
+  <object id="18" name="花坛" gid="5" x="416" y="178" width="52" height="30"/>
+  <object id="19" name="花坛" gid="5" x="143" y="274" width="52" height="30"/>
+  <object id="20" name="花坛" gid="5" x="428" y="274" width="52" height="30"/>
+ </objectgroup>
+ <objectgroup draworder="index" id="5" name="Decoration">
+  <object id="21" name="喷泉" gid="4" x="272" y="214" width="80" height="56"/>
+  <object id="22" name="花园长椅" gid="9" x="199" y="284" width="44" height="23"/>
+  <object id="23" name="花园长椅" gid="9" x="380" y="284" width="44" height="23"/>
+ </objectgroup>
+ <objectgroup id="6" name="Entrance" visible="0">
+  <object id="24" name="宿舍1" x="25" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory.tmx"/>
+   </properties>
+  </object>
+  <object id="25" name="宿舍2" x="85" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_02.tmx"/>
+   </properties>
+  </object>
+  <object id="26" name="宿舍3" x="145" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_03.tmx"/>
+   </properties>
+  </object>
+  <object id="27" name="宿舍4" x="205" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_04.tmx"/>
+   </properties>
+  </object>
+  <object id="28" name="宿舍5" x="265" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_05.tmx"/>
+   </properties>
+  </object>
+  <object id="29" name="宿舍6" x="325" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_06.tmx"/>
+   </properties>
+  </object>
+  <object id="30" name="宿舍7" x="385" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_07.tmx"/>
+   </properties>
+  </object>
+  <object id="31" name="宿舍8" x="445" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_08.tmx"/>
+   </properties>
+  </object>
+  <object id="32" name="宿舍9" x="505" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_09.tmx"/>
+   </properties>
+  </object>
+  <object id="33" name="宿舍10" x="565" y="62" width="22" height="12">
+   <properties>
+    <property name="targetEntrance" value="garden"/>
+    <property name="targetMap" value="New_dormitory_10.tmx"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="7" name="SpawnPoint" visible="0">
+  <object id="34" name="来自宿舍1" x="28" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍1"/>
+   </properties>
+  </object>
+  <object id="35" name="来自宿舍2" x="88" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍2"/>
+   </properties>
+  </object>
+  <object id="36" name="来自宿舍3" x="148" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍3"/>
+   </properties>
+  </object>
+  <object id="37" name="来自宿舍4" x="208" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍4"/>
+   </properties>
+  </object>
+  <object id="38" name="来自宿舍5" x="268" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍5"/>
+   </properties>
+  </object>
+  <object id="39" name="来自宿舍6" x="328" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍6"/>
+   </properties>
+  </object>
+  <object id="40" name="来自宿舍7" x="388" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍7"/>
+   </properties>
+  </object>
+  <object id="41" name="来自宿舍8" x="448" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍8"/>
+   </properties>
+  </object>
+  <object id="42" name="来自宿舍9" x="508" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍9"/>
+   </properties>
+  </object>
+  <object id="43" name="来自宿舍10" x="568" y="85" width="16" height="16">
+   <properties>
+    <property name="entranceId" value="宿舍10"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="8" name="Collision" visible="0">
+  <object id="44" name="喷泉" x="280" y="184" width="64" height="25"/>
+  <object id="45" name="树干" x="42" y="159" width="14" height="12"/>
+  <object id="46" name="树干" x="114" y="180" width="14" height="12"/>
+  <object id="47" name="树干" x="498" y="180" width="14" height="12"/>
+  <object id="48" name="树干" x="570" y="159" width="14" height="12"/>
+  <object id="49" name="树干" x="90" y="289" width="14" height="12"/>
+  <object id="50" name="树干" x="522" y="289" width="14" height="12"/>
+  <object id="51" name="花坛" x="159" y="156" width="46" height="18"/>
+  <object id="52" name="花坛" x="419" y="156" width="46" height="18"/>
+  <object id="53" name="花坛" x="146" y="252" width="46" height="18"/>
+  <object id="54" name="花坛" x="431" y="252" width="46" height="18"/>
+ </objectgroup>
+ <objectgroup id="9" name="Interaction" visible="0">
+  <object id="55" name="喷泉" x="280" y="210" width="64" height="10">
+   <properties>
+    <property name="action" value="inspect"/>
+    <property name="objectId" value="rear_fountain"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

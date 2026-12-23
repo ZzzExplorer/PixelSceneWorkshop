@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_school_center",
+  "sceneName": "教学楼入口大厅",
+  "generatedAt": "2026-12-18T16:55:18+08:00",
+  "mapFile": "tiled/maps/New_school_center.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 30,
+    "tilesH": 17,
+    "pxW": 480,
+    "pxH": 272
+  },
+  "imageSize": {
+    "width": 480,
+    "height": 272
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "school_notice",
+      "tiledObjectId": 24,
+      "name": "公告栏",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 326,
+      "y": 88,
+      "width": 37,
+      "height": 10,
+      "tiledX": 326,
+      "tiledY": 88,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 326,
+          "y": 88
+        }
+      },
+      "sortY": 88,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 326,
+          "y": 88,
+          "width": 37,
+          "height": 10
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "school_notice"
+      },
+      "renderIndex": 0
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 16,
+        "name": "左柱",
+        "x": 78,
+        "y": 113,
+        "width": 22,
+        "height": 17,
+        "properties": {}
+      },
+      {
+        "id": 17,
+        "name": "右柱",
+        "x": 381,
+        "y": 113,
+        "width": 22,
+        "height": 17,
+        "properties": {}
+      },
+      {
+        "id": 18,
+        "name": "左长椅",
+        "x": 33,
+        "y": 189,
+        "width": 32,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 19,
+        "name": "右长椅",
+        "x": 407,
+        "y": 189,
+        "width": 32,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 25,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 48,
+        "properties": {}
+      },
+      {
+        "id": 26,
+        "name": "边界-左墙",
+        "x": 0,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 27,
+        "name": "边界-右墙",
+        "x": 468,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 28,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 29,
+        "name": "边界-下墙右",
+        "x": 288,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 30,
+        "name": "盆栽足部",
+        "x": 34,
+        "y": 113,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      },
+      {
+        "id": 31,
+        "name": "盆栽足部",
+        "x": 436,
+        "y": 113,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 20,
+        "name": "教学楼走廊",
+        "x": 228,
+        "y": 76,
+        "width": 24,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_school_building.tmx",
+          "targetEntrance": "lobby"
+        }
+      },
+      {
+        "id": 21,
+        "name": "中央花园",
+        "x": 204,
+        "y": 256,
+        "width": 72,
+        "height": 14,
+        "properties": {
+          "targetMap": "New_garden.tmx",
+          "targetEntrance": "教学楼"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 22,
+        "name": "来自教学楼走廊",
+        "x": 232,
+        "y": 92,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "corridor"
+        }
+      },
+      {
+        "id": 23,
+        "name": "来自中央花园",
+        "x": 232,
+        "y": 235,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "garden"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 24,
+        "name": "公告栏",
+        "x": 326,
+        "y": 88,
+        "width": 37,
+        "height": 10,
+        "properties": {
+          "action": "inspect",
+          "objectId": "school_notice"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 1,
+    "interactable": 1,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

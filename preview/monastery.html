@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>远山修道院 · 地图漫游</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,"Microsoft YaHei",sans-serif}body{margin:0;background:#1d2826;color:#efeadd}header{padding:14px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}h1{font-size:19px;margin:0}select{font:inherit;background:#30433d;color:inherit;border:1px solid #728b7a;padding:5px}main{display:grid;place-items:center}canvas{image-rendering:pixelated;max-width:96vw;max-height:77vh;width:auto;height:auto;border:2px solid #85917d;background:#26332d}#info{min-height:1.5em;padding:9px 20px;text-align:center;color:#e8d5aa}footer{text-align:center;font-size:13px;color:#afc0b3;padding:0 12px 12px}
+</style></head><body>
+<header><h1>远山修道院 · 地图漫游</h1><label>场景 <select id="scenes"></select></label><span id="where"></span></header>
+<main><canvas id="view" width="576" height="320"></canvas></main>
+<div id="info" role="status">方向键或 WASD 移动，靠近入口自动切换，E 查看交互点。</div>
+<footer>这是地图连通性预览；场景请在 Tiled 中编辑，更新后运行地图渲染脚本。</footer>
+<script src="monastery.js"></script></body></html>

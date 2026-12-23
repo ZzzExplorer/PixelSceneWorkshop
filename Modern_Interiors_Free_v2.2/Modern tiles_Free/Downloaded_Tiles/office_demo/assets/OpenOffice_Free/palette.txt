@@ -1,0 +1,29 @@
+Falvey Pixel Series palette (partly based on Sweetie 16 by GrafxKid) (28 colours).
+ 0  #1a1c2c  outline
+ 1  #333c57  slate_dk
+ 2  #566c86  slate
+ 3  #94b0c2  slate_lt
+ 4  #f4f4f4  white
+ 5  #5d275d  plum
+ 6  #b13e53  red
+ 7  #ef7d57  orange
+ 8  #ffcd75  gold
+ 9  #ffa0a0  pink_lt
+10  #257179  green_dk
+11  #38b764  green
+12  #a7f070  green_lt
+13  #29366f  blue_dk
+14  #3b5dc9  blue
+15  #41a6f6  blue_md
+16  #73eff7  cyan
+17  #5d278c  purple_dk
+18  #965adc  purple
+19  #d6a0ff  purple_lt
+20  #4a2c1e  brown_dk
+21  #6b3e26  brown
+22  #a65a3c  tan_dk
+23  #d9a066  tan
+24  #c2b28f  bone_dk
+25  #e8dcc0  bone
+26  #e07fa0  pink
+27  #fff3b0  gold_lt

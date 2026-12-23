@@ -126,6 +126,1446 @@
         },
         {
             "path": "tilesets/interiors_objects.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_215c59b508.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Characters_free_dff3e93853.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Characters_free_RPGMAKERMV_55c1ab6133.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_06d0c55cc1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_native_characters_41f66538ae.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_native_floor_1872fc975f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_native_props_5db4cd34f3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_native_walls_f4d93a2122.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_x4_characters_9be0d53c0c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_x4_floor_c8f9c93d98.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_x4_props_289d9275e3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_PNG_x4_walls_e77a1b30fb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_a006fe4c5b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_characters_7cb9e70914.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_doors_6d0d7dfb0d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_floors_fec06508ca.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_furniture_2814826bce.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_items_35a1846690.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_outdoor_fef156e737.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_roof_eb7a46cbd5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_wall_decor_e5d22926ec.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_native_walls_a8de6e43d6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_characters_8352aae499.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_doors_4d1712a685.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_floors_0e475a6f50.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_furniture_10cd7a293c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_items_f31f86e3e6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_outdoor_d341784348.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_roof_96f5453c0d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_wall_decor_5985d59978.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_PNG_x4_walls_7511b0cbfc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_b1bf6a37e2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_autumn_30e70bb5ec.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_crops_8c616aa4d6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_farm_281d98c816.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_soil_8653e2f544.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_spring_907a15d997.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_summer_b383381f95.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_native_winter_a10b8ee59e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_autumn_c3ad1fb1f0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_crops_d0deda5f8a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_farm_423ed4c0ce.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_soil_154b926dca.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_spring_4361787551.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_summer_ac98232fcb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_PNG_x4_winter_979cafc12b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_grass_dirt_assets_Northleaf-Terrain-Godot4-FR_25e19d137e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_grass_dirt_assets_Northleaf-Terrain-Tileset-F_853e820ccc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_grass_dirt_assets_Northleaf-Terrain-Tileset-F_faab5730fd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_hall_pass_demo_assets_HallPass_Free_b35859432c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_hall_pass_demo_assets_HallPass_Free_sprites_f_69f6c7a305.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_hall_pass_demo_assets_HallPass_Free_sprites_f_f870631c15.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_hall_pass_demo_assets_HallPass_Free_sprites_l_0bf6f6a06a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_hall_pass_demo_assets_HallPass_Free_sprites_p_8a5ca518af.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_hall_pass_demo_assets_HallPass_Free_sprites_w_e150bc291b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_0012eb5e6f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_077494dc69.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_07a6e3e439.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_0eeb7ed14f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_101159ae7c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_1b5e2a4710.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_21d727b952.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_262e96e4cc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_2d6ebec4d3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_3ad3f22a2c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_3ec35a3d27.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_43d8cb0a83.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_45f958b3dd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_48aa37b4e3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_48bae82606.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_4e3eaa6790.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_5619316ceb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_5afda3cfca.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_62af51ae8e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_6babdeebb5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_6bf0564d10.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_6d149bcaf2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_732aa610b4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_7b8db0e24a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_7f5d97b2b3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_7f64ee50a3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_90e6e65ae5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_9499b2e496.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_985a2b3778.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_9f375276e0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_a4286932a0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_a6552de0ba.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_a8d89b07bb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_b33eb2eac6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_b4723d20fc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_b6a44b6558.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_b6ffbbff65.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_b9b142ce6b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_bdac9f2264.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_c2333d3ddf.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_cda381e9c8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_d38a9e90fe.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_d72e761128.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_db17d833a5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_ddf7812f57.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_deefa3d518.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_dfead85f17.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_e40df7d853.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_e619ff3c0d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_e901bca8e5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_f03d0c66e9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_f428e532f1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_fb58c8a77f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_home_sample_assets_ModernHomeApartment_FreeSa_feea914887.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_f0d22aee2c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_native_chara_bfb5254e3c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_native_floor_22db34d63d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_native_props_2582586ca4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_native_walls_b819b16fe4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_x4_character_7f80cab0bb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_x4_floor_ed857e9fb7.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_x4_props_5db17bbd85.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_PNG_x4_walls_0f70646924.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_9962893c7b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_characters_4f5c03555f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_doors_6dfbf1017d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_floors_5baada1192.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_furniture_be87d47d58.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_items_a41887b968.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_outdoor_681a042604.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_roof_f1a9b1b550.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_wall_decor_2cf07664c3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_native_walls_8796f2c726.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_characters_8ba4e11b22.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_doors_245571ab78.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_floors_db03578a1a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_furniture_cecd46c6ee.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_items_70a33be60f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_outdoor_e6823c16a6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_roof_59bc56651e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_wall_decor_b5baf60bb6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_PNG_x4_walls_3c48c777ac.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_hall_pass_demo_files_HallPass_Free_9ef4b884f1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_hall_pass_demo_files_HallPass_Free_spr_0a07d0bb55.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_hall_pass_demo_files_HallPass_Free_spr_90fe98f641.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_hall_pass_demo_files_HallPass_Free_spr_dbc5c30026.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_hall_pass_demo_files_HallPass_Free_spr_dbcb2aa1ce.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_hall_pass_demo_files_HallPass_Free_spr_edc0254dfa.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__045ffb43d5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__073c322aa0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__131f7207ac.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__13fc4732e4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__14850ca2d2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__19358086a8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__209e0efa72.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__265230adce.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__2ce77c588a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__30606f4156.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__34ac7b12df.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__351434d8a8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__3a1e788748.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__3e304b8742.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__3e450ef8b8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__40cee535cd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__4714d1ac02.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__47936c42e5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__49956b2440.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__4e72fae62c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__51456d977c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__582faef847.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__5d532132a5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__5fe6d31e7e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__69cfa6e10c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__6a72fe30e6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__6c17c01e02.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__7164f3badd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__83b3c105e6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__8cb2ef08fd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__933c071f10.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__93d21a1961.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__a1f62df548.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__a296d52241.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__a6c3e70cae.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__a75e91efce.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__ac50006669.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__b0f78e6bcc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__b8490c0b6b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__cc0daa7aff.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__d1bc1030b4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__d49b0b2ecb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__d8d5de64f6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__db61a31465.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__dfb812ff35.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__e2dd38a6fe.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__e3c9a0c3f9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__edf7a074e0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__f54879e1fb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__f5c4ef24a1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__f82193979a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__f875142ff2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__f8f7a9ca28.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_home_sample_files_ModernHomeApartment__faeda57b66.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_139b6258c0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_1_53116bea39.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_1_cf3c289d5d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_3_36d36759ab.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_3_76cc95f0c0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_4_4cf73deae5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_interior_rcp_files_Interiors_Tileset_4_7856865560.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_modern_office_files_3e20b58285.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_modern_office_files_objects_dcffcfa2b7.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_modern_office_files_tiles_9dea1875b9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_office_demo_files_OpenOffice_Free_9158b9e178.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_office_demo_files_OpenOffice_Free_spri_3315d757c8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_office_demo_files_OpenOffice_Free_spri_8d0b38da4e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_office_demo_files_OpenOffice_Free_spri_b4d5be8aad.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_office_demo_files_OpenOffice_Free_spri_daa859bd8f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_pico8_interior_files_PICO8_Interior_Ki_93b9894085.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_pico8_interior_files_PICO8_Interior_Ki_f306f102fb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_pixel_interior_files_9154d78e3d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_space_furniture_files_cozy-space-furni_0c3af3087b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_space_furniture_files_cozy-space-furni_772e5b92cb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_space_furniture_files_cozy-space-furni_89f4026c70.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_space_furniture_files_cozy-space-furni_90b906601a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_space_furniture_files_cozy-space-furni_b6e8750fef.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_space_furniture_files_cozy-space-furni_e41e3efbe3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_indoor_tiny_rooms_e6aa8653f6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_16x16_8d47c2cfdf.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_16x16_S_ebece1376e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_32x32_3454816808.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_32x32_S_9f5d616b3e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_48x48_a4e043159f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_48x48_S_fe75dd826b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_interior_rcp_assets_Interiors_Tileset_a06fab9df8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_mini_meadow_assets_mini_meadow_preview_d357503095.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_mini_meadow_assets_mini_meadow_sheets_860cc1c821.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_mini_meadow_assets_mini_meadow_tiles_e6b4de65df.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_exteriors_assets_modern-exteriors-lite_2df333430b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_exteriors_assets_modern-exteriors-lite_8ab7a341e2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_exteriors_files_modern-exterior_3fd96401fa.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_exteriors_files_modern-exterior_830cfbec6f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_00f9fcc8d3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_0e9d216863.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_1c9a136742.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_1f3c2d75b9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_1ff6193695.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_26fe366738.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_2e92943c35.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_3281c80865.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_370b204141.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_3745b9972c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_3f0074084d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_41107834f5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_426c037895.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_45a88981d6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_542be31f90.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_5fa3aa2a66.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_6b7ca98c49.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_70cf2500b3.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_72d66efc54.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_77ac972df9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_7ce9069b60.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_7d16d948fb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_8c17169761.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_8f240493ed.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_8f4fe80a78.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_91beec7340.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_91c3ec8013.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_9c92d94d4d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_9ea0b7f6ea.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_a8f17d8aae.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_abe8730a8d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_b5d4a8a77a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_bc54d5a227.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_c1b565c6a9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_c2574c217c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_c46cdab40b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_c81d68f979.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_cb5a176a94.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_cc704c41cc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_cf17838bd9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_cf8398045d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_d4dd4acf7b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_db2a1cc69e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_e0421ef90d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_ee73b4b799.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_ef2a011b1d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_f3e5e394a9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_modern_town_sample_files_ModernTown_Ti_f7cf19b92d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_office_assets_b43a907e01.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_office_assets_objects_4f4e80835b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_office_assets_tiles_e607f9fac4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_7d453bbfc0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_autotile_58285f1593.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_autotile_grass_da7031dcb0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_autotile_road_229256421a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_autotile_sidewalk_c7101e8e0a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_npc_ffb2523300.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_props_db60c7690f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_sheets_bd3a8e298c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_terrain_day_9666d4d56d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_pulse_streets_files_terrain_night_0965b629a6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_68a1c5a18b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_native_ground_aaf7a84685.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_native_props_7cbc2e62f4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_native_road_8106896197.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_native_roof_4528cc2fdf.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_native_wall_34ce839866.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_native_water_d14a6e829c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_x4_ground_6538c96ec9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_x4_props_e1e4795b3a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_x4_road_47264563dd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_x4_roof_cc770745cd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_x4_wall_781d9877f0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_PNG_x4_water_6d9d452eab.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__0059e1e8e8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__017248ffe2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__0a35acf729.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__0e3e630545.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__1111dbe77e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__135c91d7e5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__15978dde70.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__18c513a92c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__1f0444061e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__239ca19c4f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__2cc6b77b5f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__3023889584.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__33c06e9019.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__3e14efcc97.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__450b5b054b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__46c4eb5a0f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__4c2f506d6d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__4d073e4454.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__51abdfa44c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__5f85023a71.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__62591e8393.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__84159cc511.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__87e114176c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__92bf04662f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__a3dcfc9b0d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__a56f861654.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__a76d38b3dc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__b2fbf3410a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__b34499ff0d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__b62d18d481.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__b745d00533.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__b7fa9725db.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__c5e23778d5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__c608b50024.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__c77e6470f5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d0b6440bdb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d8017a36bb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d82769728b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d8d2ada32d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d98ba38057.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d9b635e22e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__d9ca578560.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__db03a8b5cd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__e09a1c371e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__e474714d3a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__e5c8e6892a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__e650f1b55a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_modern_town_sample_assets_ModernTown_Tileset__ef522dc5f1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_07a90b0450.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_autumn_37f028783f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_crops_c7f9696914.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_farm_6f3c66de94.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_soil_549c1aff1a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_spring_3ebed8d33f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_summer_9aa1fd8c74.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_native_winter_df5062601b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_autumn_76ac20d216.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_crops_e3113251d1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_farm_6a86ccb6f7.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_soil_c661fc1ba6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_spring_ab8f420ff2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_summer_f962c7c222.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_PNG_x4_winter_47022784f4.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_grass_dirt_files_Northleaf-Terrain-God_ca697c8b4d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_grass_dirt_files_Northleaf-Terrain-Til_3129bf8084.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_grass_dirt_files_Northleaf-Terrain-Til_39bedc1126.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_mini_meadow_files_mini_meadow_preview_5e80f8e1f8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_mini_meadow_files_mini_meadow_sheets_f307e9cfc1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_mini_meadow_files_mini_meadow_tiles_17fe8dd067.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_puny_world_d215561ef6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_nature_puny_world_files_PUNY_WORLD_v1_PUNY_WO_cd561fadfb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_office_demo_assets_OpenOffice_Free_c1ff226fc0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_office_demo_assets_OpenOffice_Free_sprites_fl_a8862a1639.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_office_demo_assets_OpenOffice_Free_sprites_fu_6d5c06dc59.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_office_demo_assets_OpenOffice_Free_sprites_pr_6a67c31f34.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_office_demo_assets_OpenOffice_Free_sprites_wa_0ee8d4d9de.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_outdoor_tiny_town_91e4a99b08.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_outdoor_wafu_town_files_wafu_town_16_c52db95d26.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pico8_interior_assets_PICO8_Interior_Kit_v1_0_0e41b949b2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pico8_interior_assets_PICO8_Interior_Kit_v1_0_f08a0a05eb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pixel_interior_assets_ac657a13ae.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_585845c6b7.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_autotile_d86fde9a4a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_autotile_grass_973fb586d6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_autotile_road_28200f6a38.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_autotile_sidewalk_32c1b4ce20.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_npc_e88f229185.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_props_5ec963bbac.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_sheets_841bfcf871.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_terrain_day_d0a37cb2fb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_pulse_streets_assets_terrain_night_836b882bd1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_puny_world_assets_PUNY_WORLD_v1_PUNY_WORLD_v1_989159bf5d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_puny_world_c90c2d5216.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_space_furniture_assets_cozy-space-furniture_f_0b1cdcc056.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_space_furniture_assets_cozy-space-furniture_f_c0a14e30f5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_space_furniture_assets_cozy-space-furniture_f_e150b9c7bf.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_space_furniture_assets_cozy-space-furniture_s_00c7b0a5d1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_space_furniture_assets_cozy-space-furniture_s_699e3a0b58.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_space_furniture_assets_cozy-space-furniture_s_c3b92b460d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_tiny_rooms_8ea646d3f6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_tiny_town_5c478fae34.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_1c492c1ba2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_native_ground_4af41b442f.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_native_props_ebbf6adf80.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_native_road_3da621b97c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_native_roof_42a23960d8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_native_wall_43dcd5e360.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_native_water_40a4f4e178.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_x4_ground_4d8c663804.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_x4_props_e984ad8eee.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_x4_road_f866b0f16d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_x4_roof_411a48bb6e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_x4_wall_061f77a01e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_PNG_x4_water_2990410581.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Downloaded_Tiles_wafu_town_assets_wafu_town_16_20a83844c6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Interiors_free_16x16_7f441d7475.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Interiors_free_32x32_ce5a46ca28.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Interiors_free_48x48_480649a2cc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Old_4a5296343a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/Modern_tiles_Free_Old_mv_2bf584ec9d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_spritesheet_png_8e70e8cade.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_spritesheet_x4_png_b053f4b67e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_castle_interior_assets_tileset_png_50b29b9c70.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_spritesheet_png_ed5f3dd826.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_cozy_house_assets_spritesheet_x4_png_2cddb6073b.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_spritesheet_png_98646a27a1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_spritesheet_x4_png_8fb375b8b6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_farm_seasons_assets_tileset_png_cb4d3f1be1.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_spritesheet_png_e0c48eed2c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_spritesheet_x4_p_2c0af5b1cd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_indoor_castle_interior_files_tileset_png_5a069d935d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_spritesheet_png_95abe28eb0.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_indoor_cozy_house_files_spritesheet_x4_png_40b8586fe6.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_spritesheet_png_5402227ab9.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_spritesheet_x4_pn_8fd3b277fd.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_modern_town_reodesuxz_files_tileset_png_4adfadbf41.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_spritesheet_png_d0588d268a.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_spritesheet_x4_png_581297e443.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_nature_farm_seasons_files_tileset_png_471d2a28cb.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_nature_puny_world_files_PUNY_WORLD_v1_PUNY_WO_a1432aacf8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_nature_puny_world_punyworld-overworld-tileset_d321da1efa.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_outdoor_tiny_town_TownSpriteSheet_png_4ce56a82bc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_outdoor_wafu_town_files_wafu_town_16_tileset__12cf883462.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_outdoor_wafu_town_files_wafu_town_16_tileset__3db63c8380.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_puny_world_assets_PUNY_WORLD_v1_PUNY_WORLD_v1_c4905ab966.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_puny_world_punyworld-overworld-tileset_png_6b0a105d91.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_tiny_town_TownSpriteSheet_png_b19896f736.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_spritesheet_png_575a4d7b64.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_spritesheet_x4_png_5a90db9f75.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_town_reodesuxz_assets_tileset_png_76b6d675d5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_wafu_town_assets_wafu_town_16_tileset_png_9a43363e69.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Downloaded_Tiles_wafu_town_assets_wafu_town_16_tileset_x4_png_a27b4561cc.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Interiors_free_16x16_Room_Builder_free_16x16_png_d4ee316eb2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Interiors_free_32x32_Room_Builder_free_32x32_png_f2812dfc2c.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Interiors_free_48x48_Room_Builder_free_48x48_png_60b7e6ad01.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_16x16_16_png_6f9973063e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_16x16_1_png_b9b51e1ff5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_16x16_2_png_0fb12ee88d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_16x16_3_png_7f345be5c2.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_16x16_9_png_fbeed63523.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_32x32_16_png_5578469b53.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_32x32_1_png_764b26974e.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_32x32_2_png_a02d9c477d.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_32x32_3_png_6b54d71bb7.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_32x32_9_png_2aa051dc13.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_48x48_16_png_95a22750b8.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_48x48_1_png_8ef121cbe5.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_48x48_2_png_3e0285d531.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_48x48_3_png_96f1065244.tsx"
+        },
+        {
+            "path": "tilesets/all_source_tiles/sheet_Modern_tiles_Free_Old_Tileset_48x48_9_png_702f3135cb.tsx"
         }
     ]
 }

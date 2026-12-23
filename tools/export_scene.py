@@ -14,11 +14,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from psp import exportcore, paths  # noqa: E402
+from psp import exportcore, monastery_export, paths  # noqa: E402
 
 
 def export_one(map_path: Path, out_dir: Path) -> dict:
-    scene = exportcore.build_scene(map_path, out_dir)
+    scene = (monastery_export.build_scene(map_path, out_dir)
+             if monastery_export.is_monastery_map(map_path)
+             else exportcore.build_scene(map_path, out_dir))
     check = exportcore.validate_scene(scene, out_dir)
     report = {
         "sceneId": scene["sceneId"],

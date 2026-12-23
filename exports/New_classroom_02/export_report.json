@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_classroom_02",
+  "outDir": "exports/New_classroom_02",
+  "background": "exports/New_classroom_02/background.png",
+  "foreground": "exports/New_classroom_02/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

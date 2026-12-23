@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_office",
+  "sceneName": "办公室",
+  "generatedAt": "2026-12-18T16:55:17+08:00",
+  "mapFile": "tiled/maps/New_office.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 30,
+    "tilesH": 17,
+    "pxW": 480,
+    "pxH": 272
+  },
+  "imageSize": {
+    "width": 480,
+    "height": 272
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "office_desk",
+      "tiledObjectId": 25,
+      "name": "办公桌",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 204,
+      "y": 117,
+      "width": 70,
+      "height": 10,
+      "tiledX": 204,
+      "tiledY": 117,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 204,
+          "y": 117
+        }
+      },
+      "sortY": 117,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 204,
+          "y": 117,
+          "width": 70,
+          "height": 10
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "office_desk"
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "office_books",
+      "tiledObjectId": 26,
+      "name": "书架",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 28,
+      "y": 94,
+      "width": 55,
+      "height": 10,
+      "tiledX": 28,
+      "tiledY": 94,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 28,
+          "y": 94
+        }
+      },
+      "sortY": 94,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 28,
+          "y": 94,
+          "width": 55,
+          "height": 10
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "office_books"
+      },
+      "renderIndex": 1
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 18,
+        "name": "办公桌",
+        "x": 198,
+        "y": 105,
+        "width": 82,
+        "height": 17,
+        "properties": {}
+      },
+      {
+        "id": 19,
+        "name": "左书架",
+        "x": 25,
+        "y": 78,
+        "width": 64,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 20,
+        "name": "右书架",
+        "x": 390,
+        "y": 78,
+        "width": 64,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 21,
+        "name": "文件柜",
+        "x": 350,
+        "y": 119,
+        "width": 64,
+        "height": 20,
+        "properties": {}
+      },
+      {
+        "id": 22,
+        "name": "阅读桌",
+        "x": 75,
+        "y": 160,
+        "width": 32,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 28,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 48,
+        "properties": {}
+      },
+      {
+        "id": 29,
+        "name": "边界-左墙",
+        "x": 0,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 30,
+        "name": "边界-右墙",
+        "x": 468,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 31,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 32,
+        "name": "边界-下墙右",
+        "x": 288,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 33,
+        "name": "盆栽足部",
+        "x": 30,
+        "y": 232,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      },
+      {
+        "id": 34,
+        "name": "长凳足部",
+        "x": 342,
+        "y": 209,
+        "width": 32,
+        "height": 13,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 23,
+        "name": "返回教学楼走廊",
+        "x": 204,
+        "y": 257,
+        "width": 72,
+        "height": 14,
+        "properties": {
+          "targetMap": "New_school_building.tmx",
+          "targetEntrance": "office"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 24,
+        "name": "来自教学楼走廊",
+        "x": 224,
+        "y": 238,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "corridor"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 25,
+        "name": "办公桌",
+        "x": 204,
+        "y": 117,
+        "width": 70,
+        "height": 10,
+        "properties": {
+          "action": "inspect",
+          "objectId": "office_desk"
+        }
+      },
+      {
+        "id": 26,
+        "name": "书架",
+        "x": 28,
+        "y": 94,
+        "width": 55,
+        "height": 10,
+        "properties": {
+          "action": "inspect",
+          "objectId": "office_books"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 2,
+    "interactable": 2,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

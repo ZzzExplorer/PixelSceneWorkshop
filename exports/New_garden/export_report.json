@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_garden",
+  "outDir": "exports/New_garden",
+  "background": "exports/New_garden/background.png",
+  "foreground": "exports/New_garden/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

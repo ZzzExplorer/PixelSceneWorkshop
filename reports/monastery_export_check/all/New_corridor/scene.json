@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_corridor",
+  "sceneName": "宿舍区走廊",
+  "generatedAt": "2026-12-18T16:55:10+08:00",
+  "mapFile": "tiled/maps/New_corridor.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 39,
+    "tilesH": 20,
+    "pxW": 624,
+    "pxH": 320
+  },
+  "imageSize": {
+    "width": 624,
+    "height": 320
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 16,
+        "name": "墙左",
+        "x": 0,
+        "y": 48,
+        "width": 14,
+        "height": 256,
+        "properties": {}
+      },
+      {
+        "id": 17,
+        "name": "墙右",
+        "x": 610,
+        "y": 48,
+        "width": 14,
+        "height": 256,
+        "properties": {}
+      },
+      {
+        "id": 18,
+        "name": "长椅",
+        "x": 28,
+        "y": 243,
+        "width": 32,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 19,
+        "name": "长椅",
+        "x": 556,
+        "y": 243,
+        "width": 32,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 52,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 624,
+        "height": 32,
+        "properties": {}
+      },
+      {
+        "id": 53,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 304,
+        "width": 264,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 54,
+        "name": "边界-下墙右",
+        "x": 360,
+        "y": 304,
+        "width": 264,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 55,
+        "name": "盆栽足部",
+        "x": 30,
+        "y": 290,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      },
+      {
+        "id": 56,
+        "name": "盆栽足部",
+        "x": 582,
+        "y": 290,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 20,
+        "name": "宿舍1",
+        "x": 25,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 21,
+        "name": "宿舍2",
+        "x": 85,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_02.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 22,
+        "name": "宿舍3",
+        "x": 145,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_03.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 23,
+        "name": "宿舍4",
+        "x": 205,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_04.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 24,
+        "name": "宿舍5",
+        "x": 265,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_05.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 25,
+        "name": "宿舍6",
+        "x": 325,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_06.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 26,
+        "name": "宿舍7",
+        "x": 385,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_07.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 27,
+        "name": "宿舍8",
+        "x": 445,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_08.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 28,
+        "name": "宿舍9",
+        "x": 505,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_09.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 29,
+        "name": "宿舍10",
+        "x": 565,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_dormitory_10.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 30,
+        "name": "中央花园",
+        "x": 276,
+        "y": 305,
+        "width": 72,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_garden.tmx",
+          "targetEntrance": "宿舍走廊"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 31,
+        "name": "来自宿舍1",
+        "x": 28,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍1"
+        }
+      },
+      {
+        "id": 32,
+        "name": "来自宿舍2",
+        "x": 88,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍2"
+        }
+      },
+      {
+        "id": 33,
+        "name": "来自宿舍3",
+        "x": 148,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍3"
+        }
+      },
+      {
+        "id": 34,
+        "name": "来自宿舍4",
+        "x": 208,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍4"
+        }
+      },
+      {
+        "id": 35,
+        "name": "来自宿舍5",
+        "x": 268,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍5"
+        }
+      },
+      {
+        "id": 36,
+        "name": "来自宿舍6",
+        "x": 328,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍6"
+        }
+      },
+      {
+        "id": 37,
+        "name": "来自宿舍7",
+        "x": 388,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍7"
+        }
+      },
+      {
+        "id": 38,
+        "name": "来自宿舍8",
+        "x": 448,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍8"
+        }
+      },
+      {
+        "id": 39,
+        "name": "来自宿舍9",
+        "x": 508,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍9"
+        }
+      },
+      {
+        "id": 40,
+        "name": "来自宿舍10",
+        "x": 568,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍10"
+        }
+      },
+      {
+        "id": 41,
+        "name": "来自中央花园",
+        "x": 304,
+        "y": 279,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "garden"
+        }
+      }
+    ],
+    "Interaction": [],
+    "Event": []
+  },
+  "stats": {
+    "objects": 0,
+    "interactable": 0,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

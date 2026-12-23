@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_office",
+  "outDir": "exports/New_office",
+  "background": "exports/New_office/background.png",
+  "foreground": "exports/New_office/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

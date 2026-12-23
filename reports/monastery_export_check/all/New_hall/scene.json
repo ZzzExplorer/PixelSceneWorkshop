@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_hall",
+  "sceneName": "礼拜堂",
+  "generatedAt": "2026-12-18T16:55:16+08:00",
+  "mapFile": "tiled/maps/New_hall.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 30,
+    "tilesH": 17,
+    "pxW": 480,
+    "pxH": 272
+  },
+  "imageSize": {
+    "width": 480,
+    "height": 272
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "chapel_altar",
+      "tiledObjectId": 28,
+      "name": "礼拜祭坛",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 210,
+      "y": 114,
+      "width": 60,
+      "height": 12,
+      "tiledX": 210,
+      "tiledY": 114,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 210,
+          "y": 114
+        }
+      },
+      "sortY": 114,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "pray",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 210,
+          "y": 114,
+          "width": 60,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "pray",
+        "objectId": "chapel_altar"
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "chapel_book",
+      "tiledObjectId": 29,
+      "name": "经书",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 310,
+      "y": 120,
+      "width": 30,
+      "height": 12,
+      "tiledX": 310,
+      "tiledY": 120,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 310,
+          "y": 120
+        }
+      },
+      "sortY": 120,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 310,
+          "y": 120,
+          "width": 30,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "chapel_book"
+      },
+      "renderIndex": 1
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 18,
+        "name": "祭坛",
+        "x": 195,
+        "y": 92,
+        "width": 90,
+        "height": 20,
+        "properties": {}
+      },
+      {
+        "id": 19,
+        "name": "讲经台",
+        "x": 316,
+        "y": 104,
+        "width": 25,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 20,
+        "name": "长椅",
+        "x": 72,
+        "y": 128,
+        "width": 84,
+        "height": 19,
+        "properties": {}
+      },
+      {
+        "id": 21,
+        "name": "长椅",
+        "x": 324,
+        "y": 128,
+        "width": 84,
+        "height": 19,
+        "properties": {}
+      },
+      {
+        "id": 22,
+        "name": "长椅",
+        "x": 72,
+        "y": 169,
+        "width": 84,
+        "height": 19,
+        "properties": {}
+      },
+      {
+        "id": 23,
+        "name": "长椅",
+        "x": 324,
+        "y": 169,
+        "width": 84,
+        "height": 19,
+        "properties": {}
+      },
+      {
+        "id": 24,
+        "name": "长椅",
+        "x": 72,
+        "y": 210,
+        "width": 84,
+        "height": 19,
+        "properties": {}
+      },
+      {
+        "id": 25,
+        "name": "长椅",
+        "x": 324,
+        "y": 210,
+        "width": 84,
+        "height": 19,
+        "properties": {}
+      },
+      {
+        "id": 30,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 480,
+        "height": 48,
+        "properties": {}
+      },
+      {
+        "id": 31,
+        "name": "边界-左墙",
+        "x": 0,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 32,
+        "name": "边界-右墙",
+        "x": 468,
+        "y": 48,
+        "width": 12,
+        "height": 208,
+        "properties": {}
+      },
+      {
+        "id": 33,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 34,
+        "name": "边界-下墙右",
+        "x": 288,
+        "y": 256,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 35,
+        "name": "边界-礼拜堂柱",
+        "x": 16,
+        "y": 123,
+        "width": 24,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 36,
+        "name": "边界-礼拜堂柱",
+        "x": 16,
+        "y": 214,
+        "width": 24,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 37,
+        "name": "边界-礼拜堂柱",
+        "x": 440,
+        "y": 123,
+        "width": 24,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 38,
+        "name": "边界-礼拜堂柱",
+        "x": 440,
+        "y": 214,
+        "width": 24,
+        "height": 14,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 26,
+        "name": "中央花园",
+        "x": 204,
+        "y": 256,
+        "width": 72,
+        "height": 14,
+        "properties": {
+          "targetMap": "New_garden.tmx",
+          "targetEntrance": "礼拜堂"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 27,
+        "name": "来自中央花园",
+        "x": 230,
+        "y": 235,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "garden"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 28,
+        "name": "礼拜祭坛",
+        "x": 210,
+        "y": 114,
+        "width": 60,
+        "height": 12,
+        "properties": {
+          "action": "pray",
+          "objectId": "chapel_altar"
+        }
+      },
+      {
+        "id": 29,
+        "name": "经书",
+        "x": 310,
+        "y": 120,
+        "width": 30,
+        "height": 12,
+        "properties": {
+          "action": "inspect",
+          "objectId": "chapel_book"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 2,
+    "interactable": 2,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

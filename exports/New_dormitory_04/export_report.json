@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_dormitory_04",
+  "outDir": "exports/New_dormitory_04",
+  "background": "exports/New_dormitory_04/background.png",
+  "foreground": "exports/New_dormitory_04/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

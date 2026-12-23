@@ -1,0 +1,16 @@
+category,name,width,height,frame_w,frame_h,frames,path
+floors,hallway_linoleum,16,16,16,16,1,sprites/floors/hallway_linoleum.png
+floors,hallway_linoleum_alt,16,16,16,16,1,sprites/floors/hallway_linoleum_alt.png
+floors,classroom_tile_grey,16,16,16,16,1,sprites/floors/classroom_tile_grey.png
+walls,school_wall_plain,16,16,16,16,1,sprites/walls/school_wall_plain.png
+walls,school_wall_bulletin,16,16,16,16,1,sprites/walls/school_wall_bulletin.png
+walls,school_wall_window,16,16,16,16,1,sprites/walls/school_wall_window.png
+lockers,locker_row_blue,16,16,16,16,1,sprites/lockers/locker_row_blue.png
+lockers,locker_row_red,16,16,16,16,1,sprites/lockers/locker_row_red.png
+lockers,locker_row_green,16,16,16,16,1,sprites/lockers/locker_row_green.png
+furniture,classroom_desk,16,16,16,16,1,sprites/furniture/classroom_desk.png
+furniture,teacher_desk,32,16,32,16,1,sprites/furniture/teacher_desk.png
+furniture,cafeteria_table,32,16,32,16,1,sprites/furniture/cafeteria_table.png
+props,drinking_fountain,16,16,16,16,1,sprites/props/drinking_fountain.png
+props,hallway_trash_can,16,16,16,16,1,sprites/props/hallway_trash_can.png
+props,dropped_backpack,16,16,16,16,1,sprites/props/dropped_backpack.png

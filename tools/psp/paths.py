@@ -65,7 +65,8 @@ def save_project_config(cfg: dict) -> None:
 
 
 def source_root() -> Path:
-    return Path(load_project_config()["sourceRoot"])
+    path = Path(load_project_config()["sourceRoot"])
+    return path if path.is_absolute() else ROOT / path
 
 
 def rel(p: Path | str) -> str:

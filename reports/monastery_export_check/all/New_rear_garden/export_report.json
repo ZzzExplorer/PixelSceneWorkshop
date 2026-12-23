@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_rear_garden",
+  "outDir": "reports/monastery_export_check/all/New_rear_garden",
+  "background": "reports/monastery_export_check/all/New_rear_garden/background.png",
+  "foreground": "reports/monastery_export_check/all/New_rear_garden/foreground.png",
+  "objects": 1,
+  "interactable": 1,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

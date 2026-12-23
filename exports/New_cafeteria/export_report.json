@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_cafeteria",
+  "outDir": "exports/New_cafeteria",
+  "background": "exports/New_cafeteria/background.png",
+  "foreground": "exports/New_cafeteria/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

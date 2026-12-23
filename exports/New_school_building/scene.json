@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_school_building",
+  "sceneName": "教学楼走廊",
+  "generatedAt": "2026-12-18T16:55:55+08:00",
+  "mapFile": "tiled/maps/New_school_building.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 39,
+    "tilesH": 20,
+    "pxW": 624,
+    "pxH": 320
+  },
+  "imageSize": {
+    "width": 624,
+    "height": 320
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 12,
+        "name": "墙左",
+        "x": 0,
+        "y": 48,
+        "width": 14,
+        "height": 256,
+        "properties": {}
+      },
+      {
+        "id": 13,
+        "name": "墙右",
+        "x": 610,
+        "y": 48,
+        "width": 14,
+        "height": 256,
+        "properties": {}
+      },
+      {
+        "id": 14,
+        "name": "长椅",
+        "x": 28,
+        "y": 243,
+        "width": 32,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 15,
+        "name": "长椅",
+        "x": 556,
+        "y": 243,
+        "width": 32,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 41,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 624,
+        "height": 32,
+        "properties": {}
+      },
+      {
+        "id": 42,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 304,
+        "width": 264,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 43,
+        "name": "边界-下墙右",
+        "x": 360,
+        "y": 304,
+        "width": 264,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 44,
+        "name": "边界-走廊柱",
+        "x": 104,
+        "y": 89,
+        "width": 24,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 45,
+        "name": "边界-走廊柱",
+        "x": 204,
+        "y": 89,
+        "width": 24,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 46,
+        "name": "边界-走廊柱",
+        "x": 304,
+        "y": 89,
+        "width": 24,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 47,
+        "name": "边界-走廊柱",
+        "x": 404,
+        "y": 89,
+        "width": 24,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 48,
+        "name": "边界-走廊柱",
+        "x": 504,
+        "y": 89,
+        "width": 24,
+        "height": 15,
+        "properties": {}
+      },
+      {
+        "id": 49,
+        "name": "盆栽足部",
+        "x": 30,
+        "y": 290,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      },
+      {
+        "id": 50,
+        "name": "盆栽足部",
+        "x": 582,
+        "y": 290,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 16,
+        "name": "教室1",
+        "x": 51,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_classroom.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 17,
+        "name": "教室2",
+        "x": 151,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_classroom_02.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 18,
+        "name": "教室3",
+        "x": 251,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_classroom_03.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 19,
+        "name": "教室4",
+        "x": 351,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_classroom_04.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 20,
+        "name": "教室5",
+        "x": 451,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_classroom_05.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 21,
+        "name": "办公室",
+        "x": 551,
+        "y": 75,
+        "width": 22,
+        "height": 10,
+        "properties": {
+          "targetMap": "New_office.tmx",
+          "targetEntrance": "corridor"
+        }
+      },
+      {
+        "id": 22,
+        "name": "教学楼入口大厅",
+        "x": 276,
+        "y": 305,
+        "width": 72,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_school_center.tmx",
+          "targetEntrance": "corridor"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 23,
+        "name": "来自教室1",
+        "x": 54,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "教室1"
+        }
+      },
+      {
+        "id": 24,
+        "name": "来自教室2",
+        "x": 154,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "教室2"
+        }
+      },
+      {
+        "id": 25,
+        "name": "来自教室3",
+        "x": 254,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "教室3"
+        }
+      },
+      {
+        "id": 26,
+        "name": "来自教室4",
+        "x": 354,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "教室4"
+        }
+      },
+      {
+        "id": 27,
+        "name": "来自教室5",
+        "x": 454,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "教室5"
+        }
+      },
+      {
+        "id": 28,
+        "name": "来自办公室",
+        "x": 554,
+        "y": 91,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "office"
+        }
+      },
+      {
+        "id": 29,
+        "name": "来自入口大厅",
+        "x": 304,
+        "y": 279,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "lobby"
+        }
+      }
+    ],
+    "Interaction": [],
+    "Event": []
+  },
+  "stats": {
+    "objects": 0,
+    "interactable": 0,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

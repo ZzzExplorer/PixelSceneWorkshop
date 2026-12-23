@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_main_gate",
+  "sceneName": "修道院正门",
+  "generatedAt": "2026-12-18T16:55:17+08:00",
+  "mapFile": "tiled/maps/New_main_gate.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 30,
+    "tilesH": 17,
+    "pxW": 480,
+    "pxH": 272
+  },
+  "imageSize": {
+    "width": 480,
+    "height": 272
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "main_gate",
+      "tiledObjectId": 14,
+      "name": "修道院正门",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 220,
+      "y": 150,
+      "width": 40,
+      "height": 12,
+      "tiledX": 220,
+      "tiledY": 150,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 220,
+          "y": 150
+        }
+      },
+      "sortY": 150,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 220,
+          "y": 150,
+          "width": 40,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "main_gate"
+      },
+      "renderIndex": 0
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 8,
+        "name": "左栅栏",
+        "x": 152,
+        "y": 113,
+        "width": 65,
+        "height": 25,
+        "properties": {}
+      },
+      {
+        "id": 9,
+        "name": "右栅栏",
+        "x": 264,
+        "y": 113,
+        "width": 64,
+        "height": 25,
+        "properties": {}
+      },
+      {
+        "id": 10,
+        "name": "花坛",
+        "x": 110,
+        "y": 194,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 11,
+        "name": "花坛",
+        "x": 324,
+        "y": 194,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 12,
+        "name": "中央花园",
+        "x": 208,
+        "y": 0,
+        "width": 64,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_garden.tmx",
+          "targetEntrance": "修道院正门"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 13,
+        "name": "来自中央花园",
+        "x": 232,
+        "y": 18,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "garden"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 14,
+        "name": "修道院正门",
+        "x": 220,
+        "y": 150,
+        "width": 40,
+        "height": 12,
+        "properties": {
+          "action": "inspect",
+          "objectId": "main_gate"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 1,
+    "interactable": 1,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_grand_auditorium",
+  "outDir": "reports/monastery_export_check/all/New_grand_auditorium",
+  "background": "reports/monastery_export_check/all/New_grand_auditorium/background.png",
+  "foreground": "reports/monastery_export_check/all/New_grand_auditorium/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

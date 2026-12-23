@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_classroom_03",
+  "outDir": "reports/monastery_export_check/all/New_classroom_03",
+  "background": "reports/monastery_export_check/all/New_classroom_03/background.png",
+  "foreground": "reports/monastery_export_check/all/New_classroom_03/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

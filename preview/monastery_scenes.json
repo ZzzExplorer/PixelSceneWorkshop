@@ -1,0 +1,102 @@
+[
+  {
+    "file": "New_cafeteria.tmx",
+    "name": "食堂"
+  },
+  {
+    "file": "New_classroom.tmx",
+    "name": "教室1"
+  },
+  {
+    "file": "New_classroom_02.tmx",
+    "name": "教室2"
+  },
+  {
+    "file": "New_classroom_03.tmx",
+    "name": "教室3"
+  },
+  {
+    "file": "New_classroom_04.tmx",
+    "name": "教室4"
+  },
+  {
+    "file": "New_classroom_05.tmx",
+    "name": "教室5"
+  },
+  {
+    "file": "New_corridor.tmx",
+    "name": "宿舍区走廊"
+  },
+  {
+    "file": "New_dormitory.tmx",
+    "name": "宿舍1"
+  },
+  {
+    "file": "New_dormitory_02.tmx",
+    "name": "宿舍2"
+  },
+  {
+    "file": "New_dormitory_03.tmx",
+    "name": "宿舍3"
+  },
+  {
+    "file": "New_dormitory_04.tmx",
+    "name": "宿舍4"
+  },
+  {
+    "file": "New_dormitory_05.tmx",
+    "name": "宿舍5"
+  },
+  {
+    "file": "New_dormitory_06.tmx",
+    "name": "宿舍6"
+  },
+  {
+    "file": "New_dormitory_07.tmx",
+    "name": "宿舍7"
+  },
+  {
+    "file": "New_dormitory_08.tmx",
+    "name": "宿舍8"
+  },
+  {
+    "file": "New_dormitory_09.tmx",
+    "name": "宿舍9"
+  },
+  {
+    "file": "New_dormitory_10.tmx",
+    "name": "宿舍10"
+  },
+  {
+    "file": "New_garden.tmx",
+    "name": "中央花园"
+  },
+  {
+    "file": "New_grand_auditorium.tmx",
+    "name": "大礼堂"
+  },
+  {
+    "file": "New_hall.tmx",
+    "name": "礼拜堂"
+  },
+  {
+    "file": "New_main_gate.tmx",
+    "name": "修道院正门"
+  },
+  {
+    "file": "New_office.tmx",
+    "name": "办公室"
+  },
+  {
+    "file": "New_rear_garden.tmx",
+    "name": "后花园"
+  },
+  {
+    "file": "New_school_building.tmx",
+    "name": "教学楼走廊"
+  },
+  {
+    "file": "New_school_center.tmx",
+    "name": "教学楼入口大厅"
+  }
+]

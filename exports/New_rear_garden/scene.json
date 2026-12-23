@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_rear_garden",
+  "sceneName": "后花园",
+  "generatedAt": "2026-12-18T16:55:54+08:00",
+  "mapFile": "tiled/maps/New_rear_garden.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 39,
+    "tilesH": 20,
+    "pxW": 624,
+    "pxH": 320
+  },
+  "imageSize": {
+    "width": 624,
+    "height": 320
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "rear_fountain",
+      "tiledObjectId": 55,
+      "name": "喷泉",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 280,
+      "y": 210,
+      "width": 64,
+      "height": 10,
+      "tiledX": 280,
+      "tiledY": 210,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 280,
+          "y": 210
+        }
+      },
+      "sortY": 210,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "inspect",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 280,
+          "y": 210,
+          "width": 64,
+          "height": 10
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "inspect",
+        "objectId": "rear_fountain"
+      },
+      "renderIndex": 0
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 44,
+        "name": "喷泉",
+        "x": 280,
+        "y": 184,
+        "width": 64,
+        "height": 25,
+        "properties": {}
+      },
+      {
+        "id": 45,
+        "name": "树干",
+        "x": 42,
+        "y": 159,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 46,
+        "name": "树干",
+        "x": 114,
+        "y": 180,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 47,
+        "name": "树干",
+        "x": 498,
+        "y": 180,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 48,
+        "name": "树干",
+        "x": 570,
+        "y": 159,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 49,
+        "name": "树干",
+        "x": 90,
+        "y": 289,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 50,
+        "name": "树干",
+        "x": 522,
+        "y": 289,
+        "width": 14,
+        "height": 12,
+        "properties": {}
+      },
+      {
+        "id": 51,
+        "name": "花坛",
+        "x": 159,
+        "y": 156,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 52,
+        "name": "花坛",
+        "x": 419,
+        "y": 156,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 53,
+        "name": "花坛",
+        "x": 146,
+        "y": 252,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      },
+      {
+        "id": 54,
+        "name": "花坛",
+        "x": 431,
+        "y": 252,
+        "width": 46,
+        "height": 18,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 24,
+        "name": "宿舍1",
+        "x": 25,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 25,
+        "name": "宿舍2",
+        "x": 85,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_02.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 26,
+        "name": "宿舍3",
+        "x": 145,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_03.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 27,
+        "name": "宿舍4",
+        "x": 205,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_04.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 28,
+        "name": "宿舍5",
+        "x": 265,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_05.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 29,
+        "name": "宿舍6",
+        "x": 325,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_06.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 30,
+        "name": "宿舍7",
+        "x": 385,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_07.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 31,
+        "name": "宿舍8",
+        "x": 445,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_08.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 32,
+        "name": "宿舍9",
+        "x": 505,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_09.tmx",
+          "targetEntrance": "garden"
+        }
+      },
+      {
+        "id": 33,
+        "name": "宿舍10",
+        "x": 565,
+        "y": 62,
+        "width": 22,
+        "height": 12,
+        "properties": {
+          "targetMap": "New_dormitory_10.tmx",
+          "targetEntrance": "garden"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 34,
+        "name": "来自宿舍1",
+        "x": 28,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍1"
+        }
+      },
+      {
+        "id": 35,
+        "name": "来自宿舍2",
+        "x": 88,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍2"
+        }
+      },
+      {
+        "id": 36,
+        "name": "来自宿舍3",
+        "x": 148,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍3"
+        }
+      },
+      {
+        "id": 37,
+        "name": "来自宿舍4",
+        "x": 208,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍4"
+        }
+      },
+      {
+        "id": 38,
+        "name": "来自宿舍5",
+        "x": 268,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍5"
+        }
+      },
+      {
+        "id": 39,
+        "name": "来自宿舍6",
+        "x": 328,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍6"
+        }
+      },
+      {
+        "id": 40,
+        "name": "来自宿舍7",
+        "x": 388,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍7"
+        }
+      },
+      {
+        "id": 41,
+        "name": "来自宿舍8",
+        "x": 448,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍8"
+        }
+      },
+      {
+        "id": 42,
+        "name": "来自宿舍9",
+        "x": 508,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍9"
+        }
+      },
+      {
+        "id": 43,
+        "name": "来自宿舍10",
+        "x": 568,
+        "y": 85,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "宿舍10"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 55,
+        "name": "喷泉",
+        "x": 280,
+        "y": 210,
+        "width": 64,
+        "height": 10,
+        "properties": {
+          "action": "inspect",
+          "objectId": "rear_fountain"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 1,
+    "interactable": 1,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

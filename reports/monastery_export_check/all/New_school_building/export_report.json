@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_school_building",
+  "outDir": "reports/monastery_export_check/all/New_school_building",
+  "background": "reports/monastery_export_check/all/New_school_building/background.png",
+  "foreground": "reports/monastery_export_check/all/New_school_building/foreground.png",
+  "objects": 0,
+  "interactable": 0,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

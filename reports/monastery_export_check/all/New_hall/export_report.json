@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_hall",
+  "outDir": "reports/monastery_export_check/all/New_hall",
+  "background": "reports/monastery_export_check/all/New_hall/background.png",
+  "foreground": "reports/monastery_export_check/all/New_hall/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

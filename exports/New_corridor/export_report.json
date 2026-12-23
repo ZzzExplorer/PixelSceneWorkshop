@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_corridor",
+  "outDir": "exports/New_corridor",
+  "background": "exports/New_corridor/background.png",
+  "foreground": "exports/New_corridor/foreground.png",
+  "objects": 0,
+  "interactable": 0,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "New_classroom_04",
+  "sceneName": "教室4",
+  "generatedAt": "2026-12-18T16:55:09+08:00",
+  "mapFile": "tiled/maps/New_classroom_04.tmx",
+  "tileSize": 16,
+  "mapSize": {
+    "tilesW": 28,
+    "tilesH": 18,
+    "pxW": 448,
+    "pxH": 288
+  },
+  "imageSize": {
+    "width": 448,
+    "height": 288
+  },
+  "backgroundImage": "background.png",
+  "foregroundImage": "foreground.png",
+  "objectImageRoot": "objects/",
+  "coordinateSystem": {
+    "origin": "top-left",
+    "xAxis": "right",
+    "yAxis": "down",
+    "unit": "px",
+    "semanticRectangles": "Tiled rectangles use their top-left coordinates"
+  },
+  "layers": [
+    {
+      "name": "Collision",
+      "type": "object",
+      "purpose": "Collision"
+    },
+    {
+      "name": "Entrance",
+      "type": "object",
+      "purpose": "Entrance"
+    },
+    {
+      "name": "SpawnPoint",
+      "type": "object",
+      "purpose": "SpawnPoint"
+    },
+    {
+      "name": "Interaction",
+      "type": "object",
+      "purpose": "Interaction"
+    },
+    {
+      "name": "Event",
+      "type": "object",
+      "purpose": "Event"
+    }
+  ],
+  "layerStats": {},
+  "objects": [
+    {
+      "objectId": "class_board",
+      "tiledObjectId": 41,
+      "name": "黑板",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 153,
+      "y": 44,
+      "width": 140,
+      "height": 12,
+      "tiledX": 153,
+      "tiledY": 44,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 153,
+          "y": 44
+        }
+      },
+      "sortY": 44,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "study",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 153,
+          "y": 44,
+          "width": 140,
+          "height": 12
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "study",
+        "objectId": "class_board"
+      },
+      "renderIndex": 0
+    },
+    {
+      "objectId": "teacher_desk",
+      "tiledObjectId": 42,
+      "name": "讲台",
+      "layer": "Hotspots",
+      "layerIndex": 6,
+      "assetId": null,
+      "type": "Interactable",
+      "x": 192,
+      "y": 85,
+      "width": 62,
+      "height": 10,
+      "tiledX": 192,
+      "tiledY": 85,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "mode": "top-left",
+        "world": {
+          "x": 192,
+          "y": 85
+        }
+      },
+      "sortY": 85,
+      "sortingOrder": 0,
+      "visible": true,
+      "scale": 1,
+      "rotation": 0,
+      "flip": {
+        "h": false,
+        "v": false,
+        "d": false
+      },
+      "interactable": true,
+      "highlightType": "none",
+      "interactionType": "study",
+      "hitTestType": "rectangle",
+      "eventId": "",
+      "conditionId": "",
+      "repeatable": true,
+      "stateId": "default",
+      "image": null,
+      "hasAlpha": null,
+      "hitArea": {
+        "type": "rectangle",
+        "rect": {
+          "x": 192,
+          "y": 85,
+          "width": 62,
+          "height": 10
+        }
+      },
+      "footprint": null,
+      "custom": {
+        "action": "study",
+        "objectId": "teacher_desk"
+      },
+      "renderIndex": 1
+    }
+  ],
+  "navigation": {
+    "Collision": [
+      {
+        "id": 26,
+        "name": "课桌",
+        "x": 69,
+        "y": 125,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 27,
+        "name": "课桌",
+        "x": 140,
+        "y": 125,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 28,
+        "name": "课桌",
+        "x": 267,
+        "y": 125,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 29,
+        "name": "课桌",
+        "x": 338,
+        "y": 125,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 30,
+        "name": "课桌",
+        "x": 69,
+        "y": 178,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 31,
+        "name": "课桌",
+        "x": 140,
+        "y": 178,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 32,
+        "name": "课桌",
+        "x": 267,
+        "y": 178,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 33,
+        "name": "课桌",
+        "x": 338,
+        "y": 178,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 34,
+        "name": "课桌",
+        "x": 69,
+        "y": 231,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 35,
+        "name": "课桌",
+        "x": 140,
+        "y": 231,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 36,
+        "name": "课桌",
+        "x": 267,
+        "y": 231,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 37,
+        "name": "课桌",
+        "x": 338,
+        "y": 231,
+        "width": 40,
+        "height": 14,
+        "properties": {}
+      },
+      {
+        "id": 38,
+        "name": "讲台",
+        "x": 184,
+        "y": 67,
+        "width": 80,
+        "height": 17,
+        "properties": {}
+      },
+      {
+        "id": 43,
+        "name": "边界-上墙",
+        "x": 0,
+        "y": 0,
+        "width": 448,
+        "height": 48,
+        "properties": {}
+      },
+      {
+        "id": 44,
+        "name": "边界-左墙",
+        "x": 0,
+        "y": 48,
+        "width": 12,
+        "height": 224,
+        "properties": {}
+      },
+      {
+        "id": 45,
+        "name": "边界-右墙",
+        "x": 436,
+        "y": 48,
+        "width": 12,
+        "height": 224,
+        "properties": {}
+      },
+      {
+        "id": 46,
+        "name": "边界-下墙左",
+        "x": 0,
+        "y": 272,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 47,
+        "name": "边界-下墙右",
+        "x": 256,
+        "y": 272,
+        "width": 192,
+        "height": 16,
+        "properties": {}
+      },
+      {
+        "id": 48,
+        "name": "盆栽足部",
+        "x": 380,
+        "y": 89,
+        "width": 12,
+        "height": 10,
+        "properties": {}
+      }
+    ],
+    "Entrance": [
+      {
+        "id": 39,
+        "name": "教学楼走廊",
+        "x": 200,
+        "y": 274,
+        "width": 49,
+        "height": 14,
+        "properties": {
+          "targetMap": "New_school_building.tmx",
+          "targetEntrance": "教室4"
+        }
+      }
+    ],
+    "SpawnPoint": [
+      {
+        "id": 40,
+        "name": "来自教学楼走廊",
+        "x": 216,
+        "y": 252,
+        "width": 16,
+        "height": 16,
+        "properties": {
+          "entranceId": "corridor"
+        }
+      }
+    ],
+    "Interaction": [
+      {
+        "id": 41,
+        "name": "黑板",
+        "x": 153,
+        "y": 44,
+        "width": 140,
+        "height": 12,
+        "properties": {
+          "action": "study",
+          "objectId": "class_board"
+        }
+      },
+      {
+        "id": 42,
+        "name": "讲台",
+        "x": 192,
+        "y": 85,
+        "width": 62,
+        "height": 10,
+        "properties": {
+          "action": "study",
+          "objectId": "teacher_desk"
+        }
+      }
+    ],
+    "Event": []
+  },
+  "stats": {
+    "objects": 2,
+    "interactable": 2,
+    "bakedForegroundObjects": 0,
+    "uniqueImages": 0
+  }
+}

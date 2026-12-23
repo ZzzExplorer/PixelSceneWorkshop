@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_corridor",
+  "outDir": "reports/monastery_export_check/all/New_corridor",
+  "background": "reports/monastery_export_check/all/New_corridor/background.png",
+  "foreground": "reports/monastery_export_check/all/New_corridor/foreground.png",
+  "objects": 0,
+  "interactable": 0,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}

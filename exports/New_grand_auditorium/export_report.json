@@ -1,0 +1,12 @@
+{
+  "sceneId": "New_grand_auditorium",
+  "outDir": "exports/New_grand_auditorium",
+  "background": "exports/New_grand_auditorium/background.png",
+  "foreground": "exports/New_grand_auditorium/foreground.png",
+  "objects": 2,
+  "interactable": 2,
+  "bakedForeground": 0,
+  "validateOk": true,
+  "errors": [],
+  "warnings": []
+}
